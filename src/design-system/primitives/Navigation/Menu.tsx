@@ -1,8 +1,11 @@
 import { useId, useState, type KeyboardEvent, type ReactNode } from 'react'
-import { Button, Dialog, DialogTrigger, Link, Menu, MenuItem } from 'react-aria-components'
+import { Button, Dialog, DialogTrigger, Link, Menu, MenuItem, MenuSection, Header, Text, Keyboard, SubmenuTrigger, RootMenuTriggerStateContext } from 'react-aria-components'
+import { useMenuTriggerState } from 'react-stately'
 import { ScopedPopover } from '../../theme/PreviewScope'
 import { DSIcon } from '../../../runtime/vendor/runtime.js'
 import './Menu.css'
+import './ActionMenus.css'
+import '../OverlaySurface.css'
 
 export interface DSMenuItem {
   id: string
@@ -12,6 +15,9 @@ export interface DSMenuItem {
   href?: string
   group?: string
   children?: DSMenuItem[]
+  /** Display only; the host owns shortcut bindings. */
+  shortcut?: string
+  tone?: 'default' | 'danger'
 }
 export interface DSMenuProps {
   label: string
@@ -39,11 +45,33 @@ function contains(items: DSMenuItem[], key?: string): boolean {
 
 export function DSMenu(props: DSMenuProps) {
   if (!props.mode || props.mode === 'action') {
-    return <Menu aria-label={props.label} className="owned-menu" disabledKeys={props.items.filter(item => props.disabled || item.disabled).map(item => item.id)} onAction={key => props.onAction?.(String(key))}>
-      {props.items.map(item => <MenuItem key={item.id} id={item.id} textValue={item.label}>{item.icon}{item.label}</MenuItem>)}
-    </Menu>
+    return <ActionMenu {...props} />
   }
   return <NavigationMenu {...props} />
+}
+
+function ActionMenu({ label, items, disabled, onAction }: DSMenuProps) {
+  // The inline root remains visible; the original menu state manages only its
+  // nested submenu stack and closes that stack after an action.
+  const state = useMenuTriggerState({ isOpen: true })
+  const renderItems = (nodes: DSMenuItem[], popup = false): ReactNode => {
+    const groups: Array<{ name?: string; items: DSMenuItem[] }> = []
+    for (const item of nodes) {
+      if (!groups.length || groups.at(-1)!.name !== item.group) groups.push({ name: item.group, items: [] })
+      groups.at(-1)!.items.push(item)
+    }
+    const renderItem = (item: DSMenuItem): ReactNode => {
+      const content = <><span className="owned-menu__icon" aria-hidden="true">{item.icon}</span><Text slot="label" className="owned-menu__label">{item.label}</Text>{item.shortcut && <Keyboard className="owned-menu__shortcut" aria-hidden="true">{item.shortcut}</Keyboard>}{item.children?.length ? <DSIcon name="chevron-right" size="xs" decorative /> : null}</>
+      return item.children?.length ? <SubmenuTrigger key={item.id}>
+        <MenuItem id={item.id} textValue={item.label} data-tone={item.tone}>{content}</MenuItem>
+        <ScopedPopover className="owned-menu-popover" placement="right top" offset={4}>{renderItems(item.children, true)}</ScopedPopover>
+      </SubmenuTrigger> : <MenuItem key={item.id} id={item.id} textValue={item.label} data-tone={item.tone}>{content}</MenuItem>
+    }
+    return <Menu aria-label={label} data-has-icons={nodes.some(item => item.icon != null) || undefined} className={`owned-menu${popup ? ' owned-menu--popover' : ''}`} disabledKeys={nodes.filter(item => disabled || item.disabled).map(item => item.id)} onAction={key => { onAction?.(String(key)); state.close() }}>
+      {groups.map((group, index) => <MenuSection key={index}>{group.name && <Header className="owned-menu__group">{group.name}</Header>}{group.items.map(renderItem)}</MenuSection>)}
+    </Menu>
+  }
+  return <RootMenuTriggerStateContext.Provider value={state}>{renderItems(items)}</RootMenuTriggerStateContext.Provider>
 }
 
 function NavigationMenu({ label, items, mode, appearance = mode === 'horizontal' ? 'underline' : 'filled', value, defaultValue, onAction, disabled, openKeys, defaultOpenKeys = [], onOpenChange, accordion, collapsed, defaultCollapsed = false, onCollapsedChange, collapsible }: DSMenuProps) {

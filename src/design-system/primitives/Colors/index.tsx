@@ -1,9 +1,10 @@
 import type { ComponentProps } from 'react'
+import { Check } from 'lucide-react'
 import { ColorArea, ColorThumb, ColorField, ColorSlider, SliderTrack, SliderOutput, Label, Input, FieldError, ColorSwatch, ColorSwatchPicker, ColorSwatchPickerItem, ColorWheel, ColorWheelTrack } from 'react-aria-components'
 import './Colors.css'
-export function DSColorArea(props:Omit<ComponentProps<typeof ColorArea>,'children'|'className'>) { return <ColorArea {...props} className="owned-color-area"><ColorThumb /></ColorArea> }
+export function DSColorArea(props:Omit<ComponentProps<typeof ColorArea>,'children'|'className'>) { return <div className="owned-color-area-boundary"><ColorArea {...props} className="owned-color-area"><ColorThumb /></ColorArea></div> }
 export function DSColorField({label,...props}:Omit<ComponentProps<typeof ColorField>,'children'|'className'>&{label:string}) { return <ColorField {...props} className="owned-color-field"><Label>{label}</Label><Input className="owned-color-input"/><FieldError /></ColorField> }
-export function DSColorSlider({label,...props}:Omit<ComponentProps<typeof ColorSlider>,'children'|'className'>&{label:string}) { return <ColorSlider {...props} className="owned-color-slider"><Label>{label}</Label><SliderOutput /><SliderTrack><ColorThumb /></SliderTrack></ColorSlider> }
+export function DSColorSlider({label,...props}:Omit<ComponentProps<typeof ColorSlider>,'children'|'className'>&{label:string}) { return <ColorSlider {...props} className="owned-color-slider"><Label>{label}</Label><SliderOutput /><div className="owned-color-slider__boundary"><SliderTrack><ColorThumb /></SliderTrack></div></ColorSlider> }
 export type DSColorWheelProps = Omit<ComponentProps<typeof ColorWheel>, 'children' | 'className' | 'outerRadius' | 'innerRadius' | 'aria-label'> & {
   label: string
   size?: number
@@ -22,4 +23,13 @@ export interface DSColorSwatchPickerProps extends Omit<ComponentProps<typeof Col
   colors:string[]
   isDisabled?:boolean
 }
-export function DSColorSwatchPicker({colors,isDisabled=false,...props}:DSColorSwatchPickerProps) { return <ColorSwatchPicker {...props} className="owned-color-picker" data-disabled={isDisabled||undefined}>{colors.map(color=><ColorSwatchPickerItem key={color} color={color} isDisabled={isDisabled}><DSColorSwatch /></ColorSwatchPickerItem>)}</ColorSwatchPicker> }
+export function DSColorSwatchPicker({colors,isDisabled=false,...props}:DSColorSwatchPickerProps) {
+  return <ColorSwatchPicker {...props} className="owned-color-picker" data-disabled={isDisabled||undefined}>
+    {colors.map(color => <ColorSwatchPickerItem key={color} className="owned-color-option" color={color} isDisabled={isDisabled}>
+      {({isSelected}) => <>
+        <DSColorSwatch />
+        {isSelected && <span className="owned-color-option__check" aria-hidden="true"><Check size={12} strokeWidth={2.2}/></span>}
+      </>}
+    </ColorSwatchPickerItem>)}
+  </ColorSwatchPicker>
+}

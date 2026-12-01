@@ -27,7 +27,7 @@ export type { DSTableProps, DSTableColumn, DSTablePagination, TableDensity };
 export type { DSPaginationProps };
 export type { DSDialogProps, DialogSize };
 export type { DSIconProps, IconName, IconSize, IconWeight };
-export { ICON_REGISTRY, getIcon } from '../../icons/iconRegistry';
+export { ICON_REGISTRY, getIcon } from '../icons/iconRegistry';
 export { RUNTIME_COMPONENT_REGISTRY, RUNTIME_EXTENSION_REGISTRY, listRuntimeComponents, getRuntimeComponent, isRuntimeComponentExport } from './registry';
 export type { RuntimeComponentEntry, RuntimeComponentId, RuntimeExtensionExport } from './registry';
 /** manifest.json 的正式类型（发布资产清单） */

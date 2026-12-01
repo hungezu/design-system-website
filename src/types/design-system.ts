@@ -23,7 +23,9 @@ export interface ProjectAssetOverride {
 }
 
 export interface ReactPropSchema {
-  type: 'string' | 'number' | 'boolean' | 'react-node' | 'string[]' | 'collection' | 'date-value' | 'function'
+  type: 'string' | 'number' | 'boolean' | 'react-node' | 'string[]' | 'collection' | 'date-value' | 'function' | 'typescript'
+  /** Exact TypeScript signature captured from the public Runtime. */
+  signature?: string
   required?: boolean
   default?: string | number | boolean | string[]
   enum?: string[]

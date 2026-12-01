@@ -1,0 +1,37 @@
+/* One field surface for owned TextField, Select and native platform adapters. */
+:is(.owned-textfield .ds-input__label,.owned-select .ds-select__label) {
+ font-weight:var(--bds-typo-form-label-weight,500);
+}
+:is(.owned-textfield .ds-input__box,.owned-select .ds-select__trigger,.owned-field-surface) {
+ box-sizing:border-box; min-height:var(--bds-ctrl-md,var(--control-height-md,32px)); border:1px solid var(--bds-field-border,var(--border-default)); border-radius:var(--bds-input-radius,var(--radius-control)); background:var(--bds-field-bg,var(--surface-primary));
+}
+.owned-field-surface { width:100%; min-width:0; padding:0 var(--input-padding-inline,var(--spacing-8,8px)); color:var(--bds-field-text,var(--text-primary)); font:inherit; line-height:1.55; outline:2px solid transparent; outline-offset:1px; }
+.owned-field-surface:hover:not(:disabled):not(:read-only) { border-color:var(--bds-field-border-hover,var(--border-strong)); }
+.owned-field-surface:focus-visible { border-color:var(--bds-field-border-focus,var(--brand-primary)); outline-color:var(--bds-focus-ring,var(--brand-primary)); }
+.owned-field-surface:disabled { color:var(--bds-text-disabled,var(--text-secondary)); background:var(--bds-field-bg-disabled,var(--surface-subtle)); cursor:not-allowed; }
+textarea.owned-field-surface { min-height:96px; padding-block:var(--spacing-8,8px); }
+
+/* Leave border color and keyboard outline to the field's validity/interaction state. */
+:is(.owned-textfield,.owned-select,.owned-combobox)[data-field-appearance="soft"] {
+ --bds-field-bg:var(--bds-fill-subtle,var(--surface-secondary));
+}
+:is(.owned-textfield,.owned-select,.owned-combobox)[data-field-appearance="underline"] {
+ --bds-field-bg:transparent;
+}
+:is(.owned-textfield,.owned-select,.owned-combobox):is([data-field-appearance="soft"],[data-field-appearance="underline"]) :is(.ds-input__box,.ds-select__trigger,.owned-control-row) {
+ /* Keep the full border box, including on auto-height textareas. State styles
+    recolor the bottom edge and ring; their border shorthands must not paint the sides. */
+ border-block-start-color:transparent !important;
+ border-inline-color:transparent !important;
+}
+:is(.owned-textfield,.owned-select,.owned-combobox)[data-field-appearance="soft"] :is(.ds-input__box,.ds-select__trigger,.owned-control-row) {
+ border-radius:var(--bds-input-radius,var(--radius-control)) var(--bds-input-radius,var(--radius-control)) 0 0;
+}
+:is(.owned-textfield,.owned-select,.owned-combobox)[data-field-appearance="underline"] :is(.ds-input__box,.ds-select__trigger,.owned-control-row) {
+ border-radius:0;
+}
+/* A single resting edge needs enough contrast to locate the control. */
+:is(.owned-textfield,.owned-select,.owned-combobox):is([data-field-appearance="soft"],[data-field-appearance="underline"]):not(:where([data-invalid],[data-disabled],[data-open],:focus-within)) :is(.ds-input__box,.ds-select__trigger,.owned-control-row):not(:hover) {
+ border-bottom-color:var(--text-tertiary,var(--text-secondary));
+ border-bottom-color:color-mix(in srgb,var(--bds-field-border,var(--border-default)) 30%,var(--bds-text-secondary,var(--text-secondary)));
+}

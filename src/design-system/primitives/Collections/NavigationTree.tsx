@@ -29,7 +29,7 @@ function renderNavigationItem(item:DSNavigationTreeItem,onNavigate?:DSNavigation
       {hasChildItems
         ? <Button slot="chevron" aria-label={`${isExpanded?'收起':'展开'}${item.label}`} className="owned-navigation-tree__chevron"><DSIcon name="chevron-right" className={isExpanded?'is-expanded':''} size="sm" decorative /></Button>
         : <span className="owned-navigation-tree__chevron-placeholder" aria-hidden="true" />}
-      {item.href ? <Link isDisabled={item.disabled} onPress={()=>onNavigate?.(item.href!)} className="owned-navigation-tree__link">{item.label}</Link> : <span className="owned-navigation-tree__label">{item.label}</span>}
+      {item.href ? <Link isDisabled={item.disabled} onPress={()=>onNavigate?.(item.href!)} className="owned-navigation-tree__link"><span title={item.label}>{item.label}</span></Link> : <span title={item.label} className="owned-navigation-tree__label">{item.label}</span>}
     </span>}</NavigationTreeItemContent>
     {item.children?.map(child=>renderNavigationItem(child,onNavigate))}
   </NavigationTreeItem>

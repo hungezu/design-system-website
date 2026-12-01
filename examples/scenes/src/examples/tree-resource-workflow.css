@@ -1,0 +1,46 @@
+.tree-workflow { container-type:inline-size; container-name:tree-workflow; min-width:0; }
+.tree-demo-settings { font-size:13px; line-height:22px; margin-bottom:16px; }
+.tree-demo-settings summary { cursor:pointer; margin-bottom:12px; }
+.tree-demo-settings[open] > :not(summary) { display:inline-flex; margin:0 12px 12px 0; vertical-align:bottom; }
+.tree-demo-settings .app-select { width:280px; max-width:100%; }
+.tree-demo-settings[open] > .tree-demo-note { display:block; margin:0 0 12px; }
+.tree-master-grid { display:grid; grid-template-columns:240px minmax(0,1fr); gap:24px; align-items:start; }
+.tree-category-panel { min-width:0; padding:16px; background:var(--surface-secondary); border:1px solid var(--border-default); border-radius:var(--radius-container); }
+.tree-category-panel h3 { margin:0 0 16px; font-size:14px; line-height:22px; }
+.tree-workflow .owned-tree { width:100%; min-width:0; }
+.tree-workflow .owned-tree__item { min-height:36px; }
+.tree-workflow .owned-tree__content { white-space:normal; overflow-wrap:anywhere; }
+.tree-resource-main { min-width:0; container:scene-filter / inline-size; }
+.tree-resource-main > h3 { margin:0 0 16px; font-size:18px; line-height:26px; }
+.tree-result-count { font-size:14px; font-weight:400; color:var(--text-secondary); }
+.tree-result-status { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; border:0; }
+.tree-resource-main h4 { margin:0 0 16px; font-size:16px; line-height:24px; }
+.tree-resource-main > .owned-form > fieldset { justify-items:stretch; }
+.tree-query { display:flex; flex-wrap:wrap; width:100%; gap:12px; align-items:center; margin-bottom:16px; }
+.tree-query > .owned-textfield { flex:1 1 220px; min-width:0; }
+.tree-query__actions { display:flex; flex:none; align-items:center; gap:8px; }
+.tree-resource-table { min-width:0; max-width:100%; }
+@container scene-filter (min-width:420px) {
+ .tree-query > .owned-textfield { display:grid; grid-template-columns:max-content minmax(0,1fr); align-items:center; gap:8px; }
+ .tree-query > .owned-textfield > .ds-input__label { margin:0; grid-area:1 / 1; }
+ .tree-query > .owned-textfield > .ds-input__box { grid-area:1 / 2; min-width:0; }
+}
+.tree-resource-table[data-has-results] .ds-table__body {
+ min-block-size:calc(var(--tree-resource-page-size) * (var(--bds-table-row-h, 36px) + 1px) - 1px);
+}
+.tree-resource-editor { max-width:560px; min-width:0; }
+.tree-resource-editor form { gap:4px; }
+.tree-resource-editor h4 { margin:0; }
+.tree-resource-editor .example-form-fields :is(.ds-input__desc,.ds-input__error) { margin-top:-4px; }
+.tree-resource-main dl { display:grid; grid-template-columns:100px minmax(0,1fr); gap:16px; overflow-wrap:anywhere; }
+.tree-resource-main dd { margin:0; }
+.tree-task-notice { margin-top:16px; overflow-wrap:anywhere; }
+.tree-panel-toggle,.tree-panel-close { display:none; }
+/* Two columns need 240px tree + 24px gap + 640px table + 12px surface inset.
+   Collapse by workspace width, including project shell and gutter effects. */
+@container tree-workflow (max-width:915px) {
+ .tree-master-grid { grid-template-columns:minmax(0,1fr); }
+ .tree-category-panel { display:none; }
+ .tree-workflow[data-panel-open] .tree-category-panel { display:block; }
+ .tree-panel-toggle,.tree-panel-close { display:inline-flex; padding:8px 12px; border:1px solid var(--border-default); background:var(--surface-primary); color:var(--text-primary); border-radius:var(--radius-control); cursor:pointer; margin-bottom:16px; }
+}

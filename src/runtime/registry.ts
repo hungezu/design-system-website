@@ -1,4 +1,6 @@
+import { LIBRARY_ADDITIONS } from '../data/library-additions'
 import { AI_COMPONENTS } from '../data/ai-components'
+import { CHART_COMPONENTS } from '../data/chart-components'
 export interface RuntimeComponentEntry {
   id: string
   name: string
@@ -10,11 +12,14 @@ const entry = (id: string, name: string, runtimeExport: string, sourcePath: stri
 
 /** 当前主工程可发布的组件权威清单。 */
 export const RUNTIME_COMPONENT_REGISTRY: Readonly<Record<string, RuntimeComponentEntry>> = Object.freeze({
+  ...Object.fromEntries(LIBRARY_ADDITIONS.map(item => [item.id, entry(item.id, item.name, item.exportName, item.sourcePath)])),
+  ...Object.fromEntries(CHART_COMPONENTS.map(item=>[item.id,entry(item.id,item.name,item.exportName,'src/design-system/primitives/Charts/index.tsx')])),
   ...Object.fromEntries(AI_COMPONENTS.map(item=>[item.id,entry(item.id,item.name,item.exportName,`src/design-system/primitives/AI/${item.file}`)])),
   button: entry('button', '按钮 Button', 'DSButton', 'src/design-system/primitives/Button/DSButton.tsx'),
   'toggle-button': entry('toggle-button', '切换按钮 ToggleButton', 'DSToggleButton', 'src/design-system/primitives/Collections/index.tsx'),
   'toggle-button-group': entry('toggle-button-group', '切换按钮组 ToggleButtonGroup', 'DSToggleButtonGroup', 'src/design-system/primitives/Collections/index.tsx'),
   input: entry('input', '文本输入 Input', 'DSInput', 'src/design-system/primitives/TextField/index.tsx'),
+  textarea: entry('textarea', '多行输入框 TextArea', 'DSTextArea', 'src/design-system/primitives/TextField/index.tsx'),
   'token-field': entry('token-field', '令牌输入 TokenField', 'DSTokenField', 'src/design-system/primitives/AdvancedFields/index.tsx'),
   'search-field': entry('search-field', '搜索框 SearchField', 'DSSearchField', 'src/design-system/primitives/AdvancedFields/index.tsx'),
   'number-field': entry('number-field', '数字输入 NumberField', 'DSNumberField', 'src/design-system/primitives/AdvancedFields/index.tsx'),
@@ -37,6 +42,7 @@ export const RUNTIME_COMPONENT_REGISTRY: Readonly<Record<string, RuntimeComponen
   'date-range-picker': entry('date-range-picker', '日期范围 DateRangePicker', 'DSDateRangePicker', 'src/design-system/primitives/DateTime/index.tsx'),
   'range-calendar': entry('range-calendar', '范围日历 RangeCalendar', 'DSRangeCalendar', 'src/design-system/primitives/DateTime/index.tsx'),
   'time-field': entry('time-field', '时间字段 TimeField', 'DSTimeField', 'src/design-system/primitives/DateTime/index.tsx'),
+  'time-picker': entry('time-picker', '时间选择 TimePicker', 'DSTimePicker', 'src/design-system/primitives/DateTime/TimePicker.tsx'),
   'color-area': entry('color-area', '颜色区域 ColorArea', 'DSColorArea', 'src/design-system/primitives/Colors/index.tsx'),
   'color-field': entry('color-field', '颜色字段 ColorField', 'DSColorField', 'src/design-system/primitives/Colors/index.tsx'),
   'color-picker': entry('color-picker', '颜色选择器 ColorPicker', 'DSColorPicker', 'src/design-system/primitives/Colors/ColorPicker.tsx'),
@@ -73,6 +79,32 @@ export const RUNTIME_COMPONENT_REGISTRY: Readonly<Record<string, RuntimeComponen
   checkbox: entry('checkbox', '复选框 Checkbox', 'DSCheckbox', 'src/design-system/primitives/Forms/index.tsx'),
   radio: entry('radio', '单选框 Radio', 'DSRadio', 'src/design-system/primitives/Forms/index.tsx'),
   switch: entry('switch', '开关 Switch', 'DSSwitch', 'src/design-system/primitives/Forms/index.tsx'),
+  'cascader': entry('cascader', '级联选择器 DSCascader', 'DSCascader', 'src/design-system/primitives/Collections/Additional.tsx'),
+  'descriptions': entry('descriptions', '描述列表 DSDescriptions', 'DSDescriptions', 'src/design-system/primitives/Content/index.tsx'),
+  'dropdown': entry('dropdown', '下拉菜单 DSDropdown', 'DSDropdown', 'src/design-system/primitives/Collections/index.tsx'),
+  'steps': entry('steps', '步骤条 DSSteps', 'DSSteps', 'src/design-system/primitives/Collections/Additional.tsx'),
+  'message': entry('message', '消息提示 DSMessage', 'DSMessage', 'src/design-system/primitives/Feedback/index.tsx'),
+  'popconfirm': entry('popconfirm', '气泡确认 DSPopconfirm', 'DSPopconfirm', 'src/design-system/primitives/Collections/Additional.tsx'),
+  'card': entry('card', '卡片 DSCard', 'DSCard', 'src/design-system/primitives/Content/index.tsx'),
+  'grid': entry('grid', '网格 DSGrid', 'DSGrid', 'src/design-system/primitives/Content/index.tsx'),
+  'space': entry('space', '间距 DSSpace', 'DSSpace', 'src/design-system/primitives/Content/index.tsx'),
+  'stack': entry('stack', '堆叠布局 DSStack', 'DSStack', 'src/design-system/primitives/Content/index.tsx'),
+  'page-container': entry('page-container', '页面容器 DSPageContainer', 'DSPageContainer', 'src/design-system/primitives/Content/index.tsx'),
+  'resizable-panel': entry('resizable-panel', '可调整面板 DSResizablePanel', 'DSResizablePanel', 'src/design-system/primitives/Collections/Additional.tsx'),
+  'image-preview': entry('image-preview', '图片预览 DSImagePreview', 'DSImagePreview', 'src/design-system/primitives/Collections/Additional.tsx'),
+  'avatar': entry('avatar', '头像 DSAvatar', 'DSAvatar', 'src/design-system/primitives/Content/index.tsx'),
+  'file-list': entry('file-list', '文件列表 DSFileList', 'DSFileList', 'src/design-system/primitives/Content/index.tsx'),
+  'button-group': entry('button-group', '按钮组 DSButtonGroup', 'DSButtonGroup', 'src/design-system/primitives/Collections/Additional.tsx'),
+  'input-group': entry('input-group', '输入框组 DSInputGroup', 'DSInputGroup', 'src/design-system/primitives/Collections/Additional.tsx'),
+  'input-otp': entry('input-otp', '验证码输入 DSInputOTP', 'DSInputOTP', 'src/design-system/primitives/Collections/Additional.tsx'),
+  'kbd': entry('kbd', '键盘按键 DSKbd', 'DSKbd', 'src/design-system/primitives/Content/index.tsx'),
+  'progress-circle': entry('progress-circle', '环形进度 DSProgressCircle', 'DSProgressCircle', 'src/design-system/primitives/Feedback/index.tsx'),
+  'scroll-shadow': entry('scroll-shadow', '滚动阴影 DSScrollShadow', 'DSScrollShadow', 'src/design-system/primitives/Content/index.tsx'),
+  'skeleton': entry('skeleton', '骨架屏 DSSkeleton', 'DSSkeleton', 'src/design-system/primitives/Content/index.tsx'),
+  'surface': entry('surface', '内容表面 DSSurface', 'DSSurface', 'src/design-system/primitives/Content/index.tsx'),
+  'modal': entry('modal', '模态框 DSModal', 'DSModal', 'src/design-system/primitives/Collections/Additional.tsx'),
+  'alert-dialog': entry('alert-dialog', '警告对话框 DSAlertDialog', 'DSAlertDialog', 'src/design-system/primitives/Collections/Additional.tsx'),
+  'close-button': entry('close-button', '关闭按钮 DSCloseButton', 'DSCloseButton', 'src/design-system/primitives/Collections/Additional.tsx'),
   icon: entry('icon', '图标 Icon', 'DSIcon', 'src/runtime/vendor/runtime.js'),
 })
 

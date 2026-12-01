@@ -1,67 +1,180 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://guokexin.example/schemas/design-system-1.json",
-  "title": "国科信设计系统 Manifest",
+  "$id": "urn:design-workspace:schema:design-system:1",
+  "title": "Design system manifest",
   "type": "object",
   "additionalProperties": false,
-  "required": ["schemaVersion", "name", "platform", "profile", "constructionStyle", "modes", "brand", "appUi", "tokens", "icons", "components", "releasePolicy"],
+  "required": [
+    "schemaVersion",
+    "name",
+    "platform",
+    "profile",
+    "constructionStyle",
+    "modes",
+    "brand",
+    "appUi",
+    "tokens",
+    "icons",
+    "components",
+    "releasePolicy"
+  ],
   "properties": {
-    "$schema": { "type": "string" },
-    "schemaVersion": { "const": "design-system/1" },
-    "name": { "type": "string", "minLength": 1 },
-    "platform": { "const": "web" },
-    "profile": { "type": "string", "minLength": 1 },
-    "constructionStyle": { "enum": ["filled", "outlined", "hybrid"] },
-    "modes": { "type": "array", "items": { "enum": ["light", "dark"] }, "minItems": 1, "uniqueItems": true },
+    "$schema": {
+      "type": "string"
+    },
+    "schemaVersion": {
+      "const": "design-system/1"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "platform": {
+      "const": "web"
+    },
+    "profile": {
+      "type": "string",
+      "minLength": 1
+    },
+    "constructionStyle": {
+      "enum": [
+        "filled",
+        "outlined",
+        "hybrid"
+      ]
+    },
+    "modes": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "light",
+          "dark"
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
     "brand": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["primary", "hover", "active", "subtle"],
+      "required": [
+        "primary",
+        "hover",
+        "active",
+        "subtle"
+      ],
       "properties": {
-        "primary": { "$ref": "#/$defs/hex" },
-        "hover": { "$ref": "#/$defs/hex" },
-        "active": { "$ref": "#/$defs/hex" },
-        "subtle": { "$ref": "#/$defs/hex" }
+        "primary": {
+          "$ref": "#/$defs/hex"
+        },
+        "hover": {
+          "$ref": "#/$defs/hex"
+        },
+        "active": {
+          "$ref": "#/$defs/hex"
+        },
+        "subtle": {
+          "$ref": "#/$defs/hex"
+        }
       }
     },
-    "appUi": { "$ref": "#/$defs/sourceRecord" },
-    "tokens": { "type": "object" },
-    "icons": { "type": "object" },
+    "appUi": {
+      "$ref": "#/$defs/sourceRecord"
+    },
+    "tokens": {
+      "type": "object"
+    },
+    "icons": {
+      "type": "object"
+    },
     "components": {
       "type": "object",
-      "required": ["registry", "assetManifest", "matrix", "foundationCoverage", "projectScope"],
+      "required": [
+        "registry",
+        "assetManifest",
+        "matrix",
+        "foundationCoverage",
+        "projectScope"
+      ],
       "properties": {
-        "registry": { "type": "string" },
-        "assetManifest": { "type": "string" },
-        "matrix": { "type": "string" },
+        "registry": {
+          "type": "string"
+        },
+        "assetManifest": {
+          "type": "string"
+        },
+        "matrix": {
+          "type": "string"
+        },
         "foundationCoverage": {
           "type": "object",
           "additionalProperties": false,
-          "required": ["source", "schema", "validator", "familyCount", "infrastructureCount"],
+          "required": [
+            "source",
+            "schema",
+            "validator",
+            "familyCount",
+            "infrastructureCount"
+          ],
           "properties": {
-            "source": { "type": "string" },
-            "schema": { "type": "string" },
-            "validator": { "type": "string" },
-            "familyCount": { "const": 54 },
-            "infrastructureCount": { "const": 6 }
+            "source": {
+              "type": "string"
+            },
+            "schema": {
+              "type": "string"
+            },
+            "validator": {
+              "type": "string"
+            },
+            "familyCount": {
+              "const": 54
+            },
+            "infrastructureCount": {
+              "const": 6
+            }
           }
         },
-        "projectScope": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
-        "publicButtonApi": { "type": "string" },
-        "buttonImplementation": { "type": "string" }
+        "projectScope": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "publicButtonApi": {
+          "type": "string"
+        },
+        "buttonImplementation": {
+          "type": "string"
+        }
       }
     },
-    "releasePolicy": { "type": "object" }
+    "releasePolicy": {
+      "type": "object"
+    }
   },
   "$defs": {
-    "hex": { "type": "string", "pattern": "^#[0-9A-F]{6}$" },
+    "hex": {
+      "type": "string",
+      "pattern": "^#[0-9A-F]{6}$"
+    },
     "sourceRecord": {
       "type": "object",
-      "required": ["tokenNamespace", "source", "inheritsProjectBrand"],
+      "required": [
+        "tokenNamespace",
+        "source",
+        "inheritsProjectBrand"
+      ],
       "properties": {
-        "tokenNamespace": { "const": "--app-" },
-        "source": { "type": "string" },
-        "inheritsProjectBrand": { "const": false }
+        "tokenNamespace": {
+          "const": "--app-"
+        },
+        "source": {
+          "type": "string"
+        },
+        "inheritsProjectBrand": {
+          "const": false
+        }
       }
     }
   }

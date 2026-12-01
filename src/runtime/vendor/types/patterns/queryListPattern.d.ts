@@ -97,22 +97,6 @@ export interface ProjectQueryListPattern {
 }
 /** 平台默认（全部 platform-default / candidate）：不包含任何项目专属值 */
 export declare function platformDefaultQueryListPattern(): ProjectQueryListPattern;
-/**
- * GKX（guokexin）查询列表 Pattern 候选：
- * - 布局数值来源：DESIGN.md（Layout 章节：内容最大宽度 1160px、默认内边距
- *   50/44/72、间距基线 4/8/12/16/24、断点 1050/820/620、Table 容器内滚动、
- *   任务顺序「筛选 → 操作 → 表格 → 分页」）与 1440 真实截图观察；
- * - 仅作为候选：确认（confirmQueryListPattern）后才可进入正式发布；
- * - 截图（单一 1440 档）无法证明 tablet / compact 的行为 → 标记
- *   platform-default（断点数值本身来自 DESIGN.md 记录）。
- */
-export declare function gkxQueryListPatternCandidate(): ProjectQueryListPattern;
-/**
- * 测试客户 B 的 Pattern（明确标注测试用途）：
- * 与 GKX 排版刻意不同（筛选两列 / 分页居中 / plain 容器 / 顶部对齐页头），
- * 用于验证「切换项目 = 排版变化，而非只换颜色」；不冒充真实客户规范。
- */
-export declare function testQueryListPatternCandidate(): ProjectQueryListPattern;
 /** Draft 修复完成后进入 Review；Review 不得编译为发布产物。 */
 export declare function markQueryListPatternForReview(pattern: ProjectQueryListPattern, opts: {
     now: string;

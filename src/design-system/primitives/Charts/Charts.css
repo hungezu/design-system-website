@@ -1,0 +1,37 @@
+/* shadcn/ui chart presentation adapted to local PreviewScope; no global theme reset. */
+.owned-chart { box-sizing:border-box; width:100%; min-width:0; margin:0; padding:16px; color:var(--chart-text); background:var(--chart-surface); border:1px solid var(--chart-grid); border-radius:var(--radius-container); font-family:var(--preview-font-family,var(--bds-font,inherit)); }
+.owned-chart figcaption { margin-bottom:12px; font-size:16px; line-height:24px; font-weight:600; }
+.owned-chart figcaption small { display:block; color:var(--chart-axis); font-size:12px; line-height:20px; font-weight:400; }
+.owned-chart--embedded { padding:0; border:0; border-radius:0; background:transparent; }
+.owned-chart--embedded figcaption { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+.owned-chart .owned-chart__series-sample { display:inline-block; vertical-align:middle; margin-inline-end:6px; }
+.owned-chart__canvas { width:100%; min-width:0; min-height:220px; }
+.owned-chart__series {
+  /* The chart can preview another surface without changing its host theme.
+     Resolve this local action's roles against that same chart surface too. */
+  --button-neutral-ghost-text-default:var(--chart-text);
+  --button-text-hover:var(--chart-text);
+  --button-text-active:var(--chart-text);
+  --button-neutral-ghost-bg-hover:var(--chart-hover);
+  --button-neutral-ghost-bg-active:var(--chart-hover);
+  --bds-focus-ring:var(--chart-focus);
+  display:flex; flex-wrap:wrap; gap:8px; margin-bottom:8px;
+}
+.owned-chart__series [aria-pressed="false"] { text-decoration:line-through; text-decoration-thickness:1px; }
+.owned-chart .recharts-cartesian-axis-tick text,.owned-chart .recharts-polar-angle-axis-tick text,.owned-chart .recharts-polar-radius-axis-tick text { fill:var(--chart-axis); }
+.owned-chart .recharts-cartesian-grid line,.owned-chart .recharts-polar-grid-angle line,.owned-chart .recharts-polar-grid-concentric path { stroke:var(--chart-grid); }
+.owned-chart .recharts-tooltip-wrapper { font-family:inherit; font-size:12px; line-height:20px; }
+.owned-chart svg.recharts-surface[role="application"]:focus:not(:focus-visible) { outline:none; }
+.owned-chart .recharts-surface:focus-visible,.owned-chart [tabindex]:focus-visible { outline:2px solid var(--chart-focus); outline-offset:2px; }
+.owned-chart__note { color:var(--chart-axis); font-size:12px; line-height:20px; }
+.owned-chart__data { margin-top:12px; font-size:12px; line-height:20px; }
+.owned-chart__data summary { cursor:pointer; }
+.owned-chart__data summary:focus-visible { outline:2px solid var(--chart-focus); outline-offset:2px; }
+.owned-chart__data :is(th,td) { font-variant-numeric:tabular-nums; }
+.owned-chart__data[open] summary { margin-bottom:8px; }
+.chart-theme-preview { margin-top:20px; min-width:0; }
+.chart-theme-preview__choices { display:flex; flex-wrap:wrap; gap:8px; margin:12px 0; }
+.chart-example { box-sizing:border-box; display:grid; grid-template-columns:minmax(0,1fr); gap:16px; width:100%; min-width:0; }
+.chart-example__notice { min-width:0; margin-top:0; overflow-wrap:anywhere; }
+.chart-example .owned-chart figcaption,.chart-example .owned-chart__data { overflow-wrap:anywhere; }
+.chart-example > .owned-chart > :is(.owned-loading,.owned-empty,.owned-alert) { box-sizing:border-box; width:100%; min-height:280px; }

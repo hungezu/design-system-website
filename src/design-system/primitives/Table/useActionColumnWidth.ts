@@ -5,7 +5,8 @@ import { observeHorizontalOverflow } from './observeHorizontalOverflow'
 export function useActionColumnWidth() {
   const ref = useRef<HTMLDivElement>(null)
   const [width, setWidth] = useState<number>()
-  useLayoutEffect(() => ref.current ? observeHorizontalOverflow(ref.current) : undefined, [])
+  const [overflow, setOverflow] = useState(false)
+  useLayoutEffect(() => ref.current ? observeHorizontalOverflow(ref.current, setOverflow) : undefined, [])
   useLayoutEffect(() => {
     const root = ref.current
     if (!root) return
@@ -28,5 +29,5 @@ export function useActionColumnWidth() {
     void document.fonts?.ready.then(measure)
     return () => { active = false; observer?.disconnect() }
   })
-  return { ref, width }
+  return { ref, width, overflow }
 }

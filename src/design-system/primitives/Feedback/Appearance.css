@@ -1,0 +1,53 @@
+/* Opt-in visual recipes shared by labels, alerts and notification cards. */
+.owned-feedback-appearance{--appearance-accent:var(--bds-info,var(--bds-brand,var(--brand-primary)));--appearance-ink:var(--button-brand-ghost-text-default,var(--text-primary));--appearance-solid:var(--appearance-ink)}
+.owned-feedback-appearance[data-tone=neutral]{--appearance-accent:var(--bds-text-secondary,var(--text-secondary));--appearance-ink:var(--bds-text-primary,var(--text-primary))}
+.owned-feedback-appearance[data-tone=success]{--appearance-accent:var(--bds-success,var(--status-success));--appearance-ink:var(--bds-success-text,var(--status-success-text))}
+.owned-feedback-appearance[data-tone=warning]{--appearance-accent:var(--bds-warning,var(--status-warning));--appearance-ink:var(--bds-warning-text,var(--status-warning-text))}
+.owned-feedback-appearance[data-tone=error]{--appearance-accent:var(--bds-danger,var(--status-error));--appearance-ink:var(--bds-danger-text,var(--status-error-text))}
+.owned-feedback-appearance[data-tone=neutral]{--feedback-soft-ink:var(--feedback-readable-soft-neutral);--feedback-outline-ink:var(--feedback-readable-outline-neutral)}
+.owned-feedback-appearance[data-tone=info]{--feedback-soft-ink:var(--feedback-readable-soft-info);--feedback-outline-ink:var(--feedback-readable-outline-info)}
+.owned-feedback-appearance[data-tone=success]{--feedback-soft-ink:var(--feedback-readable-soft-success);--feedback-outline-ink:var(--feedback-readable-outline-success)}
+.owned-feedback-appearance[data-tone=warning]{--feedback-soft-ink:var(--feedback-readable-soft-warning);--feedback-outline-ink:var(--feedback-readable-outline-warning)}
+.owned-feedback-appearance[data-tone=error]{--feedback-soft-ink:var(--feedback-readable-soft-error);--feedback-outline-ink:var(--feedback-readable-outline-error)}
+.owned-feedback-appearance[data-appearance]{box-sizing:border-box;min-inline-size:0;overflow-wrap:anywhere;--feedback-ink:var(--appearance-ink)}
+.owned-feedback-appearance[data-appearance=soft]{color:var(--feedback-outline-ink,var(--appearance-ink));background:var(--bds-bg-surface,var(--surface-primary));border:1px solid transparent}
+@supports (color:color-mix(in srgb,black,white)) {
+  .owned-feedback-appearance[data-appearance=soft]{color:var(--feedback-soft-ink,color-mix(in srgb,var(--appearance-ink) 82%,var(--text-primary)));background:color-mix(in srgb,var(--appearance-accent) 8%,var(--bds-bg-surface,var(--surface-primary)))}
+}
+.owned-feedback-appearance[data-appearance=outline]{color:var(--feedback-outline-ink,var(--appearance-ink));background:var(--bds-bg-surface,var(--surface-primary));border:1px solid currentColor;box-shadow:none}
+.owned-feedback-appearance[data-appearance=filled] {
+  /* Older engines use the project's readable text/surface pair in reverse.
+     The semantic border and icon still identify the feedback. */
+  color:var(--bds-bg-surface,var(--surface-primary));
+  background:var(--bds-text-primary,var(--text-primary));
+  border:1px solid var(--appearance-solid);
+  --feedback-ink:currentColor;
+  box-shadow:none;
+}
+@supports (color:color(from white xyz-d65 calc(max(0,sign(.17913 - y)) * .9505) y z)) {
+  .owned-feedback-appearance[data-appearance=filled] {
+    /* The WCAG crossover is the luminance where black and white have equal contrast. */
+    --feedback-lightness:max(0,sign(.17913 - y));
+    color:color(from var(--appearance-solid) xyz-d65 calc(var(--feedback-lightness) * .9505) var(--feedback-lightness) calc(var(--feedback-lightness) * 1.089));
+    background:var(--appearance-solid);
+  }
+}
+@supports (color:contrast-color(black)) {
+  .owned-feedback-appearance[data-appearance=filled] {
+    color:contrast-color(var(--appearance-solid));
+    background:var(--appearance-solid);
+  }
+}
+.owned-feedback-appearance[data-appearance] .owned-alert__content strong,.owned-feedback-appearance[data-appearance] .owned-alert__content>div{color:inherit}
+.owned-feedback-appearance[data-appearance] :is(.owned-notification__description,.owned-feedback-icon,.owned-icon-action){color:inherit}
+.owned-feedback-appearance[data-appearance=filled] .owned-icon-action:focus-visible,.owned-feedback-appearance[data-appearance=filled] .owned-icon-action[data-focus-visible]{outline:2px solid currentColor;outline-offset:2px}
+.owned-feedback-appearance[data-appearance=filled] .owned-icon-action:hover:not([data-disabled]){background:color-mix(in srgb,currentColor 16%,transparent)}
+.owned-tag[data-appearance],.owned-badge[data-appearance]{max-inline-size:100%;white-space:normal;vertical-align:middle}
+.owned-tag[data-appearance][data-disabled]{color:var(--bds-text-disabled,var(--text-tertiary));background:var(--bds-control-bg-disabled,var(--surface-secondary));border-color:var(--bds-border,var(--border-default))}
+.owned-alert[data-compact],.owned-notification[data-compact],.owned-message[data-compact]{padding:var(--spacing-8,8px) var(--spacing-12,12px);gap:var(--spacing-8,8px)}
+.owned-message[data-appearance]{max-inline-size:100%;flex-wrap:wrap}
+.owned-message[data-appearance] > :is(strong,span){color:inherit}
+@media(forced-colors:active){.owned-feedback-appearance[data-appearance]{color:CanvasText;background:Canvas;border:1px solid CanvasText;box-shadow:none;--feedback-ink:CanvasText}}
+
+/* Compact inline feedback has a genuinely tighter rhythm than its default. */
+.owned-message[data-compact]{min-height:0;padding:var(--spacing-4,4px) var(--spacing-8,8px);gap:var(--spacing-4,4px)}

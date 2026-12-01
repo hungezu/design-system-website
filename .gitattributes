@@ -1,0 +1,3 @@
+# The public runtime and its type declarations use the checked-in source bytes.
+* -text
+*.tgz binary

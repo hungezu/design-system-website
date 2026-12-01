@@ -1,4 +1,3 @@
-/* ../../trae_projects/b-design-spec-workbench/src/styles/preview.css */
 .bds-scope {
   font-family: var(--bds-font, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans GB", "Microsoft YaHei UI", "Microsoft YaHei", sans-serif);
   color: var(--bds-text-primary, var(--bds-text, #1f2329));
@@ -306,7 +305,7 @@
   font-size: var(--bds-fs-caption, 12px);
   color: var(--bds-text-secondary, var(--bds-text-2, #646a73));
 }
-.ds-btn:where(:not(.gkx-button)) {
+.ds-btn:where(:not(.ds-public-button)) {
   appearance: none;
   cursor: pointer;
   font-family: inherit;
@@ -337,101 +336,101 @@
 .ds-btn__label {
   order: 0;
 }
-.ds-btn:where(:not(.gkx-button)):focus-visible {
+.ds-btn:where(:not(.ds-public-button)):focus-visible {
   outline: var(--bds-btn-focus-w, 2px) solid var(--bds-focus-ring, #2563eb);
   outline-offset: var(--bds-btn-focus-offset, 2px);
 }
-.ds-btn:where(:not(.gkx-button)):disabled {
+.ds-btn:where(:not(.ds-public-button)):disabled {
   cursor: not-allowed;
 }
-.ds-btn--sm:where(:not(.gkx-button)) {
+.ds-btn--sm:where(:not(.ds-public-button)) {
   height: var(--bds-ctrl-sm, 24px);
   padding: 0 var(--bds-btn-pad-sm, 10px);
   font-size: var(--bds-fs-caption, 12px);
 }
-.ds-btn--md:where(:not(.gkx-button)) {
+.ds-btn--md:where(:not(.ds-public-button)) {
   height: var(--bds-ctrl-md, 32px);
   padding: 0 var(--bds-btn-pad-md, 14px);
 }
-.ds-btn--lg:where(:not(.gkx-button)) {
+.ds-btn--lg:where(:not(.ds-public-button)) {
   height: var(--bds-ctrl-lg, 40px);
   padding: 0 var(--bds-btn-pad-lg, 18px);
   font-size: var(--bds-fs-body, 14px);
 }
-.ds-btn--icon-only:where(:not(.gkx-button)).ds-btn--sm:where(:not(.gkx-button)) {
+.ds-btn--icon-only:where(:not(.ds-public-button)).ds-btn--sm:where(:not(.ds-public-button)) {
   width: var(--bds-btn-icon-only-sm, 24px);
   padding: 0;
 }
-.ds-btn--icon-only:where(:not(.gkx-button)).ds-btn--md:where(:not(.gkx-button)) {
+.ds-btn--icon-only:where(:not(.ds-public-button)).ds-btn--md:where(:not(.ds-public-button)) {
   width: var(--bds-btn-icon-only-md, 32px);
   padding: 0;
 }
-.ds-btn--icon-only:where(:not(.gkx-button)).ds-btn--lg:where(:not(.gkx-button)) {
+.ds-btn--icon-only:where(:not(.ds-public-button)).ds-btn--lg:where(:not(.ds-public-button)) {
   width: var(--bds-btn-icon-only-lg, 40px);
   padding: 0;
 }
-.ds-btn--primary:where(:not(.gkx-button)).ds-btn--sem-default:where(:not(.gkx-button)) {
+.ds-btn--primary:where(:not(.ds-public-button)).ds-btn--sem-default:where(:not(.ds-public-button)) {
   background-color: var(--bds-btn-primary-bg, #2563eb);
   color: var(--bds-btn-primary-text, #fff);
 }
-.ds-btn--primary:where(:not(.gkx-button)).ds-btn--sem-default:where(:not(.gkx-button)):hover:not(:disabled) {
+.ds-btn--primary:where(:not(.ds-public-button)).ds-btn--sem-default:where(:not(.ds-public-button)):hover:not(:disabled) {
   background: var(--bds-btn-primary-bg-hover, #2563eb);
 }
-.ds-btn--primary:where(:not(.gkx-button)).ds-btn--sem-default:where(:not(.gkx-button)):active:not(:disabled) {
+.ds-btn--primary:where(:not(.ds-public-button)).ds-btn--sem-default:where(:not(.ds-public-button)):active:not(:disabled) {
   background: var(--bds-btn-primary-bg-pressed, #2563eb);
 }
-.ds-btn--primary:where(:not(.gkx-button)).ds-btn--sem-default:where(:not(.gkx-button)):disabled {
+.ds-btn--primary:where(:not(.ds-public-button)).ds-btn--sem-default:where(:not(.ds-public-button)):disabled {
   background-color: var(--bds-btn-primary-bg-disabled, #2563eb);
   color: var(--bds-btn-primary-text, #fff);
 }
-.ds-btn--primary:where(:not(.gkx-button)).ds-btn--sem-danger:where(:not(.gkx-button)) {
+.ds-btn--primary:where(:not(.ds-public-button)).ds-btn--sem-danger:where(:not(.ds-public-button)) {
   background-color: var(--bds-btn-danger-bg, #f53f3f);
   color: var(--bds-on-brand, var(--text-on-brand));
 }
-.ds-btn--primary:where(:not(.gkx-button)).ds-btn--sem-danger:where(:not(.gkx-button)):hover:not(:disabled) {
+.ds-btn--primary:where(:not(.ds-public-button)).ds-btn--sem-danger:where(:not(.ds-public-button)):hover:not(:disabled) {
   background: var(--bds-btn-danger-bg-hover, #f53f3f);
 }
-.ds-btn--primary:where(:not(.gkx-button)).ds-btn--sem-danger:where(:not(.gkx-button)):active:not(:disabled) {
+.ds-btn--primary:where(:not(.ds-public-button)).ds-btn--sem-danger:where(:not(.ds-public-button)):active:not(:disabled) {
   background: var(--bds-btn-danger-bg-pressed, #f53f3f);
 }
-.ds-btn--primary:where(:not(.gkx-button)).ds-btn--sem-danger:where(:not(.gkx-button)):disabled {
+.ds-btn--primary:where(:not(.ds-public-button)).ds-btn--sem-danger:where(:not(.ds-public-button)):disabled {
   background: var(--bds-btn-danger-bg-disabled, #f53f3f);
   color: var(--bds-on-brand, var(--text-on-brand));
 }
-.ds-btn--secondary:where(:not(.gkx-button)) {
+.ds-btn--secondary:where(:not(.ds-public-button)) {
   background-color: var(--bds-btn-sec-bg, #fff);
   color: var(--bds-btn-sec-text, #1f2329);
   border-color: var(--bds-btn-sec-border, #c9cdd4);
 }
-.ds-btn--secondary:where(:not(.gkx-button)):hover:not(:disabled) {
+.ds-btn--secondary:where(:not(.ds-public-button)):hover:not(:disabled) {
   background-color: var(--bds-btn-sec-bg-hover, #f0f2f5);
   color: var(--bds-btn-sec-text-hover, #1f2329);
   border-color: var(--bds-btn-sec-border-hover, #c9cdd4);
 }
-.ds-btn--secondary:where(:not(.gkx-button)):active:not(:disabled) {
+.ds-btn--secondary:where(:not(.ds-public-button)):active:not(:disabled) {
   background-color: var(--bds-btn-sec-bg-pressed, #f0f2f5);
   color: var(--bds-btn-sec-text-pressed, #1f2329);
   border-color: var(--bds-btn-sec-border-pressed, #c9cdd4);
 }
-.ds-btn--secondary:where(:not(.gkx-button)).ds-btn--sem-danger:where(:not(.gkx-button)) {
+.ds-btn--secondary:where(:not(.ds-public-button)).ds-btn--sem-danger:where(:not(.ds-public-button)) {
   background-color: var(--bds-btn-sec-danger-bg, #fff);
   color: var(--bds-btn-sec-danger-text, #f53f3f);
   border-color: var(--bds-btn-sec-danger-border, #f53f3f);
 }
-.ds-btn--secondary:where(:not(.gkx-button)).ds-btn--sem-danger:where(:not(.gkx-button)):hover:not(:disabled) {
+.ds-btn--secondary:where(:not(.ds-public-button)).ds-btn--sem-danger:where(:not(.ds-public-button)):hover:not(:disabled) {
   background-color: var(--bds-btn-sec-danger-bg-hover, #f0f2f5);
   color: var(--bds-btn-sec-danger-text-hover, #f53f3f);
   border-color: var(--bds-btn-sec-danger-border-hover, #f53f3f);
 }
-.ds-btn--secondary:where(:not(.gkx-button)).ds-btn--sem-danger:where(:not(.gkx-button)):active:not(:disabled) {
+.ds-btn--secondary:where(:not(.ds-public-button)).ds-btn--sem-danger:where(:not(.ds-public-button)):active:not(:disabled) {
   background-color: var(--bds-btn-sec-danger-bg-pressed, #f0f2f5);
   color: var(--bds-btn-sec-danger-text-pressed, #f53f3f);
   border-color: var(--bds-btn-sec-danger-border-pressed, #f53f3f);
 }
-.ds-btn--secondary:where(:not(.gkx-button)):disabled {
+.ds-btn--secondary:where(:not(.ds-public-button)):disabled {
   opacity: 0.55;
 }
-.ds-btn--secondary:where(:not(.gkx-button)).is-outlined {
+.ds-btn--secondary:where(:not(.ds-public-button)).is-outlined {
   --bds-btn-sec-bg: var(--bds-bg-surface, #fff);
   --bds-btn-sec-bg-hover: var(--bds-bg-surface, #fff);
   --bds-btn-sec-bg-pressed: var(--bds-bg-surface, #fff);
@@ -451,7 +450,7 @@
   --bds-btn-sec-danger-border-hover: var(--bds-btn-danger-bg-hover, #f53f3f);
   --bds-btn-sec-danger-border-pressed: var(--bds-btn-danger-bg-pressed, #f53f3f);
 }
-.ds-btn--secondary:where(:not(.gkx-button)).is-soft {
+.ds-btn--secondary:where(:not(.ds-public-button)).is-soft {
   --bds-btn-sec-bg: var(--bds-fill-hover, var(--bds-bg-hover, #f0f2f5));
   --bds-btn-sec-bg-hover: var(--bds-btn-soft-bg-hover, #e7e8eb);
   --bds-btn-sec-bg-pressed: var(--bds-btn-soft-bg-pressed, #dcdde1);
@@ -471,21 +470,21 @@
   --bds-btn-sec-danger-border-hover: transparent;
   --bds-btn-sec-danger-border-pressed: transparent;
 }
-.ds-btn--tertiary:where(:not(.gkx-button)) {
+.ds-btn--tertiary:where(:not(.ds-public-button)) {
   background: transparent;
   color: var(--bds-text-primary, var(--bds-text, #1f2329));
   border-color: transparent;
 }
-.ds-btn--tertiary:where(:not(.gkx-button)):hover:not(:disabled) {
+.ds-btn--tertiary:where(:not(.ds-public-button)):hover:not(:disabled) {
   background: var(--bds-btn-ter-bg-hover, #f0f2f5);
 }
-.ds-btn--tertiary:where(:not(.gkx-button)).ds-btn--sem-danger:where(:not(.gkx-button)) {
+.ds-btn--tertiary:where(:not(.ds-public-button)).ds-btn--sem-danger:where(:not(.ds-public-button)) {
   color: var(--bds-btn-danger-outlined-text, #f53f3f);
 }
-.ds-btn--tertiary:where(:not(.gkx-button)).ds-btn--sem-danger:where(:not(.gkx-button)):hover:not(:disabled) {
+.ds-btn--tertiary:where(:not(.ds-public-button)).ds-btn--sem-danger:where(:not(.ds-public-button)):hover:not(:disabled) {
   background: var(--bds-btn-ter-danger-bg-hover, #fef0f0);
 }
-.ds-btn--tertiary:where(:not(.gkx-button)):disabled {
+.ds-btn--tertiary:where(:not(.ds-public-button)):disabled {
   opacity: 0.55;
 }
 .ds-select {
@@ -1154,7 +1153,7 @@
   min-height: var(--bds-pg-item-size, 32px);
   font-size: var(--bds-typo-pagination-text-size, 14px);
 }
-.ds-pagination .ds-btn--icon-only:where(:not(.gkx-button)).ds-pagination__btn {
+.ds-pagination .ds-btn--icon-only:where(:not(.ds-public-button)).ds-pagination__btn {
   width: var(--bds-pg-item-size, 32px);
   min-width: var(--bds-pg-item-size, 32px);
   padding: 0;
@@ -1435,7 +1434,7 @@
   margin-left: auto;
 }
 .list-bulk [data-bulk-action][data-danger] .ds-btn__label,
-.list-bulk .ds-btn--danger:where(:not(.gkx-button)) {
+.list-bulk .ds-btn--danger:where(:not(.ds-public-button)) {
   color: var(--bds-bulk-danger-color, #f53f3f);
 }
 .list-bulk__result {
@@ -1486,7 +1485,7 @@
     padding-bottom: 2px;
     scrollbar-width: thin;
   }
-  .list-toolbar__right .ds-btn:where(:not(.gkx-button)) {
+  .list-toolbar__right .ds-btn:where(:not(.ds-public-button)) {
     flex: none;
   }
   .list-bulk {
@@ -1716,7 +1715,7 @@
   .qf-footer {
     flex-wrap: wrap;
   }
-  .qf-footer .ds-btn:where(:not(.gkx-button)) {
+  .qf-footer .ds-btn:where(:not(.ds-public-button)) {
     flex: none;
   }
 }

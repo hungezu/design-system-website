@@ -1,43 +1,41 @@
-# 设计规范管理平台
+# 设计规范组件库 1.0.30
 
-在线公开演示：https://hungezu.github.io/design-system-website/
+本分支提供 React 组件库通用源码、两个可本地安装的 npm 包，以及可以启动的示例应用。目录覆盖 157 个组件条目，其中 4 个为兼容入口。示例包括 13 种图表，以及资源列表、资源详情、编辑表单、数据看板、任务看板、树形管理、日程和 AI 对话 8 个场景。
 
-公开演示不需要登录，保留组件、交互模式、页面模板和项目视觉预览；账号、成员权限、发布和服务端写入仅在本地完整工作区中启用。
+## 运行示例
 
-React / React Aria / TypeScript / Vite + Node 24 / SQLite 设计规范协作工作区。
+使用 Node.js 24 和 npm。在分支根目录执行以下命令，打开终端给出的本地地址，即可切换场景、组件及变体。
 
 ```sh
+cd examples
 npm install
 npm run dev
 ```
 
-默认入口：`http://127.0.0.1:5173`。`npm run dev` 同时启动前端和 API。首次访问使用 `.workspace/setup-token.txt` 中的一次性初始化码，自行创建管理员账号。账号、成员、主题和新版本保存在服务器 SQLite 中。
+组件的 1,161 份调用示例可直接查看 TSX。示例应用使用仓库内的安装包和合成数据，无需平台账号。[示例说明](examples/README.md)
 
-[账号、权限、旧数据与部署说明](docs/ACCESS-AND-DEPLOYMENT.md)
+## 在 React 项目中使用
 
-[将项目规范交给 AI：文件选择、使用方式与验证](docs/AI-DESIGN-MD.md)。已就绪项目版本提供“下载 AI 设计规范”；新组件包内包含同一份 DESIGN.md。可运行 `npm run verify:design-md` 做独立消费验证。
-
-## 验证与交付
+将所需的归档下载到项目目录，从本地文件安装。组件和图表使用通用组件包，复用此仓库的业务场景时安装配套场景包。
 
 ```sh
-npm test
-npm run test:access
-npm run validate:coverage
-npm run typecheck:server
-npm run build
-npm run lint
-npm run storybook:build
-npm run delivery:build
+npm install ./design-workspace-catalog-acceptance-1.0.30.tgz
 ```
 
-- [执行计划与任务状态](docs/PROJECT-PLAN.md)
-- [本地候选交付与独立消费](docs/LOCAL-STABLE.md)
-- [核心组件验收映射](docs/acceptance/local-stable/CORE-COMPONENTS.md)
-- [React Aria 54 个基础家族覆盖清单](docs/acceptance/react-aria/coverage.json)
-- [最终验收记录](docs/acceptance/local-stable/FINAL-RECHECK.md)
-- [项目组件包生成与前端接入](docs/PROJECT-DELIVERY-IMPLEMENTATION.md)
-- [外部扩展接入状态](docs/EXTERNAL-INTEGRATIONS.md)
+完整的导入、样式和主题配置见[组件调用示例](examples/components/)与[场景入口](examples/scenes/)。
 
-`consumer/` 是独立 npm 项目，使用 `artifacts/local-stable` 生成的 tarball；它不引用管理站源码。安装后 `npm run build` 同时检查类型并生成可部署的静态消费侧页面。
+| 安装包 | SHA-256 |
+| --- | --- |
+| [通用组件包](packages/design-workspace-catalog-acceptance-1.0.30.tgz) | `7f1ffe090358b0bce2b6978133e9cca7a22ff1c7166e283b1075f313a06532b5` |
+| [场景包](packages/design-workspace-scene-generation-sample-1.0.30.tgz) | `88e54dff74617b0b61b17ef72dc102dc8d3074e9e0ebbad6c2b749d3ebf3c7fe` |
 
-历史 `public/release-assets` 保持不可变。工作区已接入真实会话和项目权限；本地候选包仍不等同于线上发布。本轮未接入公司 SSO、邮件投递或部署公网网站。
+## 构建源码
+
+在分支根目录运行以下命令。构建入口是 [project-runtime.ts](src/delivery/project-runtime.ts)，生成的 JS/CSS 位于 `dist-project-runtime/`，类型声明位于 `dist-project-types/`。
+
+```sh
+npm ci
+npm run build
+```
+
+这两份安装包使用本分支的公开组件源码重新生成。第三方授权声明随源码和归档提供。[版本变更](CHANGELOG.md) · [第三方声明](THIRD_PARTY_NOTICES.md)

@@ -1,0 +1,10 @@
+/* Floating non-modal surfaces share one role. Inline menus and inverse tooltips
+   deliberately retain their control and inverse-surface roles. */
+:is(.owned-menu-popover,.owned-nav-popover,.owned-popover,.owned-preview-popover,.owned-action-popover) {
+  box-sizing:border-box;
+  color:var(--bds-text-primary,var(--text-primary));
+  background:var(--bds-bg-surface,var(--surface-primary));
+  border:1px solid var(--bds-border,var(--border-default));
+  border-radius:var(--bds-radius-md,var(--radius-container));
+  box-shadow:var(--bds-shadow-2,var(--shadow-overlay));
+}

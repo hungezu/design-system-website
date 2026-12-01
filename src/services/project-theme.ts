@@ -1,9 +1,12 @@
 import { sizingTokens, type ThemeSizing } from './theme-sizing'
+import { chartRoleNames, chartThemeVariables } from '../design-system/primitives/Charts/chart-theme'
 import { paletteValues } from '../data/global/color-palettes'
 import { resolveBaselineTheme, resolveReleaseThemeFromCss } from './theme-resolver'
 import type { ResolvedTheme } from '../types/design-system'
 import type { ProjectConfig } from '../types/design-system'
 import { runtimeThemeAliases } from '../design-system/theme/runtimeThemeAliases'
+import { contrastRatio, deriveBrandPalette, mixHex, normalizeHex, readableForeground } from './theme-colors'
+export { contrastRatio, deriveBrandPalette, readableForeground } from './theme-colors'
 
 export interface ProjectThemeSettings {
   sizing?: ThemeSizing
@@ -36,6 +39,7 @@ export interface ProjectThemeSettings {
   density: 'compact' | 'comfortable' | 'spacious'
 }
 
+
 export const projectThemeStorageKey = (projectId: string) => `design-intelligence-project-theme-v1:${projectId}`
 
 export const PROJECT_THEME_MODE_VALUES = {
@@ -61,34 +65,6 @@ export const baselineThemeSettings: ProjectThemeSettings = {
   borderDefault: '#E5E6EB', statusSuccess: '#00B42A', statusWarning: '#FF7D00', statusError: '#F53F3F',
   fontFamily: '"Noto Sans SC Variable", sans-serif', bodySize: 14, titleSize: 20, radius: 4, tableRadius: 6,
   shadow: PROJECT_THEME_SHADOWS.subtle, spacing: 16, controlHeight: 32, density: 'comfortable',
-}
-
-function normalizeHex(value: string) {
-  const match = value.trim().match(/^#([0-9a-f]{6})$/i)
-  return match ? `#${match[1].toUpperCase()}` : null
-}
-
-function mixHex(first: string, second: string, firstWeight: number) {
-  const a = normalizeHex(first)
-  const b = normalizeHex(second)
-  if (!a || !b) return first
-  const weight = Math.max(0, Math.min(1, firstWeight))
-  const channels = [1, 3, 5].map((index) => {
-    const mixed = Math.round(Number.parseInt(a.slice(index, index + 2), 16) * weight + Number.parseInt(b.slice(index, index + 2), 16) * (1 - weight))
-    return mixed.toString(16).padStart(2, '0')
-  })
-  return `#${channels.join('').toUpperCase()}`
-}
-
-/** 从单一品牌主色生成稳定的弱调、Hover 和 Pressed 色阶。 */
-export function deriveBrandPalette(brandPrimary: string): Pick<ProjectThemeSettings, 'brandSecondary' | 'brandHover' | 'brandActive'> | null {
-  const primary = normalizeHex(brandPrimary)
-  if (!primary) return null
-  return {
-    brandSecondary: mixHex(primary, '#FFFFFF', 0.1),
-    brandHover: mixHex(primary, '#FFFFFF', 0.82),
-    brandActive: mixHex(primary, '#000000', 0.82),
-  }
 }
 
 export function defaultProjectTheme(project: ProjectConfig): ProjectThemeSettings {
@@ -122,11 +98,7 @@ export function defaultProjectTheme(project: ProjectConfig): ProjectThemeSetting
 export function loadProjectTheme(project: ProjectConfig, storage: Pick<Storage, 'getItem'> = localStorage): ProjectThemeSettings {
   try {
     const saved = JSON.parse(storage.getItem(projectThemeStorageKey(project.id)) ?? 'null') as Partial<ProjectThemeSettings> | null
-    if (!saved && project.id === 'guokexin') {
-      const legacy = JSON.parse(storage.getItem('design-intelligence-workbench-draft-v1') ?? storage.getItem('design-intelligence-workbench-draft-v1:global') ?? 'null') as { theme?: { brandPrimary?: string; brandSecondary?: string; fontFamily?: string; radius?: string; shadow?: string; density?: ProjectThemeSettings['density']; spacingScale?: ProjectThemeSettings['density']; componentDensity?: ProjectThemeSettings['density']; pageBackground?: string; border?: string } } | null
-      if (legacy?.theme) return { ...defaultProjectTheme(project), brandPrimary: legacy.theme.brandPrimary ?? project.brandPrimary, surfaceCanvas: legacy.theme.pageBackground ?? defaultProjectTheme(project).surfaceCanvas, borderDefault: legacy.theme.border ?? defaultProjectTheme(project).borderDefault, fontFamily: legacy.theme.fontFamily ?? project.fontFamily, radius: Number.parseFloat(legacy.theme.radius ?? '') || defaultProjectTheme(project).radius, shadow: legacy.theme.shadow ?? defaultProjectTheme(project).shadow, density: legacy.theme.componentDensity ?? legacy.theme.density ?? defaultProjectTheme(project).density }
-    }
-    return { ...defaultProjectTheme(project), ...saved }
+    return { ...defaultProjectTheme(project), ...(saved?.brandPrimary ? deriveBrandPalette(saved.brandPrimary) ?? {} : {}), ...saved }
   } catch { return defaultProjectTheme(project) }
 }
 
@@ -176,22 +148,7 @@ function primaryButtonOverrideTokens(settings: ProjectThemeSettings): Record<str
   return values
 }
 
-/** WCAG contrast for the supported six-digit theme colors. */
-export function contrastRatio(foreground: string, background: string): number {
-  const luminance = (value: string) => {
-    const hex = normalizeHex(value)
-    if (!hex) return NaN
-    const c = [1, 3, 5].map(i => parseInt(hex.slice(i, i + 2), 16) / 255).map(v => v <= .04045 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4)
-    return c[0] * .2126 + c[1] * .7152 + c[2] * .0722
-  }
-  const a = luminance(foreground), b = luminance(background)
-  return (Math.max(a, b) + .05) / (Math.min(a, b) + .05)
-}
 export const brandWhiteContrastRatio = (background: string) => contrastRatio('#FFFFFF', background)
-
-export function readableForeground(background: string): string {
-  return contrastRatio('#FFFFFF', background) >= contrastRatio('#000000', background) ? '#FFFFFF' : '#000000'
-}
 
 /** Preserve the brand itself; only deepen the filled-button surface when white needs it. */
 function whiteButtonBackground(background: string): string {
@@ -222,6 +179,9 @@ export function resolvePreviewTheme(settings: ProjectThemeSettings, base: Resolv
   }
   values['text-tertiary'] = values['field-placeholder']
   values['text-on-brand'] = readableForeground(settings.brandPrimary)
+  if (!['project', 'platform', 'asset', 'release'].includes(base.sources['text-on-inverse']) && normalizeHex(values['surface-inverse'])) {
+    values['text-on-inverse'] = readableForeground(values['surface-inverse'])
+  }
   values['font-button'] = `500 ${settings.bodySize}px/${settings.bodySize + 8}px ${settings.fontFamily}`
   const buttonBackground = whiteButtonBackground(settings.brandPrimary)
   const hoverBackground = whiteButtonBackground(settings.brandActive)
@@ -233,19 +193,30 @@ export function resolvePreviewTheme(settings: ProjectThemeSettings, base: Resolv
   // Danger has its own contrasting foreground; changing the brand must not recolor it.
   values['button-danger-filled-text-default'] = readableForeground(values['status-error-strong'])
   Object.assign(values, paletteValues(values))
+  // The shared recipe supplies defaults, not replacements for explicitly scoped states.
+  // Keep this to existing slots; the dedicated Button settings below retain last priority.
+  for (const slot of ['bg-default','bg-hover','bg-active','text-default','text-hover','text-active','border-default']) {
+    const id=`button-brand-filled-${slot}`,explicit=base.values[id]
+    if (['project','platform','asset'].includes(base.sources[id]) && typeof explicit==='string' && explicit.trim()) values[id]=explicit
+  }
   // Explicit Button colors must win after every derived palette/recipe pass.
   Object.assign(values, primaryButtonOverrideTokens(settings))
+  const chartContext: Record<string,string> = {'--brand-primary':settings.brandPrimary,'--surface-primary':settings.surfacePrimary}
+  for (const id of Object.keys(chartRoleNames)) {
+    if (['project','platform','asset','release'].includes(base.sources[id]) && base.values[id]) chartContext['--'+id]=base.values[id]
+  }
+  for (const [property,value] of Object.entries(chartThemeVariables(chartContext))) values[property.slice(2)]=String(value)
   const sources = { ...base.sources }
   for (const id of Object.keys(values)) if (values[id] !== base.values[id]) sources[id] = base.projectId === 'global' ? 'global' : 'project'
   return { ...base, values, sources }
 }
 
-export function previewVariablesFromTheme(theme: ResolvedTheme, settings: ProjectThemeSettings = baselineThemeSettings): Record<string, string> {
+function previewThemeVariables(theme: ResolvedTheme, settings: ProjectThemeSettings = baselineThemeSettings): Record<string, string> {
   const vars: Record<string, string> = {
     '--button-padding-inline': theme.values['spacing-16'] ?? '16px',
     '--button-padding-inline-sm': theme.values['spacing-12'] ?? '12px',
     '--input-padding-inline': theme.values['spacing-8'] ?? '8px',
-    '--select-padding-start': '10px', '--select-padding-end': '9px',
+    '--select-padding-start': theme.values['spacing-8'] ?? '8px', '--select-padding-end': '9px',
     '--select-option-padding-block': '8px', '--select-option-padding-inline': '12px',
     '--popup-padding': theme.values['spacing-24'] ?? '24px',
     '--popup-padding-narrow': theme.values['spacing-16'] ?? '16px',
@@ -274,6 +245,40 @@ export function previewVariablesFromTheme(theme: ResolvedTheme, settings: Projec
   return { ...Object.fromEntries(Object.entries(vars).map(([id, value]) => [id, resolve(value)])), '--bds-field-placeholder': 'var(--field-placeholder)' }
 
 }
+
+function tableSelectionForegrounds(variables: Record<string, string>): Record<string, string> {
+  const background = normalizeHex(variables['--bds-table-row-selected'] ?? '')
+  if (!background) return {}
+
+  const cellColor = variables['--bds-typo-table-cell-color']
+  const foregrounds = {
+    '--bds-table-row-selected-text': cellColor?.startsWith('var(--bds-table-text') ? variables['--bds-table-text'] : cellColor,
+    '--bds-table-row-selected-secondary-text': variables['--text-secondary'],
+    '--bds-table-row-selected-action-text': variables['--brand-primary'],
+    '--bds-table-row-selected-action-hover-text': variables['--brand-active'],
+  }
+  const readable = readableForeground(background)
+  const result: Record<string, string> = {}
+  for (const [token, original] of Object.entries(foregrounds)) {
+    if (variables[token] || !original) continue
+    if (!normalizeHex(original)) {
+      result[token] = original
+      continue
+    }
+    let color = original
+    for (let weight = 95; weight >= 0 && contrastRatio(color, background) < 4.5; weight -= 5) {
+      color = mixHex(original, readable, weight / 100)
+    }
+    result[token] = color
+  }
+  return result
+}
+
+export function previewVariablesFromTheme(theme: ResolvedTheme, settings: ProjectThemeSettings = baselineThemeSettings): Record<string, string> {
+  const variables = previewThemeVariables(theme, settings)
+  return { ...variables, ...tableSelectionForegrounds(variables), ...chartThemeVariables(variables) as Record<string,string> }
+}
+
 export function projectPreviewVariables(settings: ProjectThemeSettings, base?: ResolvedTheme): Record<string, string> {
   return previewVariablesFromTheme(resolvePreviewTheme(settings, base), settings)
 }
@@ -282,5 +287,8 @@ export function projectPreviewVariables(settings: ProjectThemeSettings, base?: R
 export function releasePreviewVariables(css: string): Record<string, string> {
   const theme = resolveReleaseThemeFromCss(css)
   const raw = Object.fromEntries([...css.matchAll(/--([a-z0-9-]+)\s*:\s*([^;]+);/gi)].map(m => [`--${m[1]}`, m[2].trim()]))
-  return { ...previewVariablesFromTheme(theme), ...raw }
+  const variables = { ...previewThemeVariables(theme), ...raw }
+  // Earlier snapshots delegated these defaults to their own chart theme.
+  for (const id of Object.keys(chartRoleNames)) if (!('--'+id in raw)) delete variables['--'+id]
+  return { ...variables, ...tableSelectionForegrounds(variables) }
 }

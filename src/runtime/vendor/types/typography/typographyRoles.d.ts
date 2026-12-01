@@ -24,7 +24,7 @@ export interface TypographyRole {
 export declare const TYPOGRAPHY_SIZE_TOKENS: readonly ["--bds-fs-caption", "--bds-fs-body", "--bds-fs-h3", "--bds-fs-h2", "--bds-fs-h1", "--bds-fs-display"];
 /** 语义颜色 Token 白名单（TDesign 字体颜色：primary/secondary/placeholder/disabled + 组件语义） */
 export declare const TYPOGRAPHY_COLOR_TOKENS: readonly ["--bds-text-primary", "--bds-text-secondary", "--bds-text-placeholder", "--bds-text-disabled", "--bds-danger", "--bds-field-text", "--bds-field-placeholder", "--bds-table-text"];
-/** 平台默认角色（TDesign 字阶 × 语义颜色；不含项目数值；GKX 与测试项目共用同一基线） */
+/** 平台默认角色（TDesign 字阶 × 语义颜色；不含项目数值） */
 export declare const TYPOGRAPHY_ROLES: Record<TypographyRoleName, TypographyRole>;
 export declare const TYPOGRAPHY_ROLE_NAMES: TypographyRoleName[];
 export declare const TDESIGN_TYPOGRAPHY_BASELINE: {

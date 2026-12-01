@@ -48,7 +48,7 @@ export const Button = forwardRef<HTMLButtonElement, ButtonProps>(function Button
     )
   }
 
-  const classes = ['gkx-button', `gkx-button--${size}`, className]
+  const classes = ['ds-public-button', `ds-public-button--${size}`, className]
     .filter(Boolean)
     .join(' ')
 
@@ -66,8 +66,16 @@ export const Button = forwardRef<HTMLButtonElement, ButtonProps>(function Button
       onClick={event => { if (event.currentTarget instanceof HTMLButtonElement) onClick?.(event as import('react').MouseEvent<HTMLButtonElement>) }}
       onFocus={event => { if (event.currentTarget instanceof HTMLButtonElement) onFocus?.(event as import('react').FocusEvent<HTMLButtonElement>) }}
       onBlur={event => { if (event.currentTarget instanceof HTMLButtonElement) onBlur?.(event as import('react').FocusEvent<HTMLButtonElement>) }}
-      onKeyDown={event => { if (event.currentTarget instanceof HTMLButtonElement) onKeyDown?.(event as import('react').KeyboardEvent<HTMLButtonElement>) }}
-      onKeyUp={event => { if (event.currentTarget instanceof HTMLButtonElement) onKeyUp?.(event as import('react').KeyboardEvent<HTMLButtonElement>) }}
+      onKeyDown={onKeyDown ? event => {
+        // This public API follows native React bubbling. React Aria keyboard
+        // handlers otherwise stop propagation, including an unused wrapper.
+        event.continuePropagation()
+        if (event.currentTarget instanceof HTMLButtonElement) onKeyDown(event as import('react').KeyboardEvent<HTMLButtonElement>)
+      } : undefined}
+      onKeyUp={onKeyUp ? event => {
+        event.continuePropagation()
+        if (event.currentTarget instanceof HTMLButtonElement) onKeyUp(event as import('react').KeyboardEvent<HTMLButtonElement>)
+      } : undefined}
       type={type}
       value={buttonValue == null ? undefined : String(buttonValue)}
       className={classes}
@@ -81,9 +89,9 @@ export const Button = forwardRef<HTMLButtonElement, ButtonProps>(function Button
       data-icon-position={iconPosition}
       data-icon-only={iconOnly || undefined}
     >
-      {icon ? <span className="gkx-button__icon" aria-hidden="true">{icon}</span> : null}
-      {iconOnly ? null : <span className="gkx-button__label">{children}</span>}
-      {loading && <span className="gkx-button__spinner" aria-hidden="true" />}
+      {icon ? <span className="ds-public-button__icon" aria-hidden="true">{icon}</span> : null}
+      {iconOnly ? null : <span className="ds-public-button__label">{children}</span>}
+      {loading && <span className="ds-public-button__spinner" aria-hidden="true" />}
     </AriaButton>
   )
 })

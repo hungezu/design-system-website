@@ -1,0 +1,6 @@
+body { margin: 0; font-family: system-ui, sans-serif; }
+.example-picker { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; padding: 12px 16px; border-block-end: 1px solid #ddd; }
+.example-picker > div { display: grid; gap: 4px; max-inline-size: 100%; }
+.example-picker label { font-size: .875rem; }
+.example-picker select, .example-picker button { min-height: 32px; font: inherit; }
+.component-preview { box-sizing: border-box; min-inline-size: 0; padding: 16px; }

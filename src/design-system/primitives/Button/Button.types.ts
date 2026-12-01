@@ -22,6 +22,7 @@ export const BUTTON_ALLOWED_COMBINATIONS = [
   { priority: 'secondary', appearance: 'outline', tone: 'neutral' },
   { priority: 'secondary', appearance: 'soft', tone: 'neutral' },
   { priority: 'tertiary', appearance: 'ghost', tone: 'neutral' },
+  { priority: 'tertiary', appearance: 'ghost', tone: 'brand' },
   { priority: 'tertiary', appearance: 'ghost', tone: 'danger' },
   { priority: 'primary', appearance: 'filled', tone: 'danger' },
   { priority: 'secondary', appearance: 'outline', tone: 'danger' },

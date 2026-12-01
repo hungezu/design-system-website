@@ -1,4 +1,5 @@
 import { paletteTokens } from './color-palettes'
+import { chartRoleNames, chartThemeVariables } from '../../design-system/primitives/Charts/chart-theme'
 import type { TokenAsset } from '../../types/design-system'
 
 const token = (
@@ -16,6 +17,10 @@ const token = (
 })
 
 const baseSemanticTokens: TokenAsset[] = [
+  ...Object.entries(chartThemeVariables({})).map(([property,value]) => {
+    const id=property.slice(2)
+    return token(id,chartRoleNames[id],'color','图表',String(value),'在当前项目的图表中用于'+chartRoleNames[id]+'。')
+  }),
   token('ai-message-gap', 'AI 消息间距', 'space', 'AI 交互', '24px', '相邻对话消息之间的间距。'),
   token('ai-content-width', 'AI 内容宽度', 'space', 'AI 交互', '720px', '对话内容列的最大阅读宽度。'),
   token('ai-composer-radius', 'AI 输入区圆角', 'radius', 'AI 交互', '16px', '消息输入区及用户气泡圆角。'),
@@ -29,7 +34,7 @@ const baseSemanticTokens: TokenAsset[] = [
   token('ai-muted-text', 'AI 辅助文字', 'color', 'AI 交互', 'var(--text-secondary)', '步骤说明、时间和状态标签。'),
   token('ai-motion-duration', 'AI 生成动效时长', 'motion', 'AI 交互', '1600ms', '短状态文字的循环反馈；减少动画时停用。'),
   token('input-padding-inline', '输入框左右内边距', 'space', '尺寸与边距', 'var(--spacing-8)', '分层尺寸用途变量；旧主题保留基线，启用分层调节后可按项目覆盖。'),
-  token('select-padding-start', '选择器起始内边距', 'space', '尺寸与边距', '10px', '分层尺寸用途变量；旧主题保留基线，启用分层调节后可按项目覆盖。'),
+  token('select-padding-start', '选择器起始内边距', 'space', '尺寸与边距', '8px', '分层尺寸用途变量；启用分层调节后可按项目覆盖。'),
   token('select-padding-end', '选择器结束内边距', 'space', '尺寸与边距', '9px', '分层尺寸用途变量；旧主题保留基线，启用分层调节后可按项目覆盖。'),
   token('select-option-padding-block', '下拉选项上下内边距', 'space', '尺寸与边距', '8px', '分层尺寸用途变量；旧主题保留基线，启用分层调节后可按项目覆盖。'),
   token('select-option-padding-inline', '下拉选项左右内边距', 'space', '尺寸与边距', '12px', '分层尺寸用途变量；旧主题保留基线，启用分层调节后可按项目覆盖。'),
@@ -45,6 +50,10 @@ const baseSemanticTokens: TokenAsset[] = [
   token('text-tertiary', '三级文字', 'color', '文字', '#6B7785', '低优先级元信息和占位内容。'),
   token('field-placeholder', '字段占位文字', 'color', '文字', '#6B7785', 'Input、Select、ComboBox 等表单控件的未选择或未输入提示。'),
   token('text-on-brand', '品牌色上文字', 'color', '文字', '#FFFFFF', '品牌色表面的文字和图标。'),
+  token('text-on-inverse', '反色表面文字', 'color', '文字', '#FFFFFF', 'Tooltip、图片预览等反色表面的文字和图标，与品牌表面前景独立。'),
+  token('qr-foreground', '二维码前景', 'color', '数据编码', '#000000', '二维码码点。调整时与二维码背景一起验证实际扫码。'),
+  token('qr-background', '二维码背景', 'color', '数据编码', '#FFFFFF', '二维码底色及四个模块宽的扫描留白。'),
+  token('watermark-text', '水印文字', 'color', '文字', 'var(--text-secondary)', '内容水印从项目次要文字色派生。'),
   token('surface-page', '页面背景', 'color', '背景', '#F2F3F5', '应用工作区底层背景。'),
   token('surface-card', '卡片背景', 'color', '背景', '#FFFFFF', '主要内容、表格和表单表面。'),
   token('surface-subtle', '弱分组背景', 'color', '背景', '#F7F8FA', '表头、筛选分组和悬停底色。'),
@@ -95,6 +104,7 @@ const baseSemanticTokens: TokenAsset[] = [
   token('shadow-dialog', '弹窗', 'shadow', '阴影', '0 16px 40px rgba(29, 33, 41, 0.18)', '需要阻断焦点的 Dialog。'),
   token('motion-duration-fast', '快速反馈时长', 'motion', '动效', '120ms', '按钮、选择和焦点等即时状态反馈。'),
   token('motion-duration-standard', '标准过渡时长', 'motion', '动效', '180ms', '下拉、Tooltip 和局部内容切换。'),
+  token('motion-duration-cycle', '进度循环周期', 'motion', '动效', '1200ms', '不定进度等持续活动的一个循环。减少动态时以静态标记和状态文本反馈。'),
   token('motion-duration-overlay', '浮层进入时长', 'motion', '动效', '240ms', 'Dialog、Drawer 和高层浮层进入。'),
   token('motion-duration-exit', '退出时长', 'motion', '动效', '150ms', '浮层和反馈退出，短于进入时长。'),
   token('motion-ease-standard', '标准缓动', 'motion', '动效', 'cubic-bezier(0.2, 0, 0, 1)', '常规控件状态变化。'),
@@ -103,7 +113,9 @@ const baseSemanticTokens: TokenAsset[] = [
   token('motion-distance-md', '中位移', 'motion', '动效', '12px', 'Dialog、Drawer 和较大空间变化。'),
   token('control-height-sm', '小控件高度', 'space', '控件尺寸', '28px', '表格内紧凑操作。'),
   token('pagination-control-height', '分页控件高度', 'space', '控件尺寸', '28px', '页码、前后翻页按钮与每页条数触发器的统一默认高度。'),
-  token('control-height-md', '标准控件高度', 'space', '控件尺寸', '32px', '国科信 B 端默认控件高度。'),
+  token('pagination-item-disabled', '分页禁用背景', 'color', '控件状态', 'var(--button-control-bg-disabled)', '不可用页码或翻页按钮的背景。'),
+  token('control-icon-disabled', '禁用控件图标', 'color', '控件状态', 'var(--text-tertiary)', '禁用控件的中性图标颜色。'),
+  token('control-height-md', '标准控件高度', 'space', '控件尺寸', '32px', '桌面业务组件的默认控件高度。'),
   token('control-height-lg', '大控件高度', 'space', '控件尺寸', '40px', '强调输入或重点操作。'),
 ]
 

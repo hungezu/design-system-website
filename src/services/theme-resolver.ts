@@ -2,6 +2,7 @@ import { paletteValues } from '../data/global/color-palettes'
 import { semanticTokens } from '../data/global/semantic-tokens'
 import { buttonRecipeTokens } from '../data/components/button-recipe-tokens'
 import { getPlatform } from '../data/platforms'
+import { deriveBrandPalette, normalizeHex, readableForeground } from './theme-colors'
 import type { DesignAsset, ProjectConfig, ResolvedAssetContext, ResolvedTheme } from '../types/design-system'
 import type { CSSProperties } from 'react'
 
@@ -80,7 +81,9 @@ const releaseTokenAliases: Record<string, string> = {
   'button-neutral-ghost-bg-hover': 'bds-btn-ter-bg-hover', 'button-neutral-ghost-text-default': 'bds-text-secondary',
   'button-danger-filled-bg-default': 'bds-btn-danger-bg', 'button-danger-filled-bg-hover': 'bds-btn-danger-bg-hover', 'button-danger-filled-bg-active': 'bds-btn-danger-bg-pressed', 'button-danger-filled-text-default': 'bds-on-brand',
   'button-danger-outline-bg-hover': 'bds-btn-soft-danger-bg-hover', 'button-danger-outline-bg-active': 'bds-btn-soft-danger-bg-pressed', 'button-danger-outline-text-default': 'bds-btn-danger-outlined-text', 'button-danger-outline-border-default': 'bds-btn-danger-outlined-text',
-  'button-control-bg-disabled': 'bds-btn-primary-bg-disabled', 'button-control-text-disabled': 'bds-text-disabled', 'button-control-border-disabled': 'bds-control-border-disabled',
+  'button-brand-filled-bg-disabled': 'bds-btn-primary-bg-disabled',
+  'button-control-bg-disabled': 'bds-control-bg-disabled', 'button-control-text-disabled': 'bds-text-disabled', 'button-control-border-disabled': 'bds-control-border-disabled',
+  'pagination-item-disabled': 'bds-pg-item-disabled', 'control-icon-disabled': 'bds-control-icon-disabled',
 }
 
 /** 将 Frozen tokens.css 解析为组件检查器可消费的已解析 Token，不读取当前草稿。 */
@@ -105,6 +108,25 @@ export function resolveReleaseThemeFromCss(css: string, project?: ProjectConfig)
     if (cssValues[tokenId] || !cssValues[cssName]) continue
     values[tokenId] = resolveCssValue(cssName)
     sources[tokenId] = 'release'
+  }
+  if (sources['button-control-bg-disabled'] === 'compatibility') {
+    // Old captures may omit neutral controls and use a tinted secondary surface.
+    const legacyFill = cssValues['bds-fill-disabled']
+    values['button-control-bg-disabled'] = legacyFill ? resolveCssValue('bds-fill-disabled') : base.values['surface-secondary']
+    if (legacyFill) sources['button-control-bg-disabled'] = 'release'
+  }
+  // An older snapshot may capture only a primary colour. Compatibility states
+  // follow that captured seed instead of borrowing the current green baseline.
+  // Captured semantic/legacy states remain authoritative, including intentional
+  // multicolour recipes. This does not create or replace a frozen palette scale.
+  const palette = sources['brand-primary'] === 'release' ? deriveBrandPalette(values['brand-primary']) : null
+  if (palette) for (const [id, value] of Object.entries({
+    'brand-secondary': palette.brandSecondary,
+    'brand-hover': palette.brandHover,
+    'brand-active': palette.brandActive,
+  })) if (sources[id] === 'compatibility') values[id] = value
+  if (sources['text-on-inverse'] === 'compatibility' && sources['surface-inverse'] === 'release' && normalizeHex(values['surface-inverse'])) {
+    values['text-on-inverse'] = readableForeground(values['surface-inverse'])
   }
   return { projectId: project?.id ?? 'release', values, sources }
 }

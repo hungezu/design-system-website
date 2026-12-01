@@ -3,15 +3,13 @@ import {DSButton} from '../Button'
 import {DSIcon} from '../../../runtime/vendor/runtime.js'
 import {DSMarkdown,DSChatLoader} from './Content'
 import {DSChatSource,type AISource,DSChatAttachment,type DSChatAttachmentProps} from './Sources'
-import {useAICopy} from './shared'
+import {DSCopyButton} from '../LibraryAdditions/CopyButton'
 export interface DSChatMessageActionsProps {text?:string;onRetry?:()=>void;feedback?:'positive'|'negative'|null;onFeedback?:(value:'positive'|'negative'|null)=>void;disabled?:boolean}
 export function DSChatMessageActions({text,onRetry,feedback,onFeedback,disabled=false}:DSChatMessageActionsProps){
- const {copy,feedback:copyFeedback}=useAICopy()
  return <div className="ai-message-actions" role="group" aria-label="消息操作">
-  {text!==undefined&&<DSButton size="sm" variant="tertiary" icon={<DSIcon name="copy" decorative size="sm"/>} aria-label="复制回复" disabled={disabled} onClick={()=>void copy(text)}/>}
+  {text!==undefined&&<DSCopyButton size="sm" variant="tertiary" label="复制回复" iconOnly disabled={disabled} text={text}/>}
   {onRetry&&<DSButton size="sm" variant="tertiary" icon={<DSIcon name="refresh" decorative size="sm"/>} aria-label="重新生成" disabled={disabled} onClick={onRetry}/>}
   {onFeedback&&<><DSButton size="sm" variant="tertiary" aria-pressed={feedback==='positive'} disabled={disabled} onClick={()=>onFeedback(feedback==='positive'?null:'positive')}>有帮助</DSButton><DSButton size="sm" variant="tertiary" aria-pressed={feedback==='negative'} disabled={disabled} onClick={()=>onFeedback(feedback==='negative'?null:'negative')}>需改进</DSButton></>}
-  {copyFeedback&&<span className="ai-action-feedback" role="status">{copyFeedback}</span>}
  </div>
 }
 export interface DSChatMessageProps {role:'user'|'assistant';content:string;name?:string;status?:'ready'|'streaming'|'error'|'stopped';error?:string;sources?:AISource[];attachments?:DSChatAttachmentProps[];actions?:ReactNode;children?:ReactNode;onRetry?:()=>void}
@@ -30,14 +28,15 @@ export function DSChatMessage({role,content,name,status='ready',error,sources,at
 }
 export interface DSChatConversationProps {children:ReactNode;label?:string;streaming?:boolean;height?:number;emptyState?:ReactNode}
 export function DSChatConversation({children,label='对话记录',streaming=false,height=360,emptyState}:DSChatConversationProps){
+ const hasMessages=Children.toArray(children).some(child=>child!=='')
  const viewport=useRef<HTMLDivElement>(null),content=useRef<HTMLDivElement>(null),follow=useRef(true)
  const [atBottom,setAtBottom]=useState(true)
  const track=()=>{const e=viewport.current;if(!e)return;const next=e.scrollHeight-e.clientHeight-e.scrollTop<=40;follow.current=next;setAtBottom(next)}
  const bottom=()=>{const e=viewport.current;if(e){e.scrollTop=e.scrollHeight;follow.current=true;setAtBottom(true)}}
- useLayoutEffect(()=>{if(follow.current)bottom()},[children])
- useLayoutEffect(()=>{const observer=typeof ResizeObserver==='undefined'?undefined:new ResizeObserver(()=>{if(follow.current)bottom()});if(content.current)observer?.observe(content.current);return()=>observer?.disconnect()},[])
- return <div className="ai-conversation"><div className="ai-conversation-viewport" ref={viewport} style={{height}} role="log" aria-label={label} aria-live="polite" aria-busy={streaming||undefined} onScroll={track} tabIndex={0}><div className="ai-conversation-content" ref={content}>{Children.toArray(children).some(child=>child!=='')?children:emptyState}</div></div>
-  {!atBottom&&<DSButton className="ai-conversation-jump" size="sm" variant="secondary" icon={<DSIcon name="chevron-down" decorative size="sm"/>} onClick={bottom}>回到最新消息</DSButton>}
+ useLayoutEffect(()=>{if(!hasMessages){if(viewport.current)viewport.current.scrollTop=0;follow.current=true;setAtBottom(true)}else if(follow.current)bottom()},[children,hasMessages])
+ useLayoutEffect(()=>{const observer=typeof ResizeObserver==='undefined'?undefined:new ResizeObserver(()=>{if(hasMessages&&follow.current)bottom()});if(content.current)observer?.observe(content.current);return()=>observer?.disconnect()},[hasMessages])
+ return <div className="ai-conversation"><div className="ai-conversation-viewport" ref={viewport} style={{height}} role="log" aria-label={label} aria-live="polite" aria-busy={streaming||undefined} onScroll={track} tabIndex={0}><div className="ai-conversation-content" ref={content}>{hasMessages?children:emptyState}</div></div>
+  {hasMessages&&!atBottom&&<DSButton className="ai-conversation-jump" size="sm" variant="secondary" icon={<DSIcon name="chevron-down" decorative size="sm"/>} onClick={bottom}>回到最新消息</DSButton>}
  </div>
 }
 export interface AIChatThread {id:string;title:string;preview?:string;time?:string;unread?:number;disabled?:boolean}

@@ -20,14 +20,28 @@ export interface ThemeSizing { version:typeof SIZING_VERSION; overrides:Partial<
 export type SizingValues = Record<SizingId,number>
 export function sizingDefaults(density:ProjectThemeSettings['density']):SizingValues {
  const delta=density==='compact'?-2:density==='spacious'?4:0
- return {heightSm:28+delta,heightMd:32+delta,heightLg:40+delta,buttonSmPadding:12+delta,buttonPadding:16+delta,inputPadding:8+delta,selectStartPadding:10+delta,selectEndPadding:9+delta,optionBlockPadding:8+delta,optionInlinePadding:12+delta,popupPadding:24+delta,popupNarrowPadding:16+delta,componentGap:density==='compact'?12:density==='spacious'?18:16}
+ return {heightSm:28+delta,heightMd:32+delta,heightLg:40+delta,buttonSmPadding:12+delta,buttonPadding:16+delta,inputPadding:8+delta,selectStartPadding:8+delta,selectEndPadding:9+delta,optionBlockPadding:8+delta,optionInlinePadding:12+delta,popupPadding:24+delta,popupNarrowPadding:16+delta,componentGap:density==='compact'?12:density==='spacious'?18:16}
 }
-export function legacySizing(theme:ProjectThemeSettings,base:Record<string,string>={}):SizingValues {const n=(key:string,fallback:number)=>{const value=Number.parseFloat(base[key]??'');return Number.isFinite(value)?value:fallback};return {heightSm:n('control-height-sm',28),heightMd:theme.controlHeight,heightLg:n('control-height-lg',40),buttonSmPadding:n('spacing-12',12),buttonPadding:theme.spacing,inputPadding:n('spacing-8',8),selectStartPadding:10,selectEndPadding:9,optionBlockPadding:8,optionInlinePadding:12,popupPadding:n('spacing-24',24),popupNarrowPadding:theme.spacing,componentGap:theme.spacing}}
+export function legacySizing(theme:ProjectThemeSettings,base:Record<string,string>={}):SizingValues {
+ const read=(key:string,fallback:number)=>{
+  const raw=base[`--${key}`]??base[key]
+  if(raw===undefined)return fallback
+  if(!/^\d+(?:\.\d+)?px$/.test(raw.trim()))throw new Error(`当前 --${key} 无法无损转换为像素尺寸，请先核对原有变量。`)
+  return Number(raw.trim().slice(0,-2))
+ }
+ const legacy={heightSm:read('control-height-sm',28),heightMd:theme.controlHeight,heightLg:read('control-height-lg',40),buttonSmPadding:read('spacing-12',12),buttonPadding:theme.spacing,inputPadding:read('spacing-8',8),selectStartPadding:read('spacing-8',8),selectEndPadding:9,optionBlockPadding:8,optionInlinePadding:12,popupPadding:read('spacing-24',24),popupNarrowPadding:theme.spacing,componentGap:theme.spacing}
+ return Object.fromEntries(sizingParameters.map(parameter=>{
+  const raw=base[`--${parameter.token}`]??base[parameter.token]
+  const value=parameter.id==='componentGap'&&raw==='initial'?read('preview-gap',theme.spacing):read(parameter.token,legacy[parameter.id])
+  return [parameter.id,value]
+ })) as SizingValues
+}
 export function resolvedSizing(theme:ProjectThemeSettings):SizingValues {return theme.sizing?{...sizingDefaults(theme.density),...theme.sizing.overrides}:legacySizing(theme)}
 /** Preserve existing actual sizes when explicitly migrating a legacy theme. */
 export function enableSizing(theme:ProjectThemeSettings,baseValues?:Record<string,string>):ThemeSizing {
  if(theme.sizing)return theme.sizing
  const base=sizingDefaults(theme.density),old=legacySizing(theme,baseValues)
+ for(const parameter of sizingParameters)if(!Number.isInteger(old[parameter.id])||old[parameter.id]<parameter.min||old[parameter.id]>parameter.max)throw new Error(`${parameter.label}的原有值不在可编辑范围，未更改原有配置。`)
  return {version:1,overrides:Object.fromEntries(sizingParameters.filter(p=>old[p.id]!==base[p.id]).map(p=>[p.id,old[p.id]]))}
 }
 export function changeSizing(theme:ProjectThemeSettings,id:SizingId,value:number|undefined):ThemeSizing {

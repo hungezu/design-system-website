@@ -4,10 +4,12 @@ import type { ComponentProps } from 'react'
 import { DSIcon } from '../../../runtime/vendor/runtime.js'
 import '../AdvancedFields/Fields.css'
 import './DateTime.css'
+export { DSTimePicker } from './TimePicker'
+export type { DSTimePickerProps } from './TimePicker'
 function CalendarHeader(){return <header><Button slot="previous" aria-label="上个月"><DSIcon name="chevron-left" size="sm" decorative /></Button><Heading /><Button slot="next" aria-label="下个月"><DSIcon name="chevron-right" size="sm" decorative /></Button></header>}
 export type DSCalendarProps=Omit<ComponentProps<typeof Calendar>,'children'|'className'>
 export function DSCalendar(props:DSCalendarProps){return <Calendar {...props} className="owned-calendar"><CalendarHeader /><CalendarGrid>{date=><CalendarCell date={date} />}</CalendarGrid></Calendar>}
-export function DSRangeCalendar(props:Omit<ComponentProps<typeof RangeCalendar>,'children'|'className'>){return <RangeCalendar {...props} className="owned-calendar"><CalendarHeader /><CalendarGrid>{date=><CalendarCell date={date} />}</CalendarGrid></RangeCalendar>}
+export function DSRangeCalendar(props:Omit<ComponentProps<typeof RangeCalendar>,'children'|'className'>){return <RangeCalendar {...props} className="owned-calendar owned-calendar--range"><CalendarHeader /><CalendarGrid>{date=><CalendarCell date={date} />}</CalendarGrid></RangeCalendar>}
 function Segments(){return <DateInput className="owned-date-input">{segment=><DateSegment segment={segment} />}</DateInput>}
 export function DSDateField({label,...props}:Omit<ComponentProps<typeof DateField>,'children'|'className'>&{label:string}){return <DateField {...props} className="owned-date-field owned-field-stack"><Label className="owned-field-label">{label}</Label><Segments /><FieldError className="owned-field-error" /></DateField>}
 export function DSTimeField({label,...props}:Omit<ComponentProps<typeof TimeField>,'children'|'className'>&{label:string}){return <TimeField {...props} className="owned-date-field owned-field-stack"><Label className="owned-field-label">{label}</Label><Segments /><FieldError className="owned-field-error" /></TimeField>}

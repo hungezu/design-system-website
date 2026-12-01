@@ -7,10 +7,12 @@ import {safeAIUrl,formatAIFileSize} from './shared'
 export interface DSChatAttachmentProps {name:string;size?:number;type?:string;src?:string;status?:'ready'|'uploading'|'error';progress?:number;error?:string;onRemove?:()=>void;onRetry?:()=>void;disabled?:boolean}
 export function DSChatAttachment({name,size,type='',src,status='ready',progress,error,onRemove,onRetry,disabled=false}:DSChatAttachmentProps){
  const [failedSrc,setFailedSrc]=useState<string>()
+ const percentage=typeof progress==='number'&&Number.isFinite(progress)?Math.round(Math.min(100,Math.max(0,progress))):undefined
+ const metadata=[formatAIFileSize(size),status==='uploading'?`上传中${percentage===undefined?'':` ${percentage}%`}`:status==='error'?'上传失败':''].filter(Boolean).join(' · ')
  const preview=src&&(/^(blob:|https?:|\/)/.test(src))&&(type.startsWith('image/')||/\.(png|jpe?g|webp|gif)$/i.test(name))&&failedSrc!==src
  return <div className="ai-attachment" data-status={status}>
   {preview?<img src={src} alt={name} onError={()=>setFailedSrc(src)}/>:<span className="ai-attachment-icon"><DSIcon name={type==='application/pdf'?'file-pdf':type.startsWith('image/')?'image':'file'} decorative size="md"/></span>}
-  <div className="ai-attachment-info"><strong title={name}>{name}</strong><small>{formatAIFileSize(size)}{status==='uploading'?` · 上传中${progress!==undefined?` ${Math.round(Math.min(100,Math.max(0,progress)))}%`:''}`:status==='error'?' · 上传失败':''}</small>{error&&<span className="ai-error" role="alert">{error}</span>}</div>
+  <div className="ai-attachment-info"><strong title={name}>{name}</strong>{metadata&&<small>{metadata}</small>}{status==='uploading'&&<progress className="ai-attachment-progress" max={100} value={percentage} aria-label={`${name}上传进度`}/>}{error&&<span className="ai-error" role="alert">{error}</span>}</div>
   {status==='error'&&onRetry&&<DSButton size="sm" variant="tertiary" disabled={disabled} onClick={onRetry}>重试</DSButton>}
   {onRemove&&<DSIconAction compact semantic="remove-item" aria-label={`移除 ${name}`} isDisabled={disabled} onPress={onRemove}/>}
  </div>

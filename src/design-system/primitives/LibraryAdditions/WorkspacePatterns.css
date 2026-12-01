@@ -1,0 +1,14 @@
+.owned-token-inspector, .owned-inheritance-field {
+  display: grid; align-content: start; align-items: start; justify-items: start; min-inline-size: 0;
+  gap: var(--spacing-12); color: var(--text-primary); font: inherit;
+}
+.owned-token-inspector { padding: var(--spacing-16); background: var(--surface-secondary); border-radius: var(--radius-container); }
+.owned-token-inspector header, .owned-token-inspector footer { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--spacing-8); }
+.owned-token-inspector :is(header, dl, dd, code) { min-inline-size: 0; max-inline-size: 100%; overflow-wrap: anywhere; }
+.owned-token-inspector dl, .owned-token-inspector dd { margin: 0; }
+.owned-token-inspector dl { display: grid; gap: var(--spacing-4); }
+.owned-token-inspector dl > div { display: grid; grid-template-columns: max-content minmax(0,1fr); gap: var(--spacing-12); }
+.owned-token-inspector dt, .owned-inheritance-field__source { color: var(--text-secondary); }
+.owned-inheritance-field > div { display: grid; align-items: end; gap: var(--spacing-4); max-inline-size: 100%; }
+.owned-inheritance-field__source { overflow-wrap: anywhere;font-size:var(--font-size-12,12px);line-height:1.5; }
+

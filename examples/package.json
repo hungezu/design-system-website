@@ -1,0 +1,28 @@
+{
+  "name": "design-workspace-public-examples",
+  "private": true,
+  "version": "1.0.30",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build"
+  },
+  "dependencies": {
+    "lucide-react": "0.544.0",
+    "react": "19.2.8",
+    "react-aria-components": "1.21.1",
+    "react-dom": "19.2.8",
+    "@fullcalendar/react": "7.1.4",
+    "@internationalized/date": "3.12.4",
+    "temporal-polyfill": "1.0.7",
+    "@design-workspace/catalog-acceptance": "file:../packages/design-workspace-catalog-acceptance-1.0.30.tgz",
+    "@design-workspace/scene-generation-sample": "file:../packages/design-workspace-scene-generation-sample-1.0.30.tgz"
+  },
+  "devDependencies": {
+    "vite": "7.3.7",
+    "typescript": "5.9.3",
+    "@types/react": "19.2.18",
+    "@types/react-dom": "19.2.7"
+  }
+}

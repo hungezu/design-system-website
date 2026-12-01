@@ -1,0 +1,22 @@
+/* RAC owns states and overlay lifetimes. This shared layer only coordinates feedback. */
+:where(.owned-control-row, .owned-tab, .owned-menu__item, .owned-grid-list__item,
+  .owned-tree__content, .owned-navigation-tree__content, .owned-accordion button,
+  .owned-pagination button, .owned-upload, .owned-color-swatch, .ai-thread-list button,
+  .ai-suggestions button, .ai-message-actions button) {
+  transition:color var(--motion-duration-fast,120ms) var(--motion-ease-standard,ease-out),
+    background-color var(--motion-duration-fast,120ms) var(--motion-ease-standard,ease-out),
+    border-color var(--motion-duration-fast,120ms) var(--motion-ease-standard,ease-out);
+}
+
+/* A near-instant animation still emits the end event used by RAC exit lifetimes. */
+@media (prefers-reduced-motion:reduce) {
+  :is([class^="owned-"],[class*=" owned-"],[class^="ai-"],[class*=" ai-"],.ds-public-button),
+  :is([class^="owned-"],[class*=" owned-"],[class^="ai-"],[class*=" ai-"],.ds-public-button) *,
+  :is([class^="owned-"],[class*=" owned-"],[class^="ai-"],[class*=" ai-"],.ds-public-button)::before,
+  :is([class^="owned-"],[class*=" owned-"],[class^="ai-"],[class*=" ai-"],.ds-public-button)::after {
+    animation-duration:.01ms !important;
+    animation-iteration-count:1 !important;
+    transition-duration:.01ms !important;
+    scroll-behavior:auto !important;
+  }
+}

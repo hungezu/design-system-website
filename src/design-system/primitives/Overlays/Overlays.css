@@ -40,3 +40,7 @@
 
 .owned-overlay { font-family:var(--preview-font-family,inherit); font-size:var(--preview-body-size,14px); }
 .owned-dialog__body,.owned-dialog__description { font-size:var(--preview-body-size,14px); }
+@media (prefers-reduced-motion:reduce) {
+  .owned-overlay:is([data-entering],[data-exiting]) .owned-modal:not(.owned-modal--drawer),
+  .owned-overlay:is([data-entering],[data-exiting]) .owned-modal--drawer { animation-name:none; }
+}
