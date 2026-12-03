@@ -1,0 +1,13 @@
+.pattern-detail-page .pattern-example-block { margin-bottom:24px; }
+.pattern-example-block > h2 { margin:0 0 12px; font-size:18px; line-height:28px; }
+.pattern-detail-page .pattern-source-note { display:flex; flex-wrap:wrap; gap:4px 20px; margin-bottom:16px; color:var(--app-text-secondary,var(--text-secondary)); font-size:12px; line-height:20px; }
+.pattern-source-note p { margin:0; }
+.pattern-example-states { margin-top:16px; padding-top:16px; border-top:1px solid var(--app-border-default,var(--border-default)); }
+.pattern-example-states h3 { margin:0 0 8px; font-size:13px; line-height:22px; }
+.pattern-example-states ul { display:flex; flex-wrap:wrap; gap:6px 24px; margin:0; padding-left:18px; font-size:12px; line-height:20px; color:var(--app-text-secondary,var(--text-secondary)); }
+.pattern-reference-details { margin:24px 0 16px; border-top:1px solid var(--app-border-default,var(--border-default)); }
+.pattern-reference-details > summary { padding:16px 0; color:var(--app-text-primary,var(--text-primary)); font-size:14px; font-weight:600; line-height:22px; cursor:pointer; }
+.pattern-reference-details > .pattern-flow { margin-top:16px; }
+.pattern-code-details { margin-top:16px; }
+.pattern-code-details > .pattern-source-note { margin-top:12px; }
+.pattern-detail-page :is(#flow-title,#pattern-demo-title) { scroll-margin-top:calc(var(--project-sticky-height,64px) + 24px); }

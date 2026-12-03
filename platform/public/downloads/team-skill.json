@@ -1,0 +1,18 @@
+{
+  "name": "project-resource-list",
+  "version": "0.5.2",
+  "archive": "project-resource-list-0.5.2.zip",
+  "sha256": "49a27794f324fa36f45145a6e597cf4281dc3e16b497800a087d64d917cfbb5f",
+  "skillSha256": "d825919810287c88cf0c3ac231d3d910c45094a82a11d66964e4beaa5823d86c",
+  "sourceSha256": "d825919810287c88cf0c3ac231d3d910c45094a82a11d66964e4beaa5823d86c",
+  "summary": [
+    "项目/版本显式选择；保存方案优先，再八类共享布局源码闭包，无匹配才组合",
+    "离线项目资料独立于通用Skill；runtime来源和冻结同版组件包要求明确",
+    "当前stdio到站点API与尚未部署的HTTP网关严格区分"
+  ],
+  "checks": {
+    "portableSkillMatchesSource": true,
+    "requiredGuidancePresent": true,
+    "noProjectSpecificContent": true
+  }
+}

@@ -1,0 +1,445 @@
+{
+  "families": [
+    {
+      "id": "Button",
+      "category": "按钮",
+      "mode": "direct",
+      "componentIds": [
+        "button"
+      ]
+    },
+    {
+      "id": "ToggleButton",
+      "category": "按钮",
+      "mode": "direct",
+      "componentIds": [
+        "toggle-button"
+      ]
+    },
+    {
+      "id": "ToggleButtonGroup",
+      "category": "按钮",
+      "mode": "direct",
+      "componentIds": [
+        "toggle-button-group"
+      ]
+    },
+    {
+      "id": "Checkbox",
+      "category": "表单",
+      "mode": "direct",
+      "componentIds": [
+        "checkbox"
+      ]
+    },
+    {
+      "id": "CheckboxGroup",
+      "category": "表单",
+      "mode": "direct",
+      "componentIds": [
+        "checkbox-group"
+      ]
+    },
+    {
+      "id": "Form",
+      "category": "表单",
+      "mode": "direct",
+      "componentIds": [
+        "form"
+      ]
+    },
+    {
+      "id": "NumberField",
+      "category": "表单",
+      "mode": "direct",
+      "componentIds": [
+        "number-field"
+      ]
+    },
+    {
+      "id": "RadioGroup",
+      "category": "表单",
+      "mode": "semantic-equivalent",
+      "componentIds": [
+        "radio"
+      ]
+    },
+    {
+      "id": "SearchField",
+      "category": "表单",
+      "mode": "direct",
+      "componentIds": [
+        "search-field"
+      ]
+    },
+    {
+      "id": "Switch",
+      "category": "表单",
+      "mode": "direct",
+      "componentIds": [
+        "switch"
+      ]
+    },
+    {
+      "id": "TextField",
+      "category": "表单",
+      "mode": "semantic-equivalent",
+      "componentIds": [
+        "input"
+      ]
+    },
+    {
+      "id": "TokenField",
+      "category": "表单",
+      "mode": "direct",
+      "componentIds": [
+        "token-field"
+      ]
+    },
+    {
+      "id": "Autocomplete",
+      "category": "选择器",
+      "mode": "semantic-equivalent",
+      "componentIds": [
+        "autocomplete"
+      ]
+    },
+    {
+      "id": "ComboBox",
+      "category": "选择器",
+      "mode": "direct",
+      "componentIds": [
+        "combo-box"
+      ]
+    },
+    {
+      "id": "Select",
+      "category": "选择器",
+      "mode": "direct",
+      "componentIds": [
+        "select"
+      ]
+    },
+    {
+      "id": "Slider",
+      "category": "选择器",
+      "mode": "direct",
+      "componentIds": [
+        "slider"
+      ]
+    },
+    {
+      "id": "GridList",
+      "category": "集合与列表",
+      "mode": "direct",
+      "componentIds": [
+        "grid-list"
+      ]
+    },
+    {
+      "id": "ListBox",
+      "category": "集合与列表",
+      "mode": "direct",
+      "componentIds": [
+        "list-box"
+      ]
+    },
+    {
+      "id": "Table",
+      "category": "集合与列表",
+      "mode": "direct",
+      "componentIds": [
+        "table"
+      ]
+    },
+    {
+      "id": "TagGroup",
+      "category": "集合与列表",
+      "mode": "direct",
+      "componentIds": [
+        "tag-group"
+      ]
+    },
+    {
+      "id": "Tree",
+      "category": "集合与列表",
+      "mode": "direct",
+      "componentIds": [
+        "tree"
+      ]
+    },
+    {
+      "id": "Meter",
+      "category": "数据展示",
+      "mode": "direct",
+      "componentIds": [
+        "meter"
+      ]
+    },
+    {
+      "id": "ProgressBar",
+      "category": "数据展示",
+      "mode": "direct",
+      "componentIds": [
+        "progress-bar"
+      ]
+    },
+    {
+      "id": "Calendar",
+      "category": "日期与时间",
+      "mode": "direct",
+      "componentIds": [
+        "calendar"
+      ]
+    },
+    {
+      "id": "DateField",
+      "category": "日期与时间",
+      "mode": "direct",
+      "componentIds": [
+        "date-field"
+      ]
+    },
+    {
+      "id": "DatePicker",
+      "category": "日期与时间",
+      "mode": "direct",
+      "componentIds": [
+        "date-picker"
+      ]
+    },
+    {
+      "id": "DateRangePicker",
+      "category": "日期与时间",
+      "mode": "direct",
+      "componentIds": [
+        "date-range-picker"
+      ]
+    },
+    {
+      "id": "RangeCalendar",
+      "category": "日期与时间",
+      "mode": "direct",
+      "componentIds": [
+        "range-calendar"
+      ]
+    },
+    {
+      "id": "TimeField",
+      "category": "日期与时间",
+      "mode": "direct",
+      "componentIds": [
+        "time-field"
+      ]
+    },
+    {
+      "id": "ColorArea",
+      "category": "颜色",
+      "mode": "direct",
+      "componentIds": [
+        "color-area"
+      ]
+    },
+    {
+      "id": "ColorField",
+      "category": "颜色",
+      "mode": "direct",
+      "componentIds": [
+        "color-field"
+      ]
+    },
+    {
+      "id": "ColorPicker",
+      "category": "颜色",
+      "mode": "direct",
+      "componentIds": [
+        "color-picker"
+      ]
+    },
+    {
+      "id": "ColorSlider",
+      "category": "颜色",
+      "mode": "direct",
+      "componentIds": [
+        "color-slider"
+      ]
+    },
+    {
+      "id": "ColorSwatch",
+      "category": "颜色",
+      "mode": "direct",
+      "componentIds": [
+        "color-swatch"
+      ]
+    },
+    {
+      "id": "ColorSwatchPicker",
+      "category": "颜色",
+      "mode": "direct",
+      "componentIds": [
+        "color-swatch-picker"
+      ]
+    },
+    {
+      "id": "ColorWheel",
+      "category": "颜色",
+      "mode": "direct",
+      "componentIds": [
+        "color-wheel"
+      ]
+    },
+    {
+      "id": "Breadcrumbs",
+      "category": "导航",
+      "mode": "direct",
+      "componentIds": [
+        "breadcrumb"
+      ]
+    },
+    {
+      "id": "Disclosure",
+      "category": "导航",
+      "mode": "direct",
+      "componentIds": [
+        "disclosure"
+      ]
+    },
+    {
+      "id": "DisclosureGroup",
+      "category": "导航",
+      "mode": "direct",
+      "componentIds": [
+        "disclosure-group"
+      ]
+    },
+    {
+      "id": "Link",
+      "category": "导航",
+      "mode": "direct",
+      "componentIds": [
+        "link"
+      ]
+    },
+    {
+      "id": "Menu",
+      "category": "导航",
+      "mode": "direct",
+      "componentIds": [
+        "menu"
+      ]
+    },
+    {
+      "id": "NavigationTree",
+      "category": "导航",
+      "mode": "direct",
+      "componentIds": [
+        "navigation-tree"
+      ]
+    },
+    {
+      "id": "Tabs",
+      "category": "导航",
+      "mode": "direct",
+      "componentIds": [
+        "tabs"
+      ]
+    },
+    {
+      "id": "Toolbar",
+      "category": "导航",
+      "mode": "direct",
+      "componentIds": [
+        "toolbar"
+      ]
+    },
+    {
+      "id": "Modal",
+      "category": "浮层与反馈",
+      "mode": "semantic-equivalent",
+      "componentIds": [
+        "dialog",
+        "modal"
+      ]
+    },
+    {
+      "id": "Popover",
+      "category": "浮层与反馈",
+      "mode": "direct",
+      "componentIds": [
+        "popover"
+      ]
+    },
+    {
+      "id": "PreviewTrigger",
+      "category": "浮层与反馈",
+      "mode": "direct",
+      "componentIds": [
+        "preview-trigger"
+      ]
+    },
+    {
+      "id": "Toast",
+      "category": "浮层与反馈",
+      "mode": "semantic-equivalent",
+      "componentIds": [
+        "toast"
+      ]
+    },
+    {
+      "id": "Tooltip",
+      "category": "浮层与反馈",
+      "mode": "direct",
+      "componentIds": [
+        "tooltip"
+      ]
+    },
+    {
+      "id": "Group",
+      "category": "布局",
+      "mode": "direct",
+      "componentIds": [
+        "group"
+      ]
+    },
+    {
+      "id": "Separator",
+      "category": "布局",
+      "mode": "direct",
+      "componentIds": [
+        "separator"
+      ]
+    },
+    {
+      "id": "Virtualizer",
+      "category": "布局",
+      "mode": "direct",
+      "componentIds": [
+        "virtualizer"
+      ]
+    },
+    {
+      "id": "DropZone",
+      "category": "文件与媒体",
+      "mode": "direct",
+      "componentIds": [
+        "drop-zone"
+      ]
+    },
+    {
+      "id": "FileTrigger",
+      "category": "文件与媒体",
+      "mode": "composite",
+      "componentIds": [
+        "upload"
+      ]
+    }
+  ],
+  "infrastructure": [
+    "I18nProvider",
+    "VisuallyHidden",
+    "FocusRing",
+    "FocusScope",
+    "UNSAFE_PortalProvider",
+    "SSRProvider"
+  ]
+}

@@ -1,0 +1,1492 @@
+{
+  "line-chart": [
+    {
+      "name": "Recharts LineChart",
+      "url": "https://recharts.github.io/en-US/api/LineChart"
+    },
+    {
+      "name": "D3 line",
+      "url": "https://d3js.org/d3-shape/line"
+    }
+  ],
+  "bar-chart": [
+    {
+      "name": "Recharts BarChart",
+      "url": "https://recharts.github.io/en-US/api/BarChart"
+    },
+    {
+      "name": "D3 band scale",
+      "url": "https://d3js.org/d3-scale/band"
+    }
+  ],
+  "area-chart": [
+    {
+      "name": "Recharts AreaChart",
+      "url": "https://recharts.github.io/en-US/api/AreaChart"
+    },
+    {
+      "name": "D3 area",
+      "url": "https://d3js.org/d3-shape/area"
+    }
+  ],
+  "pie-chart": [
+    {
+      "name": "Recharts PieChart",
+      "url": "https://recharts.github.io/en-US/api/PieChart"
+    },
+    {
+      "name": "D3 pie",
+      "url": "https://d3js.org/d3-shape/pie"
+    }
+  ],
+  "radar-chart": [
+    {
+      "name": "Recharts RadarChart",
+      "url": "https://recharts.github.io/en-US/api/RadarChart"
+    },
+    {
+      "name": "D3 radialArea",
+      "url": "https://d3js.org/d3-shape/radial-area"
+    }
+  ],
+  "chain-of-thought": [
+    {
+      "name": "AI Elements（迁移期） chain-of-thought",
+      "url": "https://elements.ai-sdk.dev/components/chain-of-thought"
+    },
+    {
+      "name": "WAI APG disclosure",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/"
+    }
+  ],
+  "chat-attachment": [
+    {
+      "name": "AI Elements（迁移期） attachments",
+      "url": "https://elements.ai-sdk.dev/components/attachments"
+    },
+    {
+      "name": "Ant Design upload",
+      "url": "https://ant.design/components/upload/"
+    }
+  ],
+  "chat-conversation": [
+    {
+      "name": "AI Elements（迁移期） conversation",
+      "url": "https://elements.ai-sdk.dev/components/conversation"
+    },
+    {
+      "name": "WCAG 状态消息",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html"
+    }
+  ],
+  "chat-list-view": [
+    {
+      "name": "React Aria ListBox",
+      "url": "https://react-aria.adobe.com/ListBox"
+    },
+    {
+      "name": "Ant Design menu",
+      "url": "https://ant.design/components/menu/"
+    }
+  ],
+  "chat-loader": [
+    {
+      "name": "AI Elements（迁移期） shimmer",
+      "url": "https://elements.ai-sdk.dev/components/shimmer"
+    },
+    {
+      "name": "React Aria ProgressBar",
+      "url": "https://react-aria.adobe.com/ProgressBar"
+    }
+  ],
+  "chat-message": [
+    {
+      "name": "AI Elements（迁移期） message",
+      "url": "https://elements.ai-sdk.dev/components/message"
+    },
+    {
+      "name": "WCAG 状态消息",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html"
+    }
+  ],
+  "chat-message-actions": [
+    {
+      "name": "AI Elements（迁移期） message",
+      "url": "https://elements.ai-sdk.dev/components/message"
+    },
+    {
+      "name": "WAI APG toolbar",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/toolbar/"
+    }
+  ],
+  "chat-source": [
+    {
+      "name": "AI Elements（迁移期） sources",
+      "url": "https://elements.ai-sdk.dev/components/sources"
+    },
+    {
+      "name": "WAI APG link",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/link/"
+    }
+  ],
+  "chat-tool": [
+    {
+      "name": "AI Elements（迁移期） tool",
+      "url": "https://elements.ai-sdk.dev/components/tool"
+    },
+    {
+      "name": "WAI APG alertdialog",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/alertdialog/"
+    }
+  ],
+  "code-block": [
+    {
+      "name": "AI Elements（迁移期） code-block",
+      "url": "https://elements.ai-sdk.dev/components/code-block"
+    },
+    {
+      "name": "MDN pre",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/pre"
+    }
+  ],
+  "markdown": [
+    {
+      "name": "react-markdown",
+      "url": "https://github.com/remarkjs/react-markdown"
+    },
+    {
+      "name": "OWASP XSS Prevention",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html"
+    }
+  ],
+  "prompt-input": [
+    {
+      "name": "AI Elements（迁移期） prompt-input",
+      "url": "https://elements.ai-sdk.dev/components/prompt-input"
+    },
+    {
+      "name": "MDN 组合输入",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/isComposing"
+    }
+  ],
+  "prompt-suggestion": [
+    {
+      "name": "AI Elements（迁移期） suggestion",
+      "url": "https://elements.ai-sdk.dev/components/suggestion"
+    },
+    {
+      "name": "React Aria Button",
+      "url": "https://react-aria.adobe.com/Button"
+    }
+  ],
+  "text-shimmer": [
+    {
+      "name": "AI Elements（迁移期） shimmer",
+      "url": "https://elements.ai-sdk.dev/components/shimmer"
+    },
+    {
+      "name": "WCAG 暂停/停止/隐藏",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide.html"
+    }
+  ],
+  "combo-box": [
+    {
+      "name": "React Aria ComboBox",
+      "url": "https://react-aria.adobe.com/ComboBox"
+    },
+    {
+      "name": "Ant Design auto-complete",
+      "url": "https://ant.design/components/auto-complete/"
+    }
+  ],
+  "slider": [
+    {
+      "name": "React Aria Slider",
+      "url": "https://react-aria.adobe.com/Slider"
+    },
+    {
+      "name": "WAI APG slider",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/slider/"
+    }
+  ],
+  "select": [
+    {
+      "name": "React Aria Select",
+      "url": "https://react-aria.adobe.com/Select"
+    },
+    {
+      "name": "Ant Design select",
+      "url": "https://ant.design/components/select/"
+    }
+  ],
+  "cascader": [
+    {
+      "name": "Ant Design cascader",
+      "url": "https://ant.design/components/cascader/"
+    },
+    {
+      "name": "TDesign cascader API源码",
+      "url": "https://raw.githubusercontent.com/Tencent/tdesign-react/develop/packages/components/cascader/type.ts"
+    }
+  ],
+  "autocomplete": [
+    {
+      "name": "React Aria Autocomplete",
+      "url": "https://react-aria.adobe.com/Autocomplete"
+    },
+    {
+      "name": "HeroUI autocomplete",
+      "url": "https://heroui.com/en/docs/react/components/autocomplete"
+    }
+  ],
+  "calendar": [
+    {
+      "name": "React Aria Calendar",
+      "url": "https://react-aria.adobe.com/Calendar"
+    },
+    {
+      "name": "Ant Design calendar",
+      "url": "https://ant.design/components/calendar/"
+    }
+  ],
+  "date-field": [
+    {
+      "name": "React Aria DateField",
+      "url": "https://react-aria.adobe.com/DateField"
+    },
+    {
+      "name": "Ant Design date-picker",
+      "url": "https://ant.design/components/date-picker/"
+    }
+  ],
+  "date-picker": [
+    {
+      "name": "React Aria DatePicker",
+      "url": "https://react-aria.adobe.com/DatePicker"
+    },
+    {
+      "name": "Ant Design date-picker",
+      "url": "https://ant.design/components/date-picker/"
+    }
+  ],
+  "date-range-picker": [
+    {
+      "name": "React Aria DateRangePicker",
+      "url": "https://react-aria.adobe.com/DateRangePicker"
+    },
+    {
+      "name": "HeroUI date-range-picker",
+      "url": "https://heroui.com/en/docs/react/components/date-range-picker"
+    }
+  ],
+  "time-picker": [
+    {
+      "name": "Ant Design time-picker",
+      "url": "https://ant.design/components/time-picker/"
+    },
+    {
+      "name": "React Aria TimeField",
+      "url": "https://react-aria.adobe.com/TimeField"
+    }
+  ],
+  "range-calendar": [
+    {
+      "name": "React Aria RangeCalendar",
+      "url": "https://react-aria.adobe.com/RangeCalendar"
+    },
+    {
+      "name": "HeroUI range-calendar",
+      "url": "https://heroui.com/en/docs/react/components/range-calendar"
+    }
+  ],
+  "time-field": [
+    {
+      "name": "React Aria TimeField",
+      "url": "https://react-aria.adobe.com/TimeField"
+    },
+    {
+      "name": "HeroUI time-field",
+      "url": "https://heroui.com/en/docs/react/components/time-field"
+    }
+  ],
+  "drop-zone": [
+    {
+      "name": "React Aria DropZone",
+      "url": "https://react-aria.adobe.com/DropZone"
+    },
+    {
+      "name": "Ant Design upload",
+      "url": "https://ant.design/components/upload/"
+    }
+  ],
+  "upload": [
+    {
+      "name": "Ant Design upload",
+      "url": "https://ant.design/components/upload/"
+    },
+    {
+      "name": "React Aria FileTrigger",
+      "url": "https://react-aria.adobe.com/FileTrigger"
+    }
+  ],
+  "image-preview": [
+    {
+      "name": "Ant Design image",
+      "url": "https://ant.design/components/image/"
+    },
+    {
+      "name": "WAI APG dialog-modal",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/"
+    }
+  ],
+  "avatar": [
+    {
+      "name": "Ant Design avatar",
+      "url": "https://ant.design/components/avatar/"
+    },
+    {
+      "name": "HeroUI avatar",
+      "url": "https://heroui.com/en/docs/react/components/avatar"
+    }
+  ],
+  "file-list": [
+    {
+      "name": "Ant Design upload",
+      "url": "https://ant.design/components/upload/"
+    },
+    {
+      "name": "React Aria FileTrigger",
+      "url": "https://react-aria.adobe.com/FileTrigger"
+    }
+  ],
+  "icon": [
+    {
+      "name": "Lucide 使用指南",
+      "url": "https://lucide.dev/guide/"
+    },
+    {
+      "name": "Primer Octicons",
+      "url": "https://github.com/primer/octicons"
+    }
+  ],
+  "kbd": [
+    {
+      "name": "HeroUI kbd",
+      "url": "https://heroui.com/en/docs/react/components/kbd"
+    },
+    {
+      "name": "MDN kbd",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/kbd"
+    }
+  ],
+  "scroll-shadow": [
+    {
+      "name": "HeroUI scroll-shadow",
+      "url": "https://heroui.com/en/docs/react/components/scroll-shadow"
+    },
+    {
+      "name": "React Aria Virtualizer",
+      "url": "https://react-aria.adobe.com/Virtualizer"
+    }
+  ],
+  "token-field": [
+    {
+      "name": "React Aria TokenField",
+      "url": "https://react-aria.adobe.com/TokenField"
+    },
+    {
+      "name": "Ant Design select",
+      "url": "https://ant.design/components/select/"
+    }
+  ],
+  "input": [
+    {
+      "name": "React Aria TextField",
+      "url": "https://react-aria.adobe.com/TextField"
+    },
+    {
+      "name": "Ant Design input",
+      "url": "https://ant.design/components/input/"
+    }
+  ],
+  "textarea": [
+    {
+      "name": "React Aria TextField",
+      "url": "https://react-aria.adobe.com/TextField"
+    },
+    {
+      "name": "Ant Design input",
+      "url": "https://ant.design/components/input/"
+    }
+  ],
+  "checkbox": [
+    {
+      "name": "React Aria Checkbox",
+      "url": "https://react-aria.adobe.com/Checkbox"
+    },
+    {
+      "name": "Radix checkbox",
+      "url": "https://www.radix-ui.com/primitives/docs/components/checkbox"
+    }
+  ],
+  "radio": [
+    {
+      "name": "React Aria RadioGroup",
+      "url": "https://react-aria.adobe.com/RadioGroup"
+    },
+    {
+      "name": "Radix radio-group",
+      "url": "https://www.radix-ui.com/primitives/docs/components/radio-group"
+    }
+  ],
+  "switch": [
+    {
+      "name": "React Aria Switch",
+      "url": "https://react-aria.adobe.com/Switch"
+    },
+    {
+      "name": "Radix switch",
+      "url": "https://www.radix-ui.com/primitives/docs/components/switch"
+    }
+  ],
+  "form": [
+    {
+      "name": "React Aria Form",
+      "url": "https://react-aria.adobe.com/Form"
+    },
+    {
+      "name": "Ant Design form",
+      "url": "https://ant.design/components/form/"
+    }
+  ],
+  "field": [
+    {
+      "name": "React Aria TextField",
+      "url": "https://react-aria.adobe.com/TextField"
+    },
+    {
+      "name": "shadcn/ui field",
+      "url": "https://ui.shadcn.com/docs/components/radix/field"
+    }
+  ],
+  "checkbox-group": [
+    {
+      "name": "React Aria CheckboxGroup",
+      "url": "https://react-aria.adobe.com/CheckboxGroup"
+    },
+    {
+      "name": "HeroUI checkbox-group",
+      "url": "https://heroui.com/en/docs/react/components/checkbox-group"
+    }
+  ],
+  "input-group": [
+    {
+      "name": "HeroUI input-group",
+      "url": "https://heroui.com/en/docs/react/components/input-group"
+    },
+    {
+      "name": "shadcn/ui input-group",
+      "url": "https://ui.shadcn.com/docs/components/radix/input-group"
+    }
+  ],
+  "input-otp": [
+    {
+      "name": "HeroUI input-otp",
+      "url": "https://heroui.com/en/docs/react/components/input-otp"
+    },
+    {
+      "name": "shadcn/ui input-otp",
+      "url": "https://ui.shadcn.com/docs/components/radix/input-otp"
+    }
+  ],
+  "number-field": [
+    {
+      "name": "React Aria NumberField",
+      "url": "https://react-aria.adobe.com/NumberField"
+    },
+    {
+      "name": "Ant Design input-number",
+      "url": "https://ant.design/components/input-number/"
+    }
+  ],
+  "search-field": [
+    {
+      "name": "React Aria SearchField",
+      "url": "https://react-aria.adobe.com/SearchField"
+    },
+    {
+      "name": "Ant Design input",
+      "url": "https://ant.design/components/input/"
+    }
+  ],
+  "color-wheel": [
+    {
+      "name": "React Aria ColorWheel",
+      "url": "https://react-aria.adobe.com/ColorWheel"
+    },
+    {
+      "name": "React Spectrum ColorWheel",
+      "url": "https://react-spectrum.adobe.com/react-spectrum/ColorWheel.html"
+    }
+  ],
+  "color-area": [
+    {
+      "name": "React Aria ColorArea",
+      "url": "https://react-aria.adobe.com/ColorArea"
+    },
+    {
+      "name": "HeroUI color-area",
+      "url": "https://heroui.com/en/docs/react/components/color-area"
+    }
+  ],
+  "color-field": [
+    {
+      "name": "React Aria ColorField",
+      "url": "https://react-aria.adobe.com/ColorField"
+    },
+    {
+      "name": "HeroUI color-field",
+      "url": "https://heroui.com/en/docs/react/components/color-field"
+    }
+  ],
+  "color-picker": [
+    {
+      "name": "React Aria ColorPicker",
+      "url": "https://react-aria.adobe.com/ColorPicker"
+    },
+    {
+      "name": "HeroUI color-picker",
+      "url": "https://heroui.com/en/docs/react/components/color-picker"
+    }
+  ],
+  "color-slider": [
+    {
+      "name": "React Aria ColorSlider",
+      "url": "https://react-aria.adobe.com/ColorSlider"
+    },
+    {
+      "name": "HeroUI color-slider",
+      "url": "https://heroui.com/en/docs/react/components/color-slider"
+    }
+  ],
+  "color-swatch": [
+    {
+      "name": "React Aria ColorSwatch",
+      "url": "https://react-aria.adobe.com/ColorSwatch"
+    },
+    {
+      "name": "HeroUI color-swatch",
+      "url": "https://heroui.com/en/docs/react/components/color-swatch"
+    }
+  ],
+  "color-swatch-picker": [
+    {
+      "name": "React Aria ColorSwatchPicker",
+      "url": "https://react-aria.adobe.com/ColorSwatchPicker"
+    },
+    {
+      "name": "HeroUI color-swatch-picker",
+      "url": "https://heroui.com/en/docs/react/components/color-swatch-picker"
+    }
+  ],
+  "button": [
+    {
+      "name": "React Aria Button",
+      "url": "https://react-aria.adobe.com/Button"
+    },
+    {
+      "name": "shadcn/ui button",
+      "url": "https://ui.shadcn.com/docs/components/radix/button"
+    }
+  ],
+  "button-group": [
+    {
+      "name": "HeroUI button-group",
+      "url": "https://heroui.com/en/docs/react/components/button-group"
+    },
+    {
+      "name": "WAI APG toolbar",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/toolbar/"
+    }
+  ],
+  "close-button": [
+    {
+      "name": "HeroUI close-button",
+      "url": "https://heroui.com/en/docs/react/components/close-button"
+    },
+    {
+      "name": "WAI APG button",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/button/"
+    }
+  ],
+  "toggle-button": [
+    {
+      "name": "React Aria ToggleButton",
+      "url": "https://react-aria.adobe.com/ToggleButton"
+    },
+    {
+      "name": "WAI APG button",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/button/"
+    }
+  ],
+  "toggle-button-group": [
+    {
+      "name": "React Aria ToggleButtonGroup",
+      "url": "https://react-aria.adobe.com/ToggleButtonGroup"
+    },
+    {
+      "name": "HeroUI toggle-button-group",
+      "url": "https://heroui.com/en/docs/react/components/toggle-button-group"
+    }
+  ],
+  "table": [
+    {
+      "name": "React Aria Table",
+      "url": "https://react-aria.adobe.com/Table"
+    },
+    {
+      "name": "Ant Design table",
+      "url": "https://ant.design/components/table/"
+    }
+  ],
+  "tree": [
+    {
+      "name": "React Aria Tree",
+      "url": "https://react-aria.adobe.com/Tree"
+    },
+    {
+      "name": "WAI APG treeview",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/treeview/"
+    }
+  ],
+  "grid-list": [
+    {
+      "name": "React Aria GridList",
+      "url": "https://react-aria.adobe.com/GridList"
+    },
+    {
+      "name": "WAI APG grid",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/grid/"
+    }
+  ],
+  "list-box": [
+    {
+      "name": "React Aria ListBox",
+      "url": "https://react-aria.adobe.com/ListBox"
+    },
+    {
+      "name": "WAI APG listbox",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/listbox/"
+    }
+  ],
+  "tag-group": [
+    {
+      "name": "React Aria TagGroup",
+      "url": "https://react-aria.adobe.com/TagGroup"
+    },
+    {
+      "name": "HeroUI tag-group",
+      "url": "https://heroui.com/en/docs/react/components/tag-group"
+    }
+  ],
+  "pagination": [
+    {
+      "name": "Ant Design pagination",
+      "url": "https://ant.design/components/pagination/"
+    },
+    {
+      "name": "HeroUI pagination",
+      "url": "https://heroui.com/en/docs/react/components/pagination"
+    }
+  ],
+  "tabs": [
+    {
+      "name": "React Aria Tabs",
+      "url": "https://react-aria.adobe.com/Tabs"
+    },
+    {
+      "name": "Radix tabs",
+      "url": "https://www.radix-ui.com/primitives/docs/components/tabs"
+    }
+  ],
+  "breadcrumb": [
+    {
+      "name": "React Aria Breadcrumbs",
+      "url": "https://react-aria.adobe.com/Breadcrumbs"
+    },
+    {
+      "name": "Ant Design breadcrumb",
+      "url": "https://ant.design/components/breadcrumb/"
+    }
+  ],
+  "menu": [
+    {
+      "name": "React Aria Menu",
+      "url": "https://react-aria.adobe.com/Menu"
+    },
+    {
+      "name": "WAI APG menubar",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/menubar/"
+    }
+  ],
+  "dropdown": [
+    {
+      "name": "HeroUI dropdown",
+      "url": "https://heroui.com/en/docs/react/components/dropdown"
+    },
+    {
+      "name": "Radix dropdown-menu",
+      "url": "https://www.radix-ui.com/primitives/docs/components/dropdown-menu"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Ant Design steps",
+      "url": "https://ant.design/components/steps/"
+    },
+    {
+      "name": "TDesign steps API源码",
+      "url": "https://raw.githubusercontent.com/Tencent/tdesign-react/develop/packages/components/steps/type.ts"
+    }
+  ],
+  "navigation-tree": [
+    {
+      "name": "React Aria NavigationTree",
+      "url": "https://react-aria.adobe.com/NavigationTree"
+    },
+    {
+      "name": "WAI APG treeview",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/treeview/"
+    }
+  ],
+  "accordion": [
+    {
+      "name": "React Aria DisclosureGroup",
+      "url": "https://react-aria.adobe.com/DisclosureGroup"
+    },
+    {
+      "name": "Radix accordion",
+      "url": "https://www.radix-ui.com/primitives/docs/components/accordion"
+    }
+  ],
+  "disclosure": [
+    {
+      "name": "React Aria Disclosure",
+      "url": "https://react-aria.adobe.com/Disclosure"
+    },
+    {
+      "name": "WAI APG disclosure",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/"
+    }
+  ],
+  "disclosure-group": [
+    {
+      "name": "React Aria DisclosureGroup",
+      "url": "https://react-aria.adobe.com/DisclosureGroup"
+    },
+    {
+      "name": "HeroUI disclosure-group",
+      "url": "https://heroui.com/en/docs/react/components/disclosure-group"
+    }
+  ],
+  "link": [
+    {
+      "name": "React Aria Link",
+      "url": "https://react-aria.adobe.com/Link"
+    },
+    {
+      "name": "WAI APG link",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/link/"
+    }
+  ],
+  "toolbar": [
+    {
+      "name": "React Aria Toolbar",
+      "url": "https://react-aria.adobe.com/Toolbar"
+    },
+    {
+      "name": "WAI APG toolbar",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/toolbar/"
+    }
+  ],
+  "tag": [
+    {
+      "name": "Ant Design tag",
+      "url": "https://ant.design/components/tag/"
+    },
+    {
+      "name": "HeroUI chip",
+      "url": "https://heroui.com/en/docs/react/components/chip"
+    }
+  ],
+  "badge": [
+    {
+      "name": "Ant Design badge",
+      "url": "https://ant.design/components/badge/"
+    },
+    {
+      "name": "HeroUI badge",
+      "url": "https://heroui.com/en/docs/react/components/badge"
+    }
+  ],
+  "empty": [
+    {
+      "name": "Ant Design empty",
+      "url": "https://ant.design/components/empty/"
+    },
+    {
+      "name": "shadcn/ui empty",
+      "url": "https://ui.shadcn.com/docs/components/radix/empty"
+    }
+  ],
+  "loading": [
+    {
+      "name": "HeroUI spinner",
+      "url": "https://heroui.com/en/docs/react/components/spinner"
+    },
+    {
+      "name": "WCAG 状态消息",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html"
+    }
+  ],
+  "progress": [
+    {
+      "name": "Ant Design progress",
+      "url": "https://ant.design/components/progress/"
+    },
+    {
+      "name": "React Aria ProgressBar",
+      "url": "https://react-aria.adobe.com/ProgressBar"
+    }
+  ],
+  "descriptions": [
+    {
+      "name": "Ant Design descriptions",
+      "url": "https://ant.design/components/descriptions/"
+    },
+    {
+      "name": "MDN dl",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dl"
+    }
+  ],
+  "meter": [
+    {
+      "name": "React Aria Meter",
+      "url": "https://react-aria.adobe.com/Meter"
+    },
+    {
+      "name": "WAI APG meter",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/meter/"
+    }
+  ],
+  "progress-bar": [
+    {
+      "name": "React Aria ProgressBar",
+      "url": "https://react-aria.adobe.com/ProgressBar"
+    },
+    {
+      "name": "HeroUI progress-bar",
+      "url": "https://heroui.com/en/docs/react/components/progress-bar"
+    }
+  ],
+  "progress-circle": [
+    {
+      "name": "React Aria ProgressBar",
+      "url": "https://react-aria.adobe.com/ProgressBar"
+    },
+    {
+      "name": "HeroUI progress-circle",
+      "url": "https://heroui.com/en/docs/react/components/progress-circle"
+    }
+  ],
+  "skeleton": [
+    {
+      "name": "Ant Design skeleton",
+      "url": "https://ant.design/components/skeleton/"
+    },
+    {
+      "name": "HeroUI skeleton",
+      "url": "https://heroui.com/en/docs/react/components/skeleton"
+    }
+  ],
+  "spinner": [
+    {
+      "name": "Ant Design spin",
+      "url": "https://ant.design/components/spin/"
+    },
+    {
+      "name": "HeroUI spinner",
+      "url": "https://heroui.com/en/docs/react/components/spinner"
+    }
+  ],
+  "dialog": [
+    {
+      "name": "Radix dialog",
+      "url": "https://www.radix-ui.com/primitives/docs/components/dialog"
+    },
+    {
+      "name": "WAI APG dialog-modal",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/"
+    }
+  ],
+  "drawer": [
+    {
+      "name": "HeroUI drawer",
+      "url": "https://heroui.com/en/docs/react/components/drawer"
+    },
+    {
+      "name": "Ant Design drawer",
+      "url": "https://ant.design/components/drawer/"
+    }
+  ],
+  "toast": [
+    {
+      "name": "React Aria Toast",
+      "url": "https://react-aria.adobe.com/Toast"
+    },
+    {
+      "name": "Ant Design message",
+      "url": "https://ant.design/components/message/"
+    }
+  ],
+  "message": [
+    {
+      "name": "Ant Design message",
+      "url": "https://ant.design/components/message/"
+    },
+    {
+      "name": "TDesign message API源码",
+      "url": "https://raw.githubusercontent.com/Tencent/tdesign-react/develop/packages/components/message/type.ts"
+    }
+  ],
+  "alert": [
+    {
+      "name": "Ant Design alert",
+      "url": "https://ant.design/components/alert/"
+    },
+    {
+      "name": "WAI APG alert",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/alert/"
+    }
+  ],
+  "tooltip": [
+    {
+      "name": "React Aria Tooltip",
+      "url": "https://react-aria.adobe.com/Tooltip"
+    },
+    {
+      "name": "Radix tooltip",
+      "url": "https://www.radix-ui.com/primitives/docs/components/tooltip"
+    }
+  ],
+  "popover": [
+    {
+      "name": "React Aria Popover",
+      "url": "https://react-aria.adobe.com/Popover"
+    },
+    {
+      "name": "Radix popover",
+      "url": "https://www.radix-ui.com/primitives/docs/components/popover"
+    }
+  ],
+  "popconfirm": [
+    {
+      "name": "Ant Design popconfirm",
+      "url": "https://ant.design/components/popconfirm/"
+    },
+    {
+      "name": "TDesign popconfirm API源码",
+      "url": "https://raw.githubusercontent.com/Tencent/tdesign-react/develop/packages/components/popconfirm/type.ts"
+    }
+  ],
+  "preview-trigger": [
+    {
+      "name": "React Aria PreviewTrigger",
+      "url": "https://react-aria.adobe.com/PreviewTrigger"
+    },
+    {
+      "name": "WCAG 悬停/焦点内容",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/content-on-hover-or-focus.html"
+    }
+  ],
+  "alert-dialog": [
+    {
+      "name": "HeroUI alert-dialog",
+      "url": "https://heroui.com/en/docs/react/components/alert-dialog"
+    },
+    {
+      "name": "WAI APG alertdialog",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/alertdialog/"
+    }
+  ],
+  "modal": [
+    {
+      "name": "React Aria Modal",
+      "url": "https://react-aria.adobe.com/Modal"
+    },
+    {
+      "name": "Ant Design modal",
+      "url": "https://ant.design/components/modal/"
+    }
+  ],
+  "card": [
+    {
+      "name": "Ant Design card",
+      "url": "https://ant.design/components/card/"
+    },
+    {
+      "name": "HeroUI card",
+      "url": "https://heroui.com/en/docs/react/components/card"
+    }
+  ],
+  "divider": [
+    {
+      "name": "Ant Design divider",
+      "url": "https://ant.design/components/divider/"
+    },
+    {
+      "name": "MDN hr",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/hr"
+    }
+  ],
+  "grid": [
+    {
+      "name": "Ant Design grid",
+      "url": "https://ant.design/components/grid/"
+    },
+    {
+      "name": "MDN Grid",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout"
+    }
+  ],
+  "space": [
+    {
+      "name": "Ant Design space",
+      "url": "https://ant.design/components/space/"
+    },
+    {
+      "name": "MDN gap",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/gap"
+    }
+  ],
+  "stack": [
+    {
+      "name": "MUI stack",
+      "url": "https://mui.com/material-ui/react-stack/"
+    },
+    {
+      "name": "Primer Stack",
+      "url": "https://primer.style/product/components/stack/"
+    }
+  ],
+  "page-container": [
+    {
+      "name": "MUI container",
+      "url": "https://mui.com/material-ui/react-container/"
+    },
+    {
+      "name": "Carbon 2x Grid",
+      "url": "https://carbondesignsystem.com/guidelines/2x-grid/overview/"
+    }
+  ],
+  "resizable-panel": [
+    {
+      "name": "react-resizable-panels",
+      "url": "https://github.com/bvaughn/react-resizable-panels"
+    },
+    {
+      "name": "WAI APG windowsplitter",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/windowsplitter/"
+    }
+  ],
+  "group": [
+    {
+      "name": "React Aria Group",
+      "url": "https://react-aria.adobe.com/Group"
+    },
+    {
+      "name": "WAI 表单分组",
+      "url": "https://www.w3.org/WAI/tutorials/forms/grouping/"
+    }
+  ],
+  "virtualizer": [
+    {
+      "name": "React Aria Virtualizer",
+      "url": "https://react-aria.adobe.com/Virtualizer"
+    },
+    {
+      "name": "TanStack Virtual",
+      "url": "https://tanstack.com/virtual/latest/docs/introduction"
+    }
+  ],
+  "separator": [
+    {
+      "name": "React Aria Separator",
+      "url": "https://react-aria.adobe.com/Separator"
+    },
+    {
+      "name": "Radix separator",
+      "url": "https://www.radix-ui.com/primitives/docs/components/separator"
+    }
+  ],
+  "surface": [
+    {
+      "name": "HeroUI surface",
+      "url": "https://heroui.com/en/docs/react/components/surface"
+    },
+    {
+      "name": "Fluent 2 层次",
+      "url": "https://fluent2.microsoft.design/elevation"
+    }
+  ],
+  "tree-select": [
+    {
+      "name": "Ant Design tree-select",
+      "url": "https://ant.design/components/tree-select/"
+    },
+    {
+      "name": "TDesign tree-select API源码",
+      "url": "https://raw.githubusercontent.com/Tencent/tdesign-react/develop/packages/components/tree-select/type.ts"
+    }
+  ],
+  "transfer": [
+    {
+      "name": "Ant Design transfer",
+      "url": "https://ant.design/components/transfer/"
+    },
+    {
+      "name": "TDesign transfer API源码",
+      "url": "https://raw.githubusercontent.com/Tencent/tdesign-react/develop/packages/components/transfer/type.ts"
+    }
+  ],
+  "notification": [
+    {
+      "name": "Ant Design notification",
+      "url": "https://ant.design/components/notification/"
+    },
+    {
+      "name": "TDesign notification API源码",
+      "url": "https://raw.githubusercontent.com/Tencent/tdesign-react/develop/packages/components/notification/type.ts"
+    }
+  ],
+  "timeline": [
+    {
+      "name": "Ant Design timeline",
+      "url": "https://ant.design/components/timeline/"
+    },
+    {
+      "name": "TDesign timeline API源码",
+      "url": "https://raw.githubusercontent.com/Tencent/tdesign-react/develop/packages/components/timeline/type.ts"
+    }
+  ],
+  "statistic": [
+    {
+      "name": "Ant Design statistic",
+      "url": "https://ant.design/components/statistic/"
+    },
+    {
+      "name": "TDesign statistic API源码",
+      "url": "https://raw.githubusercontent.com/Tencent/tdesign-react/develop/packages/components/statistic/type.ts"
+    }
+  ],
+  "avatar-group": [
+    {
+      "name": "HeroUI avatar-group",
+      "url": "https://heroui.com/en/docs/react/components/avatar-group"
+    },
+    {
+      "name": "Ant Design avatar",
+      "url": "https://ant.design/components/avatar/"
+    }
+  ],
+  "typography": [
+    {
+      "name": "HeroUI typography",
+      "url": "https://heroui.com/en/docs/react/components/typography"
+    },
+    {
+      "name": "Ant Design typography",
+      "url": "https://ant.design/components/typography/"
+    }
+  ],
+  "qr-code": [
+    {
+      "name": "Ant Design qr-code",
+      "url": "https://ant.design/components/qr-code/"
+    },
+    {
+      "name": "TDesign qrcode API源码",
+      "url": "https://raw.githubusercontent.com/Tencent/tdesign-react/develop/packages/components/qrcode/type.ts"
+    }
+  ],
+  "watermark": [
+    {
+      "name": "Ant Design watermark",
+      "url": "https://ant.design/components/watermark/"
+    },
+    {
+      "name": "TDesign watermark API源码",
+      "url": "https://raw.githubusercontent.com/Tencent/tdesign-react/develop/packages/components/watermark/type.ts"
+    }
+  ],
+  "image": [
+    {
+      "name": "Ant Design image",
+      "url": "https://ant.design/components/image/"
+    },
+    {
+      "name": "MDN img",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/img"
+    }
+  ],
+  "affix": [
+    {
+      "name": "Ant Design affix",
+      "url": "https://ant.design/components/affix/"
+    },
+    {
+      "name": "TDesign affix API源码",
+      "url": "https://raw.githubusercontent.com/Tencent/tdesign-react/develop/packages/components/affix/type.ts"
+    }
+  ],
+  "anchor": [
+    {
+      "name": "Ant Design anchor",
+      "url": "https://ant.design/components/anchor/"
+    },
+    {
+      "name": "TDesign anchor API源码",
+      "url": "https://raw.githubusercontent.com/Tencent/tdesign-react/develop/packages/components/anchor/type.ts"
+    }
+  ],
+  "back-top": [
+    {
+      "name": "Ant Design float-button",
+      "url": "https://ant.design/components/float-button/"
+    },
+    {
+      "name": "TDesign back-top API源码",
+      "url": "https://raw.githubusercontent.com/Tencent/tdesign-react/develop/packages/components/back-top/type.ts"
+    }
+  ],
+  "range-input": [
+    {
+      "name": "TDesign range-input API源码",
+      "url": "https://raw.githubusercontent.com/Tencent/tdesign-react/develop/packages/components/range-input/type.ts"
+    },
+    {
+      "name": "MUI text-field",
+      "url": "https://mui.com/material-ui/react-text-field/"
+    }
+  ],
+  "comment": [
+    {
+      "name": "TDesign comment API源码",
+      "url": "https://raw.githubusercontent.com/Tencent/tdesign-react/develop/packages/components/comment/type.ts"
+    },
+    {
+      "name": "Ant Design 4（历史） comment",
+      "url": "https://4x.ant.design/components/comment/"
+    }
+  ],
+  "rate": [
+    {
+      "name": "Ant Design rate",
+      "url": "https://ant.design/components/rate/"
+    },
+    {
+      "name": "TDesign rate API源码",
+      "url": "https://raw.githubusercontent.com/Tencent/tdesign-react/develop/packages/components/rate/type.ts"
+    }
+  ],
+  "swiper": [
+    {
+      "name": "Ant Design carousel",
+      "url": "https://ant.design/components/carousel/"
+    },
+    {
+      "name": "WAI APG carousel",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/carousel/"
+    }
+  ],
+  "guide": [
+    {
+      "name": "Ant Design tour",
+      "url": "https://ant.design/components/tour/"
+    },
+    {
+      "name": "TDesign guide API源码",
+      "url": "https://raw.githubusercontent.com/Tencent/tdesign-react/develop/packages/components/guide/type.ts"
+    }
+  ],
+  "sticky-tool": [
+    {
+      "name": "TDesign sticky-tool API源码",
+      "url": "https://raw.githubusercontent.com/Tencent/tdesign-react/develop/packages/components/sticky-tool/type.ts"
+    },
+    {
+      "name": "Ant Design float-button",
+      "url": "https://ant.design/components/float-button/"
+    }
+  ],
+  "scatter-chart": [
+    {
+      "name": "echarts.apache.org",
+      "url": "https://echarts.apache.org/handbook/en/how-to/chart-types/scatter/basic-scatter/"
+    },
+    {
+      "name": "highcharts.com",
+      "url": "https://www.highcharts.com/docs/chart-and-series-types/bubble-series"
+    }
+  ],
+  "heatmap-chart": [
+    {
+      "name": "highcharts.com",
+      "url": "https://www.highcharts.com/docs/chart-and-series-types/heatmap"
+    },
+    {
+      "name": "vega.github.io",
+      "url": "https://vega.github.io/vega-lite/docs/rect.html"
+    }
+  ],
+  "funnel-chart": [
+    {
+      "name": "highcharts.com",
+      "url": "https://www.highcharts.com/docs/chart-and-series-types/funnel-series"
+    },
+    {
+      "name": "plotly.com",
+      "url": "https://plotly.com/javascript/funnel-charts/"
+    }
+  ],
+  "waterfall-chart": [
+    {
+      "name": "highcharts.com",
+      "url": "https://www.highcharts.com/docs/chart-and-series-types/waterfall-series"
+    },
+    {
+      "name": "plotly.com",
+      "url": "https://plotly.com/javascript/waterfall-charts/"
+    }
+  ],
+  "box-plot-chart": [
+    {
+      "name": "highcharts.com",
+      "url": "https://www.highcharts.com/docs/chart-and-series-types/box-plot-series"
+    },
+    {
+      "name": "vega.github.io",
+      "url": "https://vega.github.io/vega-lite/docs/boxplot.html"
+    }
+  ],
+  "treemap-chart": [
+    {
+      "name": "highcharts.com",
+      "url": "https://www.highcharts.com/docs/chart-and-series-types/treemap"
+    },
+    {
+      "name": "plotly.com",
+      "url": "https://plotly.com/javascript/treemaps/"
+    }
+  ],
+  "bullet-chart": [
+    {
+      "name": "highcharts.com",
+      "url": "https://www.highcharts.com/docs/chart-and-series-types/bullet-chart"
+    },
+    {
+      "name": "plotly.com",
+      "url": "https://plotly.com/javascript/indicator/"
+    }
+  ],
+  "sparkline-chart": [
+    {
+      "name": "raw.githubusercontent.com",
+      "url": "https://raw.githubusercontent.com/highcharts/highcharts/master/samples/highcharts/demo/sparkline/demo.js"
+    },
+    {
+      "name": "patternfly.org",
+      "url": "https://www.patternfly.org/components/charts/sparkline-chart/"
+    }
+  ],
+  "token-inspector": [
+    {
+      "name": "Design Tokens Community Group · 格式与别名",
+      "url": "https://www.designtokens.org/tr/2025.10/format/"
+    },
+    {
+      "name": "Primer · 设计变量",
+      "url": "https://primer.style/product/primitives/"
+    }
+  ],
+  "inheritance-field": [
+    {
+      "name": "React Aria · 数字字段",
+      "url": "https://react-aria.adobe.com/NumberField"
+    },
+    {
+      "name": "Fluent 2 · 字段与反馈",
+      "url": "https://fluent2.microsoft.design/components/web/react/core/field/usage/"
+    }
+  ],
+  "page-header": [
+    {
+      "name": "Element Plus Page Header",
+      "url": "https://element-plus.org/en-US/component/page-header.html"
+    },
+    {
+      "name": "Arco PageHeader",
+      "url": "https://arco.design/react/components/page-header"
+    }
+  ],
+  "result": [
+    {
+      "name": "Arco Result",
+      "url": "https://arco.design/react/components/result"
+    },
+    {
+      "name": "Element Plus Result",
+      "url": "https://element-plus.org/en-US/component/result.html"
+    }
+  ],
+  "mention": [
+    {
+      "name": "Element Plus Mention",
+      "url": "https://element-plus.org/en-US/component/mention.html"
+    },
+    {
+      "name": "Ant Design Mentions",
+      "url": "https://ant.design/components/mentions/"
+    }
+  ],
+  "command-palette": [
+    {
+      "name": "Radix Command Dialog 示例",
+      "url": "https://www.radix-ui.com/themes/docs/components/dialog"
+    },
+    {
+      "name": "shadcn Command",
+      "url": "https://ui.shadcn.com/docs/components/command"
+    }
+  ],
+  "segmented": [
+    {
+      "name": "Ant Design Segmented",
+      "url": "https://ant.design/components/segmented/"
+    },
+    {
+      "name": "Mantine SegmentedControl",
+      "url": "https://mantine.dev/core/segmented-control/"
+    }
+  ],
+  "rich-text-editor": [
+    {
+      "name": "Lexical 编辑状态",
+      "url": "https://lexical.dev/docs/concepts/editor-state"
+    },
+    {
+      "name": "Tiptap 结构化内容",
+      "url": "https://tiptap.dev/docs/guides/output-json-html"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+/* Platform navigation owns header geometry and item states. Responsive legacy rules remain in index.css. */
+.global-header { position:fixed; inset:0 0 auto; z-index:60; background:color-mix(in srgb,var(--surface-primary) 98%,transparent); border-bottom:1px solid var(--border-default); box-shadow:var(--shadow-base); }
+.global-header__primary { height: 64px; padding: 0 24px; display: flex; align-items: center; gap: 22px; }
+.global-brand { min-width: 190px; display: flex; align-items: center; gap: 10px; }
+.global-brand .brand-mark { width:32px; height:32px; }
+.global-brand > span { display: flex; align-items:center; line-height: 1.2; }
+.global-brand strong { font-size: 14px; letter-spacing: -.02em; white-space:nowrap; }
+.global-brand small { color: var(--text-secondary); font-size: 12px; }
+.global-nav { min-width: 0; flex: 1; height: 100%; display: flex; align-items: stretch; justify-content: center; gap: 2px; }
+.global-actions { min-width: 190px; display: flex; align-items: center; justify-content: flex-end; gap: 8px; }
+.global-search { width:270px; height:var(--control-height-md); padding: 0 8px; display: flex; align-items: center; gap: 7px; border: 1px solid var(--border-strong); border-radius: var(--radius-control); background: var(--surface-primary); }
+.global-search input { min-width: 0; flex: 1; border: 0; outline: 0; background:transparent; font-size:14px; }
+.global-search:focus-within { border-color:var(--brand-primary); }
+.global-search:has(input:focus-visible) { outline:2px solid color-mix(in srgb,var(--brand-primary) 32%,transparent); outline-offset:1px; }
+.global-search button { padding: 4px; color: var(--text-secondary); background: transparent; border: 0; cursor: pointer; font-size: 12px; }
+.global-search button[type="submit"] { display:inline-flex; align-items:center; justify-content:center; border-radius:var(--radius-control); }
+.global-search button[type="submit"]:hover { color:var(--text-primary); background:var(--surface-secondary); }
+.global-header__context { height: 46px; padding: 0 24px; display: flex; align-items: center; justify-content: flex-end; gap: 18px; background: var(--surface-secondary); border-top: 1px solid color-mix(in srgb, var(--border-default) 70%, transparent); }
+.global-header__context .project-switcher__label, .global-header__context .version-switcher > span, .context-item small { color: var(--text-secondary); font-size: 12px; }
+.global-header__context .project-switcher__value { min-width:210px; height:auto; background:transparent; }
+.global-header__context .version-switcher { display: flex; align-items: center; gap: 8px; }
+.global-header__context .version-switcher .app-select__trigger { height:32px; min-width:96px; }
+.project-nav { align-self:stretch; margin-right:auto; display:flex; align-items:stretch; gap:2px; }
+.app-shell.app-shell--navigation { padding-top:var(--project-sticky-height,64px); }
+.app-shell.app-shell--navigation.app-shell--project { padding-top:var(--project-sticky-height,110px); }
+.app-shell--navigation .global-header__primary { display:flex; flex-wrap:wrap; min-height:80px; height:auto; padding:20px 40px; gap:12px 24px; }
+.app-shell--navigation .global-nav { flex:1; height:auto; align-self:stretch; justify-content:flex-start; flex-wrap:wrap; overflow:visible; gap:4px 12px; }
+.app-shell--navigation .global-header__context { display:flex; flex-wrap:wrap; align-items:center; min-height:56px; height:auto; padding:10px 24px; gap:12px 20px; }
+.app-shell--navigation .project-scope-group { display:flex; flex-wrap:wrap; align-items:center; min-width:0; flex:1 1 380px; gap:8px 12px; }
+.app-shell--navigation .global-header__context .project-switcher { min-width:0; flex:0 1 220px; }
+.app-shell--navigation .global-header__context .project-switcher__value { min-width:0; width:100%; max-width:220px; }
+.app-shell--navigation .global-header__context .project-switcher__value .app-select { min-width:0; width:100%; }
+.app-shell--navigation .global-header__context .project-nav { display:flex; flex-wrap:wrap; overflow:visible; height:auto; margin:0; align-self:stretch; gap:4px; }
+.app-shell--navigation .workbench-project-role { color:var(--app-text-secondary); font-size:12px; line-height:20px; }
+.app-shell--navigation .global-actions { margin-inline-start:auto; min-width:0; }
+.app-nav-link,
+.workbench-navigation-trigger { box-sizing:border-box; position:relative; display:inline-flex; flex:none; align-items:center; justify-content:center; gap:8px; height:40px; min-height:40px; padding:0 16px; border:0; border-radius:8px; color:var(--app-text-secondary); background:transparent; font-family:inherit; font-size:16px; font-weight:500; line-height:24px; white-space:nowrap; text-decoration:none; cursor:pointer; }
+.app-nav-link:hover,
+.workbench-navigation-trigger[data-hovered] { color:var(--app-text-primary); background:var(--app-surface-secondary); }
+.app-nav-link:active,
+.workbench-navigation-trigger[data-pressed] { background:var(--app-accent-subtle); }
+.app-nav-link:focus-visible { outline:2px solid var(--app-accent); outline-offset:2px; }
+.app-nav-link[aria-current="page"],
+.workbench-navigation-trigger[data-current] { color:#FFFFFF; background:var(--app-accent); font-weight:600; }
+
+.workbench-navigation-popover { z-index:1100; min-width:200px; max-width:calc(100vw - 24px); padding:8px; background:var(--app-surface-primary); color:var(--app-text-primary); border:1px solid var(--app-border-default); border-radius:var(--radius-container); box-shadow:var(--shadow-overlay); }
+.workbench-navigation-popover [role="dialog"] { outline:none; }
+.workbench-navigation-links { display:grid; gap:4px; }
+.workbench-navigation-links a { display:flex; align-items:center; min-height:36px; padding:8px 12px; color:inherit; }
+.workbench-navigation-links a[aria-current="page"] { font-weight:650; text-decoration:underline; text-underline-offset:6px; }
+.workbench-navigation-links a:focus-visible { outline:2px solid var(--app-accent); outline-offset:3px; }
+.resource-type-navigation { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 24px; padding:8px 0 12px; border-bottom:1px solid var(--app-border-default); color:var(--app-text-secondary); }
+
+
+.component-doc-heading > .resource-type-navigation { margin-bottom:0; }
+
+.workspace-ui-v2 .global-header__primary { padding-inline:var(--ui-gutter); gap:12px 16px; }
+.public-resource-nav { display:inline-flex; flex-wrap:wrap; align-self:stretch; align-items:center; gap:8px; }
+.workspace-ui-v2 .public-resource-nav a { min-height:36px; }
+.workspace-ui-v2 .global-brand { flex:0 0 220px; max-width:220px; min-width:0; gap:12px; }
+.workspace-ui-v2 .global-brand strong { font-size:18px; white-space:nowrap; }
+.workspace-ui-v2 .global-nav { flex:1 1 326px; min-width:0; max-width:none; align-items:center; gap:4px 8px; }
+/* The tool group moves as a unit; an account never wraps on its own. */
+.workspace-ui-v2 .global-actions { flex:0 0 auto; min-width:max-content; max-width:none; flex-wrap:nowrap; justify-content:flex-end; gap:8px; }
+.workspace-ui-v2 .global-actions > * { flex-shrink:0; }
+.workspace-ui-v2 .account-trigger > span { max-width:112px; }
+.workspace-ui-v2 .global-search { box-sizing:border-box; width:clamp(200px,20vw,260px); min-width:190px; max-width:260px; }
+/* Short scope labels are indivisible; only whole controls wrap. */
+.workspace-ui-v2 .global-header__context { padding-inline:var(--ui-gutter); }
+.workspace-ui-v2 .project-scope-group { flex:1 1 440px; }
+.workspace-ui-v2 .global-header__context .project-switcher { flex:0 1 292px; min-width:min(100%,240px); max-width:100%; }
+.workspace-ui-v2 .global-header__context .project-switcher__label,
+.workspace-ui-v2 .global-header__context .version-switcher > span,
+.workspace-ui-v2 .workbench-project-role,
+.workspace-ui-v2 .context-item small { flex:none; white-space:nowrap; }
+.workspace-ui-v2 .global-header__context .project-switcher__value { flex:1 1 180px; width:auto; min-width:0; }
+.workspace-ui-v2 .project-switcher__value .app-select__trigger > span { min-width:0; overflow:hidden; white-space:nowrap; text-overflow:ellipsis; }
+.workspace-ui-v2 .global-header__context .version-switcher { flex:0 0 auto; }
+
+@media(min-width:901px) and (max-width:1100px){.workspace-ui-v2 .global-brand{flex-basis:192px;max-width:192px}.workspace-ui-v2 .global-brand strong{font-size:16px}.workspace-ui-v2 .global-nav{gap:4px}.workspace-ui-v2 .global-nav .app-nav-link{padding-inline:12px}.workspace-ui-v2 .account-trigger>span{max-width:92px}.workspace-ui-v2 .global-search{width:176px;min-width:176px}}
+@media(max-width:1000px){.workspace-ui-v2 .global-search{width:auto;min-width:0;max-width:none}}

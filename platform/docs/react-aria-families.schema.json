@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["families", "infrastructure"],
+  "properties": {
+    "families": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "category", "mode", "componentIds"],
+        "properties": {
+          "id": {"type": "string"},
+          "category": {"type": "string"},
+          "mode": {"type": "string"},
+          "componentIds": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "infrastructure": {"type": "array", "items": {"type": "string"}, "uniqueItems": true}
+  }
+}

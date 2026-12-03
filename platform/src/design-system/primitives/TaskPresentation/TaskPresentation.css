@@ -1,0 +1,81 @@
+.owned-task-result,
+.owned-page-header {
+  box-sizing: border-box;
+  width: 100%;
+  min-inline-size: 0;
+  color: var(--bds-text-primary, var(--text-primary));
+  overflow-wrap: anywhere;
+}
+.owned-task-result {
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  gap: var(--spacing-8, 8px);
+  padding: var(--spacing-24, 24px) var(--spacing-16, 16px);
+  text-align: center;
+}
+.owned-task-result__icon {
+  margin-block-end: var(--spacing-4, 4px);
+  color: var(--bds-brand, var(--brand-primary));
+}
+.owned-task-result[data-status="success"] .owned-task-result__icon { color: var(--bds-success-text, var(--status-success-text)); }
+.owned-task-result[data-status="error"] .owned-task-result__icon { color: var(--bds-danger-text, var(--status-error-text)); }
+.owned-task-result[data-status="warning"] .owned-task-result__icon { color: var(--bds-warning-text, var(--status-warning-text)); }
+.owned-task-result[data-status="pending"] .owned-task-result__icon { color: var(--bds-text-secondary, var(--text-secondary)); }
+.owned-task-result .owned-task-result__title,
+.owned-page-header .owned-page-header__title {
+  margin: 0;
+  max-inline-size: 100%;
+  color: inherit;
+  font-family: inherit;
+  font-size: var(--preview-title-size, 20px);
+  font-weight: 600;
+  line-height: 1.4;
+  text-wrap: balance;
+}
+.owned-task-result__description,
+.owned-page-header__description,
+.owned-page-header__meta {
+  max-inline-size: min(100%, 68ch);
+  color: var(--bds-text-secondary, var(--text-secondary));
+  font-size: var(--preview-body-size, 14px);
+  line-height: 1.6;
+}
+.owned-task-result__actions,
+.owned-page-header__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--spacing-8, 8px);
+  max-inline-size: 100%;
+}
+.owned-task-result__actions {
+  justify-content: center;
+  margin-block-start: var(--spacing-8, 8px);
+}
+.owned-page-header,
+.owned-page-header__identity {
+  display: grid;
+  align-content: start;
+  gap: var(--spacing-8, 8px);
+}
+.owned-page-header__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--spacing-12, 12px) var(--spacing-16, 16px);
+}
+.owned-page-header__identity {
+  flex: 1 1 20em;
+  min-inline-size: 0;
+}
+.owned-page-header__meta {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: var(--spacing-4, 4px) var(--spacing-12, 12px);
+}
+@media (forced-colors: active) {
+  .owned-task-result__icon { forced-color-adjust: auto; }
+}

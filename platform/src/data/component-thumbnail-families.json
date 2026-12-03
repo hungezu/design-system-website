@@ -1,0 +1,199 @@
+{
+  "button": [
+    "button",
+    "button-group",
+    "close-button",
+    "toggle-button",
+    "toggle-button-group",
+    "toolbar",
+    "link",
+    "copy-button",
+    "split-button"
+  ],
+  "input": [
+    "input",
+    "textarea",
+    "form",
+    "field",
+    "input-group",
+    "input-otp",
+    "number-field",
+    "search-field",
+    "token-field",
+    "range-input",
+    "inheritance-field",
+    "mention",
+    "rich-text-editor",
+    "fieldset"
+  ],
+  "select": [
+    "select"
+  ],
+  "table": [
+    "table"
+  ],
+  "dialog": [
+    "dialog",
+    "modal",
+    "alert-dialog"
+  ],
+  "line-chart": [
+    "line-chart"
+  ],
+  "choice": [
+    "checkbox",
+    "checkbox-group",
+    "radio",
+    "switch",
+    "rate",
+    "segmented"
+  ],
+  "range": [
+    "slider",
+    "meter",
+    "progress",
+    "progress-bar",
+    "progress-circle"
+  ],
+  "temporal": [
+    "calendar",
+    "range-calendar",
+    "date-field",
+    "date-picker",
+    "date-range-picker",
+    "time-field",
+    "time-picker"
+  ],
+  "hierarchy": [
+    "tree",
+    "navigation-tree",
+    "grid-list",
+    "virtualizer",
+    "tree-select"
+  ],
+  "overlays": [
+    "drawer",
+    "popover",
+    "tooltip",
+    "popconfirm",
+    "preview-trigger",
+    "guide"
+  ],
+  "feedback": [
+    "toast",
+    "message",
+    "alert",
+    "empty",
+    "loading",
+    "skeleton",
+    "spinner",
+    "notification",
+    "result"
+  ],
+  "navigation": [
+    "tabs",
+    "breadcrumb",
+    "steps",
+    "pagination",
+    "menu",
+    "dropdown",
+    "accordion",
+    "disclosure",
+    "disclosure-group",
+    "anchor",
+    "back-top",
+    "sticky-tool",
+    "command-palette",
+    "menubar",
+    "context-menu"
+  ],
+  "layout": [
+    "card",
+    "surface",
+    "divider",
+    "separator",
+    "grid",
+    "space",
+    "stack",
+    "page-container",
+    "resizable-panel",
+    "group",
+    "scroll-shadow",
+    "watermark",
+    "affix",
+    "page-header",
+    "aspect-ratio",
+    "visually-hidden"
+  ],
+  "file-media": [
+    "upload",
+    "drop-zone",
+    "file-list",
+    "image-preview",
+    "avatar",
+    "icon",
+    "avatar-group",
+    "qr-code",
+    "image",
+    "swiper"
+  ],
+  "compact-data": [
+    "tag",
+    "tag-group",
+    "badge",
+    "descriptions",
+    "kbd",
+    "timeline",
+    "statistic",
+    "typography",
+    "comment",
+    "token-inspector"
+  ],
+  "chart-types": [
+    "bar-chart",
+    "area-chart",
+    "pie-chart",
+    "radar-chart",
+    "scatter-chart",
+    "heatmap-chart",
+    "funnel-chart",
+    "waterfall-chart",
+    "box-plot-chart",
+    "treemap-chart",
+    "bullet-chart",
+    "sparkline-chart"
+  ],
+  "color-structure": [
+    "color-wheel",
+    "color-area",
+    "color-field",
+    "color-picker",
+    "color-slider",
+    "color-swatch",
+    "color-swatch-picker"
+  ],
+  "ai-interface": [
+    "chain-of-thought",
+    "chat-attachment",
+    "chat-conversation",
+    "chat-list-view",
+    "chat-loader",
+    "chat-message",
+    "chat-message-actions",
+    "chat-source",
+    "chat-tool",
+    "code-block",
+    "markdown",
+    "prompt-input",
+    "prompt-suggestion",
+    "text-shimmer"
+  ],
+  "selection-collection": [
+    "combo-box",
+    "autocomplete",
+    "cascader",
+    "list-box",
+    "transfer",
+    "multi-select"
+  ]
+}

@@ -1,0 +1,79 @@
+/* Project work areas: one owner for the shared page rhythm; preview/DS tokens untouched. */
+.app-shell--project.workspace-ui-v2 { --ui-gutter:24px; --ui-page-top:24px; }
+.app-shell--project.workspace-ui-v2 .content > .page { width:min(1280px,calc(100% - 48px)); padding:24px 0 32px; }
+.app-shell--project.workspace-ui-v2 .page > :is(.page-header,.a3-page-header) { margin:0 0 16px; gap:12px 16px; }
+.app-shell--project.workspace-ui-v2 .page > :is(.page-header,.a3-page-header) p { margin-top:4px; }
+.app-shell--project.workspace-ui-v2 .page > .back-link { margin:0 0 8px; }
+.app-shell--project.workspace-ui-v2 .page > .back-link + :is(.page-header,.a3-page-header) { margin-top:0; }
+.app-shell--project.workspace-ui-v2 .page > :is(.foundation-controls,.task-directory-tools,.resource-toolbar) { margin:0 0 16px; }
+.app-shell--project.workspace-ui-v2 .component-index-layout > .component-doc-main { padding-block:24px 32px; }
+.app-shell--project.workspace-ui-v2 .component-index-heading { margin-bottom:16px; }
+.app-shell--project.workspace-ui-v2 .component-index-search { margin-bottom:16px; }
+.app-shell--project.workspace-ui-v2 .releases-page > .release-task-nav { margin:0 0 16px; padding:0 0 12px; }
+.app-shell--project.workspace-ui-v2 .releases-page > .release-task-nav a { padding-block:4px; }
+.app-shell--project.workspace-ui-v2 .releases-page > .workspace-disclosure { margin:0; padding:0; }
+.app-shell--project.workspace-ui-v2 .releases-page > .workspace-disclosure > summary { padding:12px 0; }
+.app-shell--project.workspace-ui-v2 .releases-page > .workspace-disclosure[open] > summary { margin-bottom:12px; }
+.app-shell--project.workspace-ui-v2 .releases-page > .workspace-disclosure[open] { padding-bottom:16px; }
+.app-shell--project.workspace-ui-v2 .members-task-page .access-section-head { margin-bottom:12px; }
+.app-shell--project.workspace-ui-v2 .members-task-page > .workspace-member-permissions { margin-bottom:16px; }
+.app-shell--project.workspace-ui-v2 .project-theme-page :is(.workspace-configuration,.theme-live-panel) { height:var(--workspace-config-height,calc(100dvh - var(--project-sticky-height,130px) - 132px)); }
+/* The full-page preview retains its measured available height and original variant scrolling. */
+.app-shell--project.workspace-ui-v2 .project-theme-page [data-preview=page] .theme-live-panel { height:var(--workspace-full-preview-height,calc(100dvh - var(--project-sticky-height,130px) - 48px)); }
+
+/* Overview: a compact task header, one workspace boundary, then continuous disclosures. */
+.app-shell--project.workspace-ui-v2 .density-overview-page .density-overview-header { display:flex; align-items:center; justify-content:space-between; gap:16px 24px; margin:0 0 16px; }
+.density-overview-intro { min-width:0; }
+.app-shell--project .density-overview-header .back-link { margin:0 0 8px; padding:0; min-height:0; font-size:12px; line-height:20px; }
+.app-shell--project .density-overview-header h1 { margin:0; }
+.app-shell--project .density-overview-header p { margin:4px 0 0; font-size:14px; line-height:22px; }
+.app-shell--project .density-overview-header .workspace-actions { flex:none; align-items:center; justify-content:flex-start; gap:8px; margin:0; padding:0; }
+.app-shell--project.workspace-ui-v2 .density-overview-page > .density-overview-workspace { display:grid; grid-template-columns:minmax(0,2fr) minmax(260px,1fr); align-items:start; gap:24px; margin:0; padding:20px; border:1px solid var(--app-border-default); border-radius:var(--radius-container); background:var(--app-surface-primary); }
+.density-overview-workspace .workspace-overview-config { min-width:0; padding:0; border:0; background:transparent; }
+.density-overview-workspace .workspace-summary h2,.density-overview-workspace .workspace-overview-release h2 { margin:0 0 12px; font-size:16px; line-height:24px; }
+.density-overview-workspace .workspace-summary :is(dl,dt,dd) { margin:0; }
+.density-summary-source { display:flex; flex-wrap:wrap; gap:8px 20px; margin-bottom:12px!important; }
+.density-summary-source > div { display:flex; align-items:baseline; gap:8px; }
+.density-summary-source :is(dt,dd) { font-size:12px; line-height:20px; color:var(--app-text-secondary); }
+.density-summary-facts { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); width:100%; max-width:504px; gap:12px 24px; }
+.density-summary-facts > div { display:grid; grid-template-columns:56px minmax(0,1fr); align-items:baseline; gap:8px; }
+.density-summary-facts dt { font-size:12px; line-height:20px; color:var(--app-text-secondary); }
+.density-summary-facts dd { min-width:0; font-size:14px; line-height:22px; overflow-wrap:anywhere; }
+.density-summary-facts code { font:inherit; }
+.density-resource-links { display:flex; flex-wrap:wrap; align-items:center; gap:8px 16px; margin-top:16px; }
+.density-resource-links a { min-width:0; }
+.density-resource-main { display:flex; flex-wrap:wrap; gap:8px; }
+.density-resource-utilities { display:flex; flex-wrap:wrap; align-items:center; gap:8px 16px; font-size:13px; line-height:22px; }
+.density-overview-workspace .workspace-overview-release { min-width:0; padding:0 0 0 24px; border:0; border-left:1px solid var(--app-border-default); background:transparent; }
+.density-release-heading { display:flex; align-items:baseline; flex-wrap:wrap; gap:8px 16px; margin-bottom:12px; }
+.density-release-heading .workspace-release-version { display:inline; margin:0; font-size:18px; line-height:24px; }
+.density-release-heading .workspace-release-metadata { margin:0; font-size:12px; line-height:20px; }
+.density-release-heading .workspace-release-metadata p { margin:8px 0 0; }
+.density-overview-workspace .workspace-overview-release > p { margin:0 0 12px; font-size:14px; line-height:22px; }
+.density-overview-supplement { min-width:0; margin-top:24px; }
+.app-shell--project.workspace-ui-v2 .density-overview-supplement > details.developer-details { margin:0; padding:0; border:0; border-top:1px solid var(--app-border-default); border-radius:0; background:transparent; box-shadow:none; }
+.density-overview-supplement > details > summary { padding:12px 0; font-size:14px; line-height:22px; cursor:pointer; }
+.density-overview-supplement > details[open] { padding-bottom:16px!important; }
+.density-overview-supplement > details[open] > summary { margin-bottom:8px; }
+.density-overview-supplement > details > p { margin:0 0 12px; }
+.density-overview-supplement .custom-asset { margin:0 0 12px; }
+.density-overview-supplement .rule-list { margin:0; }
+.app-shell--project.workspace-ui-v2 .density-overview-supplement #project-charts { padding:0; border:0; margin:0; }
+.density-overview-supplement #project-charts > h2 { display:none; }
+.density-overview-supplement #project-charts > p { margin:0 0 8px; }
+.density-overview-supplement #project-charts .sync02-task-extra { justify-content:flex-start; gap:8px 16px; margin:0; padding:0; }
+@media(min-width:1360px) {
+ .app-shell--project.workspace-ui-v2 .content > .page { width:min(1280px,calc(100% - 64px)); }
+}
+@media(min-width:901px) and (max-width:1100px) {
+ .app-shell--project.workspace-ui-v2 .density-overview-page > .density-overview-workspace { grid-template-columns:minmax(0,1.65fr) minmax(260px,1fr); gap:20px; }
+ .density-overview-workspace .workspace-overview-release { padding-left:20px; }
+ .density-summary-facts { gap:12px 16px; }
+}
+@media(max-width:900px) {
+ .app-shell--project.workspace-ui-v2 .content > .page { width:calc(100% - 32px); }
+ .app-shell--project.workspace-ui-v2 .density-overview-page .density-overview-header { flex-wrap:wrap; }
+ .app-shell--project.workspace-ui-v2 .density-overview-page > .density-overview-workspace { grid-template-columns:minmax(0,1fr); gap:20px; padding:16px; }
+ .density-overview-workspace .workspace-overview-release { padding:20px 0 0; border-left:0; border-top:1px solid var(--app-border-default); }
+ .app-shell--project.workspace-ui-v2 .project-theme-page .workspace-configuration { height:600px; }
+}

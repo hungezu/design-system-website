@@ -1,0 +1,26 @@
+.project-scene-frame { min-width:0; }
+.project-scene-frame__tools,.project-scene-frame__actions { display:flex; align-items:center; flex-wrap:wrap; gap:12px; }
+.project-scene-frame__tools { justify-content:space-between; margin-bottom:12px; color:var(--app-text-secondary); font-size:12px; }
+.project-scene-frame__tools:has(> .a3-scene-toolbar) { justify-content:flex-start; padding:8px 12px; margin:0; }
+.project-scene-frame__tools > .a3-scene-toolbar { display:contents; }
+.project-scene-frame__tools .a3-live-state { flex:1; min-width:100px; margin:0; order:-1; }
+.project-scene-frame__editor { display:grid; gap:16px; margin-bottom:16px; padding:16px; border:1px solid var(--app-border-default); border-radius:8px; }
+.project-scene-frame__fields { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
+.project-scene-frame__preview { min-width:0; overflow:hidden; color:var(--text-primary); background:var(--surface-canvas); border:1px solid var(--border-default); border-radius:var(--radius-container); }
+.project-scene-frame__header { display:flex; align-items:center; gap:16px; height:var(--scene-frame-header); padding:0 var(--scene-frame-gap); background:var(--surface-primary); font-weight:600; }
+.project-scene-frame__header > a { flex:none; color:inherit; }
+.project-scene-frame nav { display:flex; flex-wrap:wrap; gap:4px; }
+.project-scene-frame nav a { padding:8px; color:var(--text-secondary); border-radius:var(--radius-control); font-size:13px; }
+.project-scene-frame nav a[aria-current] { background:var(--brand-secondary); color:var(--text-primary); font-weight:600; }
+.project-scene-frame nav a:focus-visible { outline:2px solid var(--brand-primary); outline-offset:-2px; }
+.project-scene-frame__header nav { flex-wrap:nowrap; min-width:0; overflow-x:auto; white-space:nowrap; }
+.project-scene-frame__sidebar nav { flex-direction:column; }
+.project-scene-frame__body { display:grid; grid-template-columns:minmax(0,1fr); }
+.project-scene-frame__body[data-sidebar="true"] { grid-template-columns:var(--scene-frame-sidebar) minmax(0,1fr); }
+.project-scene-frame__sidebar { min-width:0; padding:16px; overflow-wrap:anywhere; background:var(--surface-primary); }
+.project-scene-frame__content { min-width:0; padding:var(--scene-frame-gap); }
+@media(max-width:700px) { .project-scene-frame__fields { grid-template-columns:1fr; } .project-scene-frame__body[data-sidebar="true"] { grid-template-columns:minmax(0,1fr); } .project-scene-frame__sidebar { display:none; } }
+
+.project-scene-frame__editor-heading{display:flex;justify-content:space-between;align-items:start;gap:16px}.project-scene-frame__editor-heading h3{margin:0;font-size:16px;line-height:1.5}.project-scene-frame__editor-heading p{margin:4px 0 0;max-inline-size:70ch;color:var(--app-text-secondary);font-size:13px;line-height:1.5}.project-scene-frame__editor form{display:grid;gap:16px}.project-scene-frame__actions{border-block-start:1px solid var(--app-border-default);padding-block-start:12px;justify-content:flex-end;align-items:center}.project-scene-frame__actions>span{margin-inline-end:auto;color:var(--app-text-secondary);font-size:13px}
+
+.project-scene-frame__workspace{min-inline-size:0}.project-scene-frame__surface{min-inline-size:0}.project-scene-frame__workspace[data-editing]{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:24px;align-items:start}.project-scene-frame__workspace[data-editing]>.project-scene-frame__editor{grid-column:2;grid-row:1;margin:0;padding:0;border:0;min-inline-size:0}.project-scene-frame__workspace[data-editing]>.project-scene-frame__surface{grid-column:1;grid-row:1;max-block-size:min(760px,85dvh);overflow:auto;overscroll-behavior:contain}.project-scene-frame__editor .project-scene-frame__fields{grid-template-columns:minmax(0,1fr)}.project-scene-frame__editor-heading{flex-wrap:wrap}.project-scene-frame__actions>span{flex-basis:100%}@media(max-width:1279px){.project-scene-frame__workspace[data-editing]{display:flex;flex-direction:column;gap:16px}.project-scene-frame__workspace[data-editing]>*{inline-size:100%;box-sizing:border-box}.project-scene-frame__editor .project-scene-frame__fields{grid-template-columns:repeat(3,minmax(0,1fr))}.project-scene-frame__actions>span{flex-basis:auto}}

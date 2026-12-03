@@ -1,0 +1,41 @@
+.frozen-query-list-frame {
+  box-sizing: border-box;
+  max-width: var(--query-list-width);
+  margin-inline: auto;
+  padding: var(--query-list-padding-block) clamp(16px, 4vw, var(--query-list-padding-inline));
+}
+.frozen-query-list {
+  display: grid;
+  gap: var(--query-list-gap);
+  color: var(--text-primary);
+}
+.frozen-query-list[data-mode="card"] {
+  padding: var(--query-list-padding);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-container);
+  background: var(--surface-primary);
+}
+.frozen-query-list__filters {
+  display: grid;
+  gap: var(--query-filter-row-gap) var(--query-filter-column-gap);
+  padding: var(--query-filter-padding);
+  border-radius: var(--radius-container);
+}
+.frozen-query-list__filters[hidden] { display: none; }
+.frozen-query-list__filters[data-background="surface.card"] { background: var(--surface-primary); }
+.frozen-query-list__filters[data-background="surface.subtle"] { background: var(--surface-subtle); }
+.frozen-query-list__fields {
+  --track: calc((100% - (var(--query-filter-columns) - 1) * var(--query-filter-column-gap)) / var(--query-filter-columns));
+  display: grid;
+  grid-template-columns: repeat(var(--query-filter-columns), minmax(min(var(--query-field-min), var(--track)), var(--query-field-max)));
+  gap: var(--query-filter-row-gap) var(--query-filter-column-gap);
+}
+.frozen-query-list__actions { display: flex; gap: 8px; justify-content: var(--query-action-alignment); }
+.frozen-query-list__results { display: grid; gap: var(--query-table-gap); min-width: 0; padding: var(--query-results-padding); }
+.frozen-query-list__results[data-background="surface.card"] { background: var(--surface-primary); }
+.frozen-query-list__results[data-background="surface.subtle"] { background: var(--surface-subtle); }
+.frozen-query-list__results > p { margin: 0; color: var(--text-secondary); }
+.frozen-query-list__results .ds-table__head,
+.frozen-query-list__results .ds-table__row { min-width: var(--query-table-width); }
+.frozen-query-list__results .ds-pagination { gap: var(--query-pagination-gap); }
+.frozen-query-list__results[data-pagination="center"] .ds-pagination { justify-content: center; }

@@ -1,0 +1,12 @@
+.system-examples { min-inline-size:0; }
+.system-examples__families,.system-scene-actions {display:flex;flex-wrap:wrap;gap:var(--spacing-8,8px);align-items:center;}
+.system-examples__families {margin-block:var(--spacing-24,24px);}
+.system-examples__panel {padding:var(--spacing-24,24px);border:1px solid var(--border-default);border-radius:var(--radius-container);background:var(--surface-primary);min-inline-size:0;}
+.system-scene-stack {display:grid;gap:var(--spacing-24,24px);min-inline-size:0;}
+.system-scene-stack .owned-form {inline-size:100%;max-inline-size:640px;}
+.system-scene-stack .owned-form fieldset {display:grid;gap:var(--spacing-16,16px);min-inline-size:0;}
+.system-scene-stack .owned-task-result {max-inline-size:760px;margin-inline:auto;}
+.system-scene-stack .owned-task-result__title:focus {outline:2px solid var(--focus-ring);outline-offset:4px;}
+.system-scene-stack .owned-choice-options {flex-wrap:wrap;}
+.system-scene-stack .ds-static-table caption {padding-block:var(--spacing-8,8px);text-align:start;color:var(--text-secondary);}
+@media(max-width:700px){.system-examples__panel{padding:var(--spacing-16,16px);}}

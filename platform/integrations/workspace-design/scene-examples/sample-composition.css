@@ -1,0 +1,4 @@
+/* Gallery chrome only. Every business surface consumes the captured scene CSS. */
+.sample-frame { gap:8px; }
+.sample-page-bar { padding-inline:var(--spacing-16,16px); }
+.sample-page-heading { font-size:13px; }

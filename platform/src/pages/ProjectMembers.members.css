@@ -1,0 +1,5 @@
+.members-task-page .member-role-draft { color:var(--app-accent,var(--brand-primary)); font-weight:600; }
+.members-task-page .member-invite-uncertain,.members-task-page .member-read-recovery { padding:16px 20px; border:1px solid var(--app-border-default,var(--border-default)); border-radius:var(--radius-container); background:var(--app-surface-secondary,var(--surface-secondary)); }
+.members-task-page .member-invite-uncertain p,.members-task-page .member-read-recovery p { font-size:14px; line-height:22px; }
+.members-task-page .access-invite { align-items:start; }
+.members-task-page .access-invite > button { margin-top:28px; }

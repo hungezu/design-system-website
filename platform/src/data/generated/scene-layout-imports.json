@@ -1,0 +1,3336 @@
+{
+  "template-kanban": {
+    "basic": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-kanban",
+      "variants": [
+        "basic"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "variant": "basic"
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSButton",
+          "DSDrawer",
+          "DSEmpty",
+          "DSInput",
+          "DSSelect"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/KanbanWorkflow.tsx",
+          "src/examples/kanban-model.ts"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "8fc035bfbb17eaaf76bf967772596406814bc54d1a79219a028c3dcfcc2a71ce"
+    },
+    "empty": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-kanban",
+      "variants": [
+        "empty"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "variant": "empty"
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSButton",
+          "DSDrawer",
+          "DSEmpty",
+          "DSInput",
+          "DSSelect"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/KanbanWorkflow.tsx",
+          "src/examples/kanban-model.ts"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "0d63a04407c93b4dcaad7d79fc59c6aa87303e6849258da4057797f857dc1aa3"
+    },
+    "error": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-kanban",
+      "variants": [
+        "error"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "variant": "error"
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSButton",
+          "DSDrawer",
+          "DSEmpty",
+          "DSInput",
+          "DSSelect"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/KanbanWorkflow.tsx",
+          "src/examples/kanban-model.ts"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "06e8d34d9401abd1a8656b2368e2cc2fbe7ad217249c2bc8c957006f3fbd0425"
+    },
+    "readonly": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-kanban",
+      "variants": [
+        "readonly"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "variant": "readonly"
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSButton",
+          "DSDrawer",
+          "DSEmpty",
+          "DSInput",
+          "DSSelect"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/KanbanWorkflow.tsx",
+          "src/examples/kanban-model.ts"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "1f18c72088aad6018b264318b2cb47c2d766b5c4c2a1a4960b4a7de7d6d5a207"
+    },
+    "permission": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-kanban",
+      "variants": [
+        "permission"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "variant": "permission"
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSButton",
+          "DSDrawer",
+          "DSEmpty",
+          "DSInput",
+          "DSSelect"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/KanbanWorkflow.tsx",
+          "src/examples/kanban-model.ts"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "5cdddcfc563d18f4f98c0bbdc952e35c1a8554022c07975f64ab4ba93a1a6e90"
+    }
+  },
+  "template-calendar": {
+    "basic": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-calendar",
+      "variants": [
+        "basic"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "variant": "basic"
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSButton",
+          "DSCheckbox",
+          "DSDatePicker",
+          "DSDrawer",
+          "DSInput",
+          "DSLoading",
+          "DSSelect",
+          "DSTimePicker"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "@fullcalendar/react": "7.1.4",
+        "@internationalized/date": "3.12.4",
+        "react-aria-components": "1.21.1",
+        "temporal-polyfill": "1.0.7"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/CalendarScheduleWorkflow.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "fb4441cfe98344877ddf270d02cf47f0a53fc410c411af119c3ed7442706313f"
+    },
+    "loading": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-calendar",
+      "variants": [
+        "loading"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "variant": "loading"
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSButton",
+          "DSCheckbox",
+          "DSDatePicker",
+          "DSDrawer",
+          "DSInput",
+          "DSLoading",
+          "DSSelect",
+          "DSTimePicker"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "@fullcalendar/react": "7.1.4",
+        "@internationalized/date": "3.12.4",
+        "react-aria-components": "1.21.1",
+        "temporal-polyfill": "1.0.7"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/CalendarScheduleWorkflow.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "0e00020ce3bda609bd33112b39e4592eae61b62d3c38ce06e55c65b86f4abc48"
+    },
+    "empty": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-calendar",
+      "variants": [
+        "empty"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "variant": "empty"
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSButton",
+          "DSCheckbox",
+          "DSDatePicker",
+          "DSDrawer",
+          "DSInput",
+          "DSLoading",
+          "DSSelect",
+          "DSTimePicker"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "@fullcalendar/react": "7.1.4",
+        "@internationalized/date": "3.12.4",
+        "react-aria-components": "1.21.1",
+        "temporal-polyfill": "1.0.7"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/CalendarScheduleWorkflow.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "2dd944285b89254c8f5b5f9a19ad312f9ab21c83357b366215b1fcd8be340672"
+    },
+    "error": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-calendar",
+      "variants": [
+        "error"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "variant": "error"
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSButton",
+          "DSCheckbox",
+          "DSDatePicker",
+          "DSDrawer",
+          "DSInput",
+          "DSLoading",
+          "DSSelect",
+          "DSTimePicker"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "@fullcalendar/react": "7.1.4",
+        "@internationalized/date": "3.12.4",
+        "react-aria-components": "1.21.1",
+        "temporal-polyfill": "1.0.7"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/CalendarScheduleWorkflow.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "2c6248f3d87203cf332e171785eb40fc235df72387e770dfd0a080aba942c8fc"
+    },
+    "readonly": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-calendar",
+      "variants": [
+        "readonly"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "variant": "readonly"
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSButton",
+          "DSCheckbox",
+          "DSDatePicker",
+          "DSDrawer",
+          "DSInput",
+          "DSLoading",
+          "DSSelect",
+          "DSTimePicker"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "@fullcalendar/react": "7.1.4",
+        "@internationalized/date": "3.12.4",
+        "react-aria-components": "1.21.1",
+        "temporal-polyfill": "1.0.7"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/CalendarScheduleWorkflow.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "50df0ddeb770a8c4afeb534b0b29f9bb7bea14fa5129b64e95a7649261860101"
+    },
+    "permission": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-calendar",
+      "variants": [
+        "permission"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "variant": "permission"
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSButton",
+          "DSCheckbox",
+          "DSDatePicker",
+          "DSDrawer",
+          "DSInput",
+          "DSLoading",
+          "DSSelect",
+          "DSTimePicker"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "@fullcalendar/react": "7.1.4",
+        "@internationalized/date": "3.12.4",
+        "react-aria-components": "1.21.1",
+        "temporal-polyfill": "1.0.7"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/CalendarScheduleWorkflow.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "8d416d17f0d14428c3caeae5e5eb47a708cccce0184345b8999d424de7c9e335"
+    }
+  },
+  "template-list": {
+    "basic": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-list",
+      "variants": [
+        "basic"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "initialView": "list",
+          "scenario": "ready",
+          "advanced": false,
+          "bulk": false,
+          "grouped": false,
+          "showRelated": false
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSBadge",
+          "DSButton",
+          "DSCheckbox",
+          "DSDialog",
+          "DSDrawer",
+          "DSEmpty",
+          "DSForm",
+          "DSIcon",
+          "DSInput",
+          "DSLoading",
+          "DSPagination",
+          "DSSelect",
+          "DSTable",
+          "DSTextArea",
+          "DSToast"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/ResourceWorkflow.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "a0c788a858f08113fd68450e4694c451000bd881a0ade574b59fd63fdb616d41"
+    },
+    "filter-results-reader": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-list",
+      "variants": [
+        "filter-results-reader"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "layoutId": "three-pane-reading"
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSButton",
+          "DSDialog",
+          "DSInput"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-aria-components": "1.21.1",
+        "react-dom": "19.2.8"
+      },
+      "fixtureBoundary": {
+        "mode": "business-host-provided",
+        "sources": [
+          "src/examples/ProjectPageLayouts.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "80bda7f07b5ffb18bec53aba3042778f9fb38ba6e01ff2e53e1d5434d86bec10"
+    },
+    "advanced": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-list",
+      "variants": [
+        "advanced"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "initialView": "list",
+          "scenario": "ready",
+          "advanced": true,
+          "bulk": false,
+          "grouped": false,
+          "showRelated": false
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSBadge",
+          "DSButton",
+          "DSCheckbox",
+          "DSDialog",
+          "DSDrawer",
+          "DSEmpty",
+          "DSForm",
+          "DSIcon",
+          "DSInput",
+          "DSLoading",
+          "DSPagination",
+          "DSSelect",
+          "DSTable",
+          "DSTextArea",
+          "DSToast"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/ResourceWorkflow.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "818a7625ae06354f8865e045b7353ca6cf7c2df9fb682b8261bc9b9bfe0b787a"
+    },
+    "bulk": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-list",
+      "variants": [
+        "bulk"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "initialView": "list",
+          "scenario": "ready",
+          "advanced": false,
+          "bulk": true,
+          "grouped": false,
+          "showRelated": false
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSBadge",
+          "DSButton",
+          "DSCheckbox",
+          "DSDialog",
+          "DSDrawer",
+          "DSEmpty",
+          "DSForm",
+          "DSIcon",
+          "DSInput",
+          "DSLoading",
+          "DSPagination",
+          "DSSelect",
+          "DSTable",
+          "DSTextArea",
+          "DSToast"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/ResourceWorkflow.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "588058e56c60199a39a1e459e1af6258219a1adab2a78d4f0f0e68baaf52379e"
+    },
+    "grouped-header": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-list",
+      "variants": [
+        "grouped-header"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "fixed": true,
+          "selectable": true
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSButton",
+          "DSInput",
+          "DSPagination",
+          "DSTable"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-aria-components": "1.21.1",
+        "react-dom": "19.2.8"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/data/assets/grouped-table-demo.ts"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "0ce85f32a107b6a8704a2fbe3a1ad3ad7413a7857eb6c3427c875540035a30f0"
+    },
+    "empty": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-list",
+      "variants": [
+        "empty"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "initialView": "list",
+          "scenario": "empty",
+          "advanced": false,
+          "bulk": false,
+          "grouped": false,
+          "showRelated": false
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSBadge",
+          "DSButton",
+          "DSCheckbox",
+          "DSDialog",
+          "DSDrawer",
+          "DSEmpty",
+          "DSForm",
+          "DSIcon",
+          "DSInput",
+          "DSLoading",
+          "DSPagination",
+          "DSSelect",
+          "DSTable",
+          "DSTextArea",
+          "DSToast"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/ResourceWorkflow.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "123c3ceb136544bf9399b59f4840231206e0c3e49fd1909b4803ad4b8cec1d7f"
+    },
+    "no-results": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-list",
+      "variants": [
+        "no-results"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "initialView": "list",
+          "scenario": "no-results",
+          "advanced": false,
+          "bulk": false,
+          "grouped": false,
+          "showRelated": false
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSBadge",
+          "DSButton",
+          "DSCheckbox",
+          "DSDialog",
+          "DSDrawer",
+          "DSEmpty",
+          "DSForm",
+          "DSIcon",
+          "DSInput",
+          "DSLoading",
+          "DSPagination",
+          "DSSelect",
+          "DSTable",
+          "DSTextArea",
+          "DSToast"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/ResourceWorkflow.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "a4bee84ab56d7f1e1eafc86980c3d935fe4b6d2425cbbc2c113339b5430eb261"
+    },
+    "loading": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-list",
+      "variants": [
+        "loading"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "initialView": "list",
+          "scenario": "loading",
+          "advanced": false,
+          "bulk": false,
+          "grouped": false,
+          "showRelated": false
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSBadge",
+          "DSButton",
+          "DSCheckbox",
+          "DSDialog",
+          "DSDrawer",
+          "DSEmpty",
+          "DSForm",
+          "DSIcon",
+          "DSInput",
+          "DSLoading",
+          "DSPagination",
+          "DSSelect",
+          "DSTable",
+          "DSTextArea",
+          "DSToast"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/ResourceWorkflow.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "4382bde293e48d86f91aa2a3757fc44ba4dfb659317e4ec62698a3a4739b190e"
+    },
+    "error": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-list",
+      "variants": [
+        "error"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "initialView": "list",
+          "scenario": "error",
+          "advanced": false,
+          "bulk": false,
+          "grouped": false,
+          "showRelated": false
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSBadge",
+          "DSButton",
+          "DSCheckbox",
+          "DSDialog",
+          "DSDrawer",
+          "DSEmpty",
+          "DSForm",
+          "DSIcon",
+          "DSInput",
+          "DSLoading",
+          "DSPagination",
+          "DSSelect",
+          "DSTable",
+          "DSTextArea",
+          "DSToast"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/ResourceWorkflow.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "7a233b318768a38843cb1328ca7dad04b9e74ea6170d98b453f2f38da00620f4"
+    },
+    "readonly": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-list",
+      "variants": [
+        "readonly"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "initialView": "list",
+          "scenario": "readonly",
+          "advanced": false,
+          "bulk": false,
+          "grouped": false,
+          "showRelated": false
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSBadge",
+          "DSButton",
+          "DSCheckbox",
+          "DSDialog",
+          "DSDrawer",
+          "DSEmpty",
+          "DSForm",
+          "DSIcon",
+          "DSInput",
+          "DSLoading",
+          "DSPagination",
+          "DSSelect",
+          "DSTable",
+          "DSTextArea",
+          "DSToast"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/ResourceWorkflow.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "8cd3063fdbe878ae25fbc9d3db3435b397b3aee1c05044dbb09cebebcbb96177"
+    },
+    "permission": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-list",
+      "variants": [
+        "permission"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "initialView": "list",
+          "scenario": "permission",
+          "advanced": false,
+          "bulk": false,
+          "grouped": false,
+          "showRelated": false
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSBadge",
+          "DSButton",
+          "DSCheckbox",
+          "DSDialog",
+          "DSDrawer",
+          "DSEmpty",
+          "DSForm",
+          "DSIcon",
+          "DSInput",
+          "DSLoading",
+          "DSPagination",
+          "DSSelect",
+          "DSTable",
+          "DSTextArea",
+          "DSToast"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/ResourceWorkflow.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "7f6f11a999ac0d5791969e5cf402b4859e8995740038b570d03ac3fa7bd51929"
+    }
+  },
+  "template-detail": {
+    "basic": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-detail",
+      "variants": [
+        "basic"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "initialView": "detail",
+          "scenario": "ready",
+          "advanced": false,
+          "bulk": false,
+          "grouped": false,
+          "showRelated": false
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSBadge",
+          "DSButton",
+          "DSCheckbox",
+          "DSDialog",
+          "DSDrawer",
+          "DSEmpty",
+          "DSForm",
+          "DSIcon",
+          "DSInput",
+          "DSLoading",
+          "DSPagination",
+          "DSSelect",
+          "DSTable",
+          "DSTextArea",
+          "DSToast"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/ResourceWorkflow.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "aad51b88324b9e3d52625c9ba6dbd9db69f041820199f4a51c87535e4582cdbf"
+    },
+    "wide-reading": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-detail",
+      "variants": [
+        "wide-reading"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "layoutId": "wide-reading"
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSButton",
+          "DSDialog",
+          "DSInput"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-aria-components": "1.21.1",
+        "react-dom": "19.2.8"
+      },
+      "fixtureBoundary": {
+        "mode": "business-host-provided",
+        "sources": [
+          "src/examples/ProjectPageLayouts.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "0442d5492900625e159392edd429ce25c75cbdf6244c643c1cd73657e50fa9fb"
+    },
+    "document-reader": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-detail",
+      "variants": [
+        "document-reader"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "layoutId": "document-reader"
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSButton",
+          "DSDialog",
+          "DSInput"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-aria-components": "1.21.1",
+        "react-dom": "19.2.8"
+      },
+      "fixtureBoundary": {
+        "mode": "business-host-provided",
+        "sources": [
+          "src/examples/ProjectPageLayouts.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "52006c271c8e529cfd7239c28f450b29ca5eda17910d5a2b640f5899e2fb2ff5"
+    },
+    "related": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-detail",
+      "variants": [
+        "related"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "initialView": "detail",
+          "scenario": "ready",
+          "advanced": false,
+          "bulk": false,
+          "grouped": false,
+          "showRelated": true
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSBadge",
+          "DSButton",
+          "DSCheckbox",
+          "DSDialog",
+          "DSDrawer",
+          "DSEmpty",
+          "DSForm",
+          "DSIcon",
+          "DSInput",
+          "DSLoading",
+          "DSPagination",
+          "DSSelect",
+          "DSTable",
+          "DSTextArea",
+          "DSToast"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/ResourceWorkflow.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "7456512655ff038fc5c01c7259878b81de85eefe53ee67bd3f9a749b3e90d7fe"
+    },
+    "empty": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-detail",
+      "variants": [
+        "empty"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "initialView": "detail",
+          "scenario": "empty",
+          "advanced": false,
+          "bulk": false,
+          "grouped": false,
+          "showRelated": false
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSBadge",
+          "DSButton",
+          "DSCheckbox",
+          "DSDialog",
+          "DSDrawer",
+          "DSEmpty",
+          "DSForm",
+          "DSIcon",
+          "DSInput",
+          "DSLoading",
+          "DSPagination",
+          "DSSelect",
+          "DSTable",
+          "DSTextArea",
+          "DSToast"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/ResourceWorkflow.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "276180eef541195779427e830af9ec0471ade3f82d9d96c31ba6d669b031b8d0"
+    },
+    "loading": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-detail",
+      "variants": [
+        "loading"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "initialView": "detail",
+          "scenario": "loading",
+          "advanced": false,
+          "bulk": false,
+          "grouped": false,
+          "showRelated": false
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSBadge",
+          "DSButton",
+          "DSCheckbox",
+          "DSDialog",
+          "DSDrawer",
+          "DSEmpty",
+          "DSForm",
+          "DSIcon",
+          "DSInput",
+          "DSLoading",
+          "DSPagination",
+          "DSSelect",
+          "DSTable",
+          "DSTextArea",
+          "DSToast"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/ResourceWorkflow.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "94daa34b098b4670275ecc6d56c481bfe502e5887f6665fa8b0543d8efff0129"
+    },
+    "error": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-detail",
+      "variants": [
+        "error"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "initialView": "detail",
+          "scenario": "error",
+          "advanced": false,
+          "bulk": false,
+          "grouped": false,
+          "showRelated": false
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSBadge",
+          "DSButton",
+          "DSCheckbox",
+          "DSDialog",
+          "DSDrawer",
+          "DSEmpty",
+          "DSForm",
+          "DSIcon",
+          "DSInput",
+          "DSLoading",
+          "DSPagination",
+          "DSSelect",
+          "DSTable",
+          "DSTextArea",
+          "DSToast"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/ResourceWorkflow.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "f48f38d00eb7e2e3963a23a91d975ea9a2c7c07eca6fe88d89a6e96bf36b015a"
+    },
+    "readonly": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-detail",
+      "variants": [
+        "readonly"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "initialView": "detail",
+          "scenario": "readonly",
+          "advanced": false,
+          "bulk": false,
+          "grouped": false,
+          "showRelated": false
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSBadge",
+          "DSButton",
+          "DSCheckbox",
+          "DSDialog",
+          "DSDrawer",
+          "DSEmpty",
+          "DSForm",
+          "DSIcon",
+          "DSInput",
+          "DSLoading",
+          "DSPagination",
+          "DSSelect",
+          "DSTable",
+          "DSTextArea",
+          "DSToast"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/ResourceWorkflow.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "8a941e1aa3b8d88a4232b613718f3c4c16ddf2df8d6964665d49149397cfef68"
+    },
+    "permission": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-detail",
+      "variants": [
+        "permission"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "initialView": "detail",
+          "scenario": "permission",
+          "advanced": false,
+          "bulk": false,
+          "grouped": false,
+          "showRelated": false
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSBadge",
+          "DSButton",
+          "DSCheckbox",
+          "DSDialog",
+          "DSDrawer",
+          "DSEmpty",
+          "DSForm",
+          "DSIcon",
+          "DSInput",
+          "DSLoading",
+          "DSPagination",
+          "DSSelect",
+          "DSTable",
+          "DSTextArea",
+          "DSToast"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/ResourceWorkflow.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "35ba0e8a5b9454c542daeacb82132d073e0b624aa66e6e8a3e632b048a20d62b"
+    }
+  },
+  "template-form": {
+    "basic": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-form",
+      "variants": [
+        "basic"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "initialView": "edit",
+          "scenario": "ready",
+          "advanced": false,
+          "bulk": false,
+          "grouped": false,
+          "showRelated": false
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSBadge",
+          "DSButton",
+          "DSCheckbox",
+          "DSDialog",
+          "DSDrawer",
+          "DSEmpty",
+          "DSForm",
+          "DSIcon",
+          "DSInput",
+          "DSLoading",
+          "DSPagination",
+          "DSSelect",
+          "DSTable",
+          "DSTextArea",
+          "DSToast"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/ResourceWorkflow.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "21de416104f48b13844cd48cc594713ceed4eb21852b22fdd4624258e72924ca"
+    },
+    "narrow-input": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-form",
+      "variants": [
+        "narrow-input"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "layoutId": "narrow-form"
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSButton",
+          "DSDialog",
+          "DSInput"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-aria-components": "1.21.1",
+        "react-dom": "19.2.8"
+      },
+      "fixtureBoundary": {
+        "mode": "business-host-provided",
+        "sources": [
+          "src/examples/ProjectPageLayouts.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "5f37d277d821ef53e0d9ab222d90fdba56d4cd418d26ee848dffc0b3574a7e30"
+    },
+    "grouped": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-form",
+      "variants": [
+        "grouped"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "initialView": "edit",
+          "scenario": "ready",
+          "advanced": false,
+          "bulk": false,
+          "grouped": true,
+          "showRelated": false
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSBadge",
+          "DSButton",
+          "DSCheckbox",
+          "DSDialog",
+          "DSDrawer",
+          "DSEmpty",
+          "DSForm",
+          "DSIcon",
+          "DSInput",
+          "DSLoading",
+          "DSPagination",
+          "DSSelect",
+          "DSTable",
+          "DSTextArea",
+          "DSToast"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/ResourceWorkflow.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "f0148ea73c4e0f7e7da44997d44b7b07f3893f551d4eeb1d9d6c27f41761f353"
+    },
+    "loading": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-form",
+      "variants": [
+        "loading"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "initialView": "edit",
+          "scenario": "loading",
+          "advanced": false,
+          "bulk": false,
+          "grouped": false,
+          "showRelated": false
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSBadge",
+          "DSButton",
+          "DSCheckbox",
+          "DSDialog",
+          "DSDrawer",
+          "DSEmpty",
+          "DSForm",
+          "DSIcon",
+          "DSInput",
+          "DSLoading",
+          "DSPagination",
+          "DSSelect",
+          "DSTable",
+          "DSTextArea",
+          "DSToast"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/ResourceWorkflow.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "f10426911a28d461c213bcd6b47206a43f58e90687aa46c0f2319021604d2d70"
+    },
+    "error": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-form",
+      "variants": [
+        "error"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "initialView": "edit",
+          "scenario": "error",
+          "advanced": false,
+          "bulk": false,
+          "grouped": false,
+          "showRelated": false
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSBadge",
+          "DSButton",
+          "DSCheckbox",
+          "DSDialog",
+          "DSDrawer",
+          "DSEmpty",
+          "DSForm",
+          "DSIcon",
+          "DSInput",
+          "DSLoading",
+          "DSPagination",
+          "DSSelect",
+          "DSTable",
+          "DSTextArea",
+          "DSToast"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/ResourceWorkflow.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "bebcf047d5a54bdb36c004869bf7c4cd88b90cd30ccea331bdd0e9aa9690fb45"
+    },
+    "readonly": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-form",
+      "variants": [
+        "readonly"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "initialView": "edit",
+          "scenario": "readonly",
+          "advanced": false,
+          "bulk": false,
+          "grouped": false,
+          "showRelated": false
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSBadge",
+          "DSButton",
+          "DSCheckbox",
+          "DSDialog",
+          "DSDrawer",
+          "DSEmpty",
+          "DSForm",
+          "DSIcon",
+          "DSInput",
+          "DSLoading",
+          "DSPagination",
+          "DSSelect",
+          "DSTable",
+          "DSTextArea",
+          "DSToast"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/ResourceWorkflow.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "72ee03b67e8d862e606e266e6c0288efc5c612c4aeb7cb361408bec1c1101a25"
+    },
+    "permission": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-form",
+      "variants": [
+        "permission"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "initialView": "edit",
+          "scenario": "permission",
+          "advanced": false,
+          "bulk": false,
+          "grouped": false,
+          "showRelated": false
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSBadge",
+          "DSButton",
+          "DSCheckbox",
+          "DSDialog",
+          "DSDrawer",
+          "DSEmpty",
+          "DSForm",
+          "DSIcon",
+          "DSInput",
+          "DSLoading",
+          "DSPagination",
+          "DSSelect",
+          "DSTable",
+          "DSTextArea",
+          "DSToast"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/ResourceWorkflow.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "83459ffc8072071d9d5ad075f6191fdc02e3cf1b4e69526963f3881a957151a6"
+    },
+    "invalid": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-form",
+      "variants": [
+        "invalid"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "initialView": "edit",
+          "scenario": "invalid",
+          "advanced": false,
+          "bulk": false,
+          "grouped": false,
+          "showRelated": false
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSBadge",
+          "DSButton",
+          "DSCheckbox",
+          "DSDialog",
+          "DSDrawer",
+          "DSEmpty",
+          "DSForm",
+          "DSIcon",
+          "DSInput",
+          "DSLoading",
+          "DSPagination",
+          "DSSelect",
+          "DSTable",
+          "DSTextArea",
+          "DSToast"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/ResourceWorkflow.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "df54dd6a734a33f74ea609dfd5036ceb7b321de08454f61d848aa02de3af6ac7"
+    },
+    "basic::steps": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-form",
+      "variants": [
+        "basic"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "initialView": "edit",
+          "scenario": "ready",
+          "grouped": false,
+          "structure": "steps"
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSBadge",
+          "DSButton",
+          "DSCheckbox",
+          "DSDialog",
+          "DSDrawer",
+          "DSEmpty",
+          "DSForm",
+          "DSIcon",
+          "DSInput",
+          "DSLoading",
+          "DSPagination",
+          "DSSelect",
+          "DSSteps",
+          "DSTable",
+          "DSTextArea",
+          "DSToast"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/SteppedResourceWorkflow.tsx",
+          "src/examples/ResourceWorkflow.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "0110b030cfb4a34d8a61a4fc3d0ba53cf1625bb409bc7af3cbc8924923bc2bd6"
+    },
+    "grouped::steps": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-form",
+      "variants": [
+        "grouped"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "initialView": "edit",
+          "scenario": "ready",
+          "grouped": true,
+          "structure": "steps"
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSBadge",
+          "DSButton",
+          "DSCheckbox",
+          "DSDialog",
+          "DSDrawer",
+          "DSEmpty",
+          "DSForm",
+          "DSIcon",
+          "DSInput",
+          "DSLoading",
+          "DSPagination",
+          "DSSelect",
+          "DSSteps",
+          "DSTable",
+          "DSTextArea",
+          "DSToast"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/SteppedResourceWorkflow.tsx",
+          "src/examples/ResourceWorkflow.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "8343a135a3efd33f211e1241a868db2ec592f3b08a1a30f65161462b0ca2b36f"
+    },
+    "loading::steps": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-form",
+      "variants": [
+        "loading"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "initialView": "edit",
+          "scenario": "loading",
+          "grouped": false,
+          "structure": "steps"
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSBadge",
+          "DSButton",
+          "DSCheckbox",
+          "DSDialog",
+          "DSDrawer",
+          "DSEmpty",
+          "DSForm",
+          "DSIcon",
+          "DSInput",
+          "DSLoading",
+          "DSPagination",
+          "DSSelect",
+          "DSSteps",
+          "DSTable",
+          "DSTextArea",
+          "DSToast"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/SteppedResourceWorkflow.tsx",
+          "src/examples/ResourceWorkflow.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "4a54eb91d002f951eb8f16e0156e04314c933dd55f4e16664aed00f35f205760"
+    },
+    "error::steps": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-form",
+      "variants": [
+        "error"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "initialView": "edit",
+          "scenario": "error",
+          "grouped": false,
+          "structure": "steps"
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSBadge",
+          "DSButton",
+          "DSCheckbox",
+          "DSDialog",
+          "DSDrawer",
+          "DSEmpty",
+          "DSForm",
+          "DSIcon",
+          "DSInput",
+          "DSLoading",
+          "DSPagination",
+          "DSSelect",
+          "DSSteps",
+          "DSTable",
+          "DSTextArea",
+          "DSToast"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/SteppedResourceWorkflow.tsx",
+          "src/examples/ResourceWorkflow.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "2d737a6e137a5a81db1cdc1dab13b78ad08cd0caf870016eba73cc8a122afb39"
+    },
+    "readonly::steps": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-form",
+      "variants": [
+        "readonly"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "initialView": "edit",
+          "scenario": "readonly",
+          "grouped": false,
+          "structure": "steps"
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSBadge",
+          "DSButton",
+          "DSCheckbox",
+          "DSDialog",
+          "DSDrawer",
+          "DSEmpty",
+          "DSForm",
+          "DSIcon",
+          "DSInput",
+          "DSLoading",
+          "DSPagination",
+          "DSSelect",
+          "DSSteps",
+          "DSTable",
+          "DSTextArea",
+          "DSToast"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/SteppedResourceWorkflow.tsx",
+          "src/examples/ResourceWorkflow.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "a1a1344110883dfa55ca4f378459371866c6f44a37730df6c9371683cdb2d54b"
+    },
+    "permission::steps": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-form",
+      "variants": [
+        "permission"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "initialView": "edit",
+          "scenario": "permission",
+          "grouped": false,
+          "structure": "steps"
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSBadge",
+          "DSButton",
+          "DSCheckbox",
+          "DSDialog",
+          "DSDrawer",
+          "DSEmpty",
+          "DSForm",
+          "DSIcon",
+          "DSInput",
+          "DSLoading",
+          "DSPagination",
+          "DSSelect",
+          "DSSteps",
+          "DSTable",
+          "DSTextArea",
+          "DSToast"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/SteppedResourceWorkflow.tsx",
+          "src/examples/ResourceWorkflow.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "fd5fc50cd730bdb49ca63a2cbb02f8677eacfcb026df85a087c01379cdb6cfa7"
+    },
+    "invalid::steps": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-form",
+      "variants": [
+        "invalid"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "initialView": "edit",
+          "scenario": "invalid",
+          "grouped": false,
+          "structure": "steps"
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSBadge",
+          "DSButton",
+          "DSCheckbox",
+          "DSDialog",
+          "DSDrawer",
+          "DSEmpty",
+          "DSForm",
+          "DSIcon",
+          "DSInput",
+          "DSLoading",
+          "DSPagination",
+          "DSSelect",
+          "DSSteps",
+          "DSTable",
+          "DSTextArea",
+          "DSToast"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/SteppedResourceWorkflow.tsx",
+          "src/examples/ResourceWorkflow.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "068955868198a3c518a0f6da429fd640e7e869a58a01d1f8d2d5b528a230dd72"
+    }
+  },
+  "template-tree": {
+    "basic": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-tree",
+      "variants": [
+        "basic"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "scenario": "ready"
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSButton",
+          "DSDialog",
+          "DSEmpty",
+          "DSForm",
+          "DSIcon",
+          "DSInput",
+          "DSLoading",
+          "DSPagination",
+          "DSSelect",
+          "DSTable",
+          "DSTextArea",
+          "DSTree"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/TreeResourceWorkflow.tsx",
+          "src/examples/tree-resource-model.ts",
+          "src/data/tree-resource-seed.json"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "e1f5c5151fdc6310380a245dd3421a5d36f451a98b82a87cc657899f35936643"
+    },
+    "loading": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-tree",
+      "variants": [
+        "loading"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "scenario": "loading"
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSButton",
+          "DSDialog",
+          "DSEmpty",
+          "DSForm",
+          "DSIcon",
+          "DSInput",
+          "DSLoading",
+          "DSPagination",
+          "DSSelect",
+          "DSTable",
+          "DSTextArea",
+          "DSTree"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/TreeResourceWorkflow.tsx",
+          "src/examples/tree-resource-model.ts",
+          "src/data/tree-resource-seed.json"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "1c23fa779318009ff432188a37ddfb716d7d60e7b27a83c852a8af9ec2bb431a"
+    },
+    "error": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-tree",
+      "variants": [
+        "error"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "scenario": "error"
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSButton",
+          "DSDialog",
+          "DSEmpty",
+          "DSForm",
+          "DSIcon",
+          "DSInput",
+          "DSLoading",
+          "DSPagination",
+          "DSSelect",
+          "DSTable",
+          "DSTextArea",
+          "DSTree"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/TreeResourceWorkflow.tsx",
+          "src/examples/tree-resource-model.ts",
+          "src/data/tree-resource-seed.json"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "6ac7f44afafcd6e794a8de48cb73a4be6e019c69e1e2fdfc52e3ec898f25d401"
+    },
+    "readonly": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-tree",
+      "variants": [
+        "readonly"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "scenario": "readonly"
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSButton",
+          "DSDialog",
+          "DSEmpty",
+          "DSForm",
+          "DSIcon",
+          "DSInput",
+          "DSLoading",
+          "DSPagination",
+          "DSSelect",
+          "DSTable",
+          "DSTextArea",
+          "DSTree"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/TreeResourceWorkflow.tsx",
+          "src/examples/tree-resource-model.ts",
+          "src/data/tree-resource-seed.json"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "9ce842622c2ccb8e9d776ceb2d16aa144e058c0f84bf1ff3f58422a46f7384b9"
+    },
+    "permission": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-tree",
+      "variants": [
+        "permission"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "scenario": "permission"
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSButton",
+          "DSDialog",
+          "DSEmpty",
+          "DSForm",
+          "DSIcon",
+          "DSInput",
+          "DSLoading",
+          "DSPagination",
+          "DSSelect",
+          "DSTable",
+          "DSTextArea",
+          "DSTree"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/TreeResourceWorkflow.tsx",
+          "src/examples/tree-resource-model.ts",
+          "src/data/tree-resource-seed.json"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "c4a384821fb81c5321bb2ce296a1b6c15cf25eaca02fade73fc7cfc4d207a8a3"
+    }
+  },
+  "template-dashboard": {
+    "basic": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-dashboard",
+      "variants": [
+        "basic"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "variant": "basic"
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSButton",
+          "DSCheckbox",
+          "DSDateRangePicker",
+          "DSEmpty",
+          "DSLineChart",
+          "DSLoading",
+          "DSSelect",
+          "DSTable"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "@internationalized/date": "3.12.4",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/DashboardWorkflow.tsx",
+          "src/examples/dashboard-data.ts"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "fdcae9fb1d0f1501345591d4e7be946f98a3f8b7699f2f08ca4a9b230bbfe45d"
+    },
+    "empty": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-dashboard",
+      "variants": [
+        "empty"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "variant": "empty"
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSButton",
+          "DSCheckbox",
+          "DSDateRangePicker",
+          "DSEmpty",
+          "DSLineChart",
+          "DSLoading",
+          "DSSelect",
+          "DSTable"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "@internationalized/date": "3.12.4",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/DashboardWorkflow.tsx",
+          "src/examples/dashboard-data.ts"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "67a6e401ee62bbf5c0b0bb8e6800f28f5382eab53d7c134d59eed94fe29f3af4"
+    },
+    "error": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-dashboard",
+      "variants": [
+        "error"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "variant": "error"
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSButton",
+          "DSCheckbox",
+          "DSDateRangePicker",
+          "DSEmpty",
+          "DSLineChart",
+          "DSLoading",
+          "DSSelect",
+          "DSTable"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "@internationalized/date": "3.12.4",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/DashboardWorkflow.tsx",
+          "src/examples/dashboard-data.ts"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "f4194ce55a5f0ee86afba78a1f1dd39db283a5dd88747f1625aaab33cb60cbd3"
+    }
+  },
+  "template-ai-chat": {
+    "basic": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-ai-chat",
+      "variants": [
+        "basic"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "variant": "basic"
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSButton",
+          "DSChatConversation",
+          "DSChatListView",
+          "DSChatMessage",
+          "DSChatMessageActions",
+          "DSPromptInput",
+          "DSPromptSuggestion"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-aria-components": "1.21.1",
+        "react-dom": "19.2.8"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/AIChatWorkflow.tsx",
+          "src/examples/AIChatWorkflow.css"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "4a5f8127c9bc744bea8e2e9f71bea21de05dc52fb47532fa4e6a022978a8bc2e"
+    },
+    "conversation-document": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-ai-chat",
+      "variants": [
+        "conversation-document"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "layoutId": "document-split"
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSButton",
+          "DSDialog",
+          "DSInput"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-aria-components": "1.21.1",
+        "react-dom": "19.2.8"
+      },
+      "fixtureBoundary": {
+        "mode": "business-host-provided",
+        "sources": [
+          "src/examples/ProjectPageLayouts.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "7d990ada2e1330d4ac99b8f210285717240051711fd42dc87db5a567c15b62a0"
+    },
+    "centered": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-ai-chat",
+      "variants": [
+        "centered"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "layoutId": "central-answer"
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSButton",
+          "DSDialog",
+          "DSInput"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-aria-components": "1.21.1",
+        "react-dom": "19.2.8"
+      },
+      "fixtureBoundary": {
+        "mode": "business-host-provided",
+        "sources": [
+          "src/examples/ProjectPageLayouts.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "9fa7659b2bebd41f4e59b23830769df313add3c92c355dd3344997a3c2aa7209"
+    },
+    "conversation": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-ai-chat",
+      "variants": [
+        "conversation"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "layoutId": "central-answer"
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSButton",
+          "DSDialog",
+          "DSInput"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-aria-components": "1.21.1",
+        "react-dom": "19.2.8"
+      },
+      "fixtureBoundary": {
+        "mode": "business-host-provided",
+        "sources": [
+          "src/examples/ProjectPageLayouts.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "afe550688bda763f11d0d06bff23f1e6ec626024aba451ed4b65c00a6459391d"
+    },
+    "error": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-ai-chat",
+      "variants": [
+        "error"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "variant": "error"
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSButton",
+          "DSChatConversation",
+          "DSChatListView",
+          "DSChatMessage",
+          "DSChatMessageActions",
+          "DSPromptInput",
+          "DSPromptSuggestion"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-aria-components": "1.21.1",
+        "react-dom": "19.2.8"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/AIChatWorkflow.tsx",
+          "src/examples/AIChatWorkflow.css"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "9a4f784d799571d5f4350bd92cc5540203ca48b6846d70fc935c038550b09470"
+    },
+    "basic::inline": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-ai-chat",
+      "variants": [
+        "basic"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "variant": "basic",
+          "structure": "inline"
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSBadge",
+          "DSButton",
+          "DSChatConversation",
+          "DSChatListView",
+          "DSChatMessage",
+          "DSChatMessageActions",
+          "DSCheckbox",
+          "DSDialog",
+          "DSDrawer",
+          "DSEmpty",
+          "DSForm",
+          "DSIcon",
+          "DSInput",
+          "DSLoading",
+          "DSPagination",
+          "DSPromptInput",
+          "DSPromptSuggestion",
+          "DSSelect",
+          "DSTable",
+          "DSTextArea",
+          "DSToast"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/InlineAIWorkflow.tsx",
+          "src/examples/AIChatWorkflow.tsx",
+          "src/examples/AIChatWorkflow.css",
+          "src/examples/ResourceWorkflow.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "b20337f6753d88815151c6d21f21d299f182485ac4cbdaa0ce47f3c3d27c2d0b"
+    },
+    "error::inline": {
+      "schema": "scene-layout-source/1",
+      "sceneId": "template-ai-chat",
+      "variants": [
+        "error"
+      ],
+      "entry": {
+        "path": "scene-entry.tsx",
+        "exportName": "SceneLayout",
+        "props": {
+          "variant": "error",
+          "structure": "inline"
+        },
+        "themeVariablesProp": "themeVariables"
+      },
+      "imports": {
+        "runtimeSpecifier": "@scene-runtime",
+        "runtimeStyles": "@scene-runtime/style.css",
+        "runtimeExports": [
+          "DSAlert",
+          "DSBadge",
+          "DSButton",
+          "DSChatConversation",
+          "DSChatListView",
+          "DSChatMessage",
+          "DSChatMessageActions",
+          "DSCheckbox",
+          "DSDialog",
+          "DSDrawer",
+          "DSEmpty",
+          "DSForm",
+          "DSIcon",
+          "DSInput",
+          "DSLoading",
+          "DSPagination",
+          "DSPromptInput",
+          "DSPromptSuggestion",
+          "DSSelect",
+          "DSTable",
+          "DSTextArea",
+          "DSToast"
+        ]
+      },
+      "dependencies": {
+        "react": "19.2.8",
+        "lucide-react": "0.544.0",
+        "react-dom": "19.2.8",
+        "react-aria-components": "1.21.1"
+      },
+      "fixtureBoundary": {
+        "mode": "local-demo",
+        "sources": [
+          "src/examples/InlineAIWorkflow.tsx",
+          "src/examples/AIChatWorkflow.tsx",
+          "src/examples/AIChatWorkflow.css",
+          "src/examples/ResourceWorkflow.tsx"
+        ],
+        "replace": [
+          "Replace local records, loaders, synthetic failures, timers and local mutation handlers with host business data/services.",
+          "Preserve the selected layout and DS controlled props, keyboard/focus, filtering and recovery contracts."
+        ],
+        "permissions": "Demo permission states are illustrative. Authentication, authorization, persistence and API integration belong to the host."
+      },
+      "sha256": "76375d865441351dbd0bb855c4d83cb3404076cfd21eb8c8624bed8f43e5546e"
+    }
+  }
+}

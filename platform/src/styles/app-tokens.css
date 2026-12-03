@@ -1,0 +1,46 @@
+/*
+ * 工作台外壳的 App UI Token。
+ * 它们与项目 Design Token 分属两个作用域；下方映射只为兼容
+ * 已有工作台样式，项目预览会在更内层的 PreviewScope 中覆盖语义变量。
+ */
+/* The document scrolls the workbench; nested Runtime scopes keep their overflow. */
+.workspace-theme-root.bds-scope {
+  overflow: visible;
+}
+
+.app-shell {
+  --app-accent: #111111;
+  --app-accent-hover: #383838;
+  --app-accent-pressed: #3F3F46;
+  --app-accent-active: #000000;
+  --app-accent-subtle: #E4E4E7;
+  --app-text-primary: #111111;
+  --app-text-secondary: #52525B;
+  --app-text-tertiary: #71717A;
+  --app-surface-canvas: #FAFAFA;
+  --app-surface-primary: #FFFFFF;
+  --app-surface-secondary: #F4F4F5;
+  --app-border-default: #E4E4E7;
+  --app-border-strong: #A1A1AA;
+
+  /* 工作台通用兼容色。 */
+  --brand-primary: var(--app-accent);
+  --brand-hover: var(--app-accent-hover);
+  --brand-active: var(--app-accent-active);
+  --brand-secondary: var(--app-accent-subtle);
+  --status-info: var(--app-accent);
+  --text-primary: var(--app-text-primary);
+  --text-secondary: var(--app-text-secondary);
+  --text-tertiary: var(--app-text-tertiary);
+  --surface-canvas: var(--app-surface-canvas);
+  --surface-primary: var(--app-surface-primary);
+  --surface-secondary: var(--app-surface-secondary);
+  --border-default: var(--app-border-default);
+  --border-strong: var(--app-border-strong);
+}
+
+/* Workbench navigation focus stays separate from project preview scopes. */
+.global-header :is(a, button, input, select, textarea, [tabindex]):not(:where(.global-search > input)):is(:focus-visible, [data-focus-visible]) {
+  outline: 2px solid var(--app-accent, #111111);
+  outline-offset: 3px;
+}

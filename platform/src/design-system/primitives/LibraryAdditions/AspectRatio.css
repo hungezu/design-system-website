@@ -1,0 +1,18 @@
+.owned-aspect-ratio {
+  position: relative;
+  inline-size: 100%;
+  min-inline-size: 0;
+  aspect-ratio: var(--owned-aspect-ratio, 16 / 9);
+}
+.owned-aspect-ratio__content {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  min-inline-size: 0;
+  min-block-size: 0;
+}
+.owned-aspect-ratio__content > :is(img, video, iframe, svg) {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: contain;
+}

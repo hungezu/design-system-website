@@ -1,0 +1,26 @@
+{
+  "projectId": "scene-generation-sample",
+  "designVersion": "public-synthetic-1",
+  "brand": {
+    "primary": "#315C52",
+    "hover": "#274B43"
+  },
+  "shell": {
+    "canvas": "#F4F5F7",
+    "frameBackground": "#FFFFFF",
+    "frameBorder": "#D9DDE3",
+    "frameBorderWidth": 1,
+    "frameRadius": 8,
+    "framePadding": 16,
+    "workspaceBackground": "#FFFFFF",
+    "workspaceRadius": 4,
+    "headerHeight": 56,
+    "sidebarWidth": 184,
+    "gutter": 16,
+    "topGap": 8
+  },
+  "source": {
+    "title": "公开纯合成场景演示风格",
+    "sha256": "sha256:fa76eedf40effcff70a61f1000de177245aab0a42f16968371f7479e218ffa78"
+  }
+}

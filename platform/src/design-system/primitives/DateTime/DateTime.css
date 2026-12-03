@@ -1,0 +1,75 @@
+.owned-calendar { box-sizing:border-box; width:100%; max-width:312px; padding:var(--spacing-16,16px); color:var(--bds-text-primary,var(--text-primary)); background:var(--bds-bg-surface,var(--surface-primary)); border:1px solid var(--bds-border,var(--border-default)); border-radius:var(--bds-radius-md,var(--radius-container)); }
+.owned-calendar header { display:grid; grid-template-columns:32px minmax(0,1fr) 32px; align-items:center; gap:8px; min-height:36px; margin-bottom:var(--spacing-12,12px); }
+.owned-calendar h2 { margin:0; text-align:center; font-size:14px; }
+.owned-calendar header > button { width:32px; height:32px; padding:0; display:grid; place-items:center; border:0; border-radius:var(--bds-radius-sm,var(--radius-control)); background:transparent; color:inherit; cursor:pointer; }
+.owned-calendar header > button:hover:not([data-disabled]) { background:var(--bds-fill-hover,var(--surface-secondary)); }
+.owned-calendar header > button:is(:focus-visible,[data-focus-visible]):not([data-disabled]) { outline:2px solid var(--bds-focus-ring,var(--brand-primary)); outline-offset:1px; }
+.owned-calendar header > button[data-disabled] { color:var(--bds-text-disabled,var(--text-tertiary)); background:transparent; cursor:not-allowed; }
+.owned-calendar table { width:100%; border-collapse:collapse; table-layout:fixed; }
+.owned-calendar th { height:28px; color:var(--bds-text-secondary,var(--text-secondary)); font-size:12px; font-weight:500; }
+.owned-calendar [role="gridcell"] { padding:2px; text-align:center; }
+.owned-calendar .react-aria-CalendarCell { display:flex; align-items:center; justify-content:center; width:36px; height:36px; border-radius:var(--bds-radius-sm,4px); cursor:pointer; }
+.owned-calendar .react-aria-CalendarCell[data-selected] { color:var(--bds-on-brand,white); background:var(--bds-brand,var(--brand-primary)); }
+.owned-calendar .react-aria-CalendarCell[data-disabled],.owned-calendar .react-aria-CalendarCell[data-outside-month] { opacity:.4; }
+.owned-calendar .react-aria-CalendarCell[data-focus-visible] { outline:2px solid var(--bds-focus-ring,var(--brand-primary)); }
+.owned-date-input { box-sizing:border-box; display:flex; align-items:center; min-height:var(--bds-ctrl-md,32px); padding-inline:10px; border:1px solid var(--bds-field-border,var(--border-default)); border-radius:var(--bds-radius-sm,var(--radius-control)); outline:2px solid transparent; outline-offset:1px; background:var(--bds-field-bg,var(--surface-primary)); transition:border-color var(--motion-duration-fast,120ms) var(--motion-ease-standard,ease-out),outline-color var(--motion-duration-fast,120ms) var(--motion-ease-standard,ease-out); }
+.owned-date-input[data-focus-within] { border-color:var(--bds-field-border-focus,var(--brand-primary)); }
+.owned-date-input:has(.react-aria-DateSegment[data-focus-visible]) { box-shadow:none; outline-color:var(--bds-focus-ring,var(--brand-primary)); }
+.owned-date-input .react-aria-DateSegment { padding:1px 2px; border-radius:2px; }
+.owned-date-input .react-aria-DateSegment:focus { outline:none; background:var(--bds-selection-bg,var(--surface-subtle)); }
+.owned-date-field,.owned-date-picker { max-width:360px; }
+.owned-date-range-picker { max-width:520px; }
+.owned-date-picker__control > .owned-date-input { min-width:0; flex:1; border:0; border-radius:0; box-shadow:none; }
+.owned-date-picker__control > button { border-inline-start:1px solid var(--bds-field-border,var(--border-default)); }
+.owned-date-picker[data-open] .owned-date-picker__control > button,.owned-date-picker__control[data-focus-within] > button { background:var(--bds-fill-hover,var(--surface-secondary)); }
+.owned-date-range-picker__separator { color:var(--bds-text-secondary,var(--text-secondary)); }
+.owned-calendar-popover { min-width:0; width:var(--ds-calendar-width, 312px); max-width:calc(100vw - 32px); }
+.owned-calendar-popover .owned-calendar { border-radius:inherit; }
+.owned-calendar-popover table { width:100%; }
+.owned-date-field:not([data-disabled]):not([data-readonly]):not([data-invalid]) > .owned-date-input:hover:not([data-focus-within]) { border-color:var(--bds-field-border-hover,var(--brand-hover)); }
+.owned-date-field[data-invalid]:not([data-disabled]) > .owned-date-input { border-color:var(--bds-field-border-invalid,var(--status-error)); }
+.owned-date-field[data-invalid]:not([data-disabled]) > .owned-date-input:has([data-focus-visible]) { outline-color:var(--bds-field-border-invalid,var(--status-error)); }
+.owned-field-stack[data-disabled] .owned-date-input { background:var(--bds-field-bg-disabled,var(--surface-secondary)); color:var(--bds-text-disabled,var(--text-tertiary)); border-color:var(--bds-control-border-disabled,var(--border-default)); outline:none; }
+.owned-field-stack[data-disabled] .react-aria-DateSegment { color:var(--bds-text-disabled,var(--text-tertiary)); }
+/* A picker has one external ring; individual segments retain their selection fill. */
+.owned-date-picker__control > .owned-date-input,
+.owned-date-picker__control > .owned-date-input:has(.react-aria-DateSegment[data-focus-visible]) { outline:none; background:transparent; }
+:is(.owned-date-picker,.owned-date-range-picker):not([data-invalid]):not([data-disabled]) .owned-date-picker__control:has(.react-aria-DateSegment[data-focused]),
+:is(.owned-date-picker,.owned-date-range-picker)[data-open]:not([data-invalid]):not([data-disabled]) .owned-date-picker__control,
+.owned-time-picker:not([data-invalid]):not([data-disabled]) .owned-date-picker__control:has(button[aria-expanded="true"]) { border-color:var(--bds-field-border-focus,var(--brand-primary)); }
+:is(.owned-date-picker,.owned-date-range-picker)[data-invalid]:not([data-disabled]) .owned-date-picker__control {
+  border-color:var(--bds-field-border-invalid,var(--status-error));
+}
+.owned-calendar-popover .owned-calendar { max-width:none; border:0; }
+.owned-calendar-popover [role="dialog"] { outline:none; }
+.owned-calendar .react-aria-CalendarCell[data-hovered]:not([data-selected]):not([data-disabled]):not([data-unavailable]) { background:var(--bds-fill-hover,var(--surface-secondary)); }
+.owned-calendar .react-aria-CalendarCell[data-today]:not([data-selected]) { box-shadow:inset 0 0 0 1px var(--bds-border-strong,var(--border-strong)); }
+.owned-calendar .react-aria-CalendarCell[data-today][data-selected] { text-decoration:underline; text-underline-offset:.2em; }
+.owned-calendar .react-aria-CalendarCell[data-unavailable] { color:var(--bds-text-disabled,var(--text-tertiary)); text-decoration:line-through; cursor:not-allowed; }
+.owned-calendar .react-aria-CalendarCell[data-disabled] { cursor:not-allowed; }
+.owned-calendar .react-aria-CalendarCell[data-focus-visible] { outline-offset:1px; }
+.owned-calendar--range .react-aria-CalendarCell[data-selected]:not([data-selection-start]):not([data-selection-end]) { color:var(--bds-text-primary,var(--text-primary)); background:var(--bds-selection-bg,var(--brand-secondary)); border-radius:0; }
+.owned-time-popover { min-width:0; width:max-content; max-width:calc(100vw - 32px); }
+.owned-time-dialog { padding:var(--spacing-16,16px); outline:none; }
+.owned-time-dialog > h2 { margin:0; font-size:14px; line-height:22px; font-weight:600; }
+.owned-time-format { margin:4px 0 12px; color:var(--bds-text-secondary,var(--text-secondary)); font-size:12px; line-height:20px; }
+.owned-time-columns { display:flex; gap:var(--spacing-8,8px); }
+.owned-time-column { width:80px; min-width:0; display:grid; gap:4px; }
+.owned-time-column > span { color:var(--bds-text-secondary,var(--text-secondary)); text-align:center; font-size:12px; line-height:20px; }
+.owned-time-options { box-sizing:border-box; height:216px; overflow-y:auto; padding:2px; outline:none; }
+.owned-time-option { box-sizing:border-box; display:flex; align-items:center; justify-content:center; height:36px; border-radius:var(--radius-control); color:var(--bds-text-primary,var(--text-primary)); cursor:pointer; outline:none; }
+.owned-time-option[data-hovered]:not([data-selected]):not([data-disabled]) { background:var(--bds-fill-hover,var(--surface-secondary)); }
+.owned-time-option[data-selected] { background:var(--bds-brand,var(--brand-primary)); color:var(--bds-on-brand,var(--text-on-brand)); }
+.owned-time-option[data-focus-visible] { outline:2px solid var(--bds-focus-ring,var(--brand-primary)); outline-offset:-2px; }
+.owned-time-option[data-selected][data-focus-visible] { outline-color:var(--bds-on-brand,var(--text-on-brand)); outline-offset:-4px; }
+.owned-time-option[data-disabled] { color:var(--bds-text-disabled,var(--text-tertiary)); cursor:not-allowed; }
+.owned-time-footer { display:flex; justify-content:flex-end; gap:var(--spacing-8,8px); margin-top:var(--spacing-12,12px); padding-top:var(--spacing-12,12px); border-top:1px solid var(--bds-border,var(--border-default)); }
+@media (prefers-reduced-motion:no-preference) {
+  .owned-calendar header > button,.owned-calendar .react-aria-CalendarCell,.owned-time-option {
+    transition:background-color var(--motion-duration-fast,120ms) var(--motion-ease-standard,ease-out),border-color var(--motion-duration-fast,120ms) var(--motion-ease-standard,ease-out);
+  }
+}
+@media (forced-colors:active) {
+  .owned-calendar .react-aria-CalendarCell[data-selected],.owned-time-option[data-selected] { border:1px solid Highlight; }
+  .owned-calendar .react-aria-CalendarCell[data-today] { text-decoration:underline; }
+}

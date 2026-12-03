@@ -1,0 +1,6 @@
+.owned-fieldset { min-inline-size:0; margin:0; padding:0; border:0; color:var(--bds-text-primary,var(--text-primary)); }
+.owned-fieldset > legend { padding:0; margin-block-end:var(--spacing-8,8px); font-size:var(--font-size-body,14px); line-height:1.5; font-weight:500; }
+.owned-fieldset__description { margin:0 0 var(--spacing-12,12px); color:var(--bds-text-secondary,var(--text-secondary)); font-size:var(--font-size-caption,12px); line-height:1.5; }
+.owned-fieldset__fields { display:grid; min-inline-size:0; gap:var(--spacing-16,16px); }
+.owned-fieldset[disabled] > legend { color:var(--bds-text-disabled,var(--text-tertiary)); }
+.owned-visually-hidden { position:absolute; inline-size:1px; block-size:1px; padding:0; margin:-1px; border:0; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }

@@ -1,0 +1,19 @@
+.owned-mention {
+  display: grid;
+  min-inline-size: 0;
+  gap: var(--spacing-4, 4px);
+}
+.owned-mention [aria-expanded="true"] {
+  border-color: var(--bds-field-border-focus, var(--brand-primary));
+}
+.owned-mention__popover {
+  min-inline-size: min(16rem, calc(100vw - var(--spacing-24, 24px)));
+  max-inline-size: min(28rem, calc(100vw - var(--spacing-24, 24px)));
+}
+.owned-mention__popover .owned-select__option, .owned-mention__status {
+  overflow-wrap: anywhere;
+}
+.owned-mention__status {
+  padding: var(--spacing-8, 8px) var(--spacing-12, 12px);
+  color: var(--bds-text-secondary, var(--text-secondary));
+}

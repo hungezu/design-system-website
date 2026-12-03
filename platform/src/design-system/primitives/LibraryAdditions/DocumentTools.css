@@ -1,0 +1,17 @@
+.owned-affix { position: sticky; z-index: 1; }
+.owned-anchor ul { list-style: none; padding: 0; margin: 0; }
+.owned-anchor a {
+  display: inline-block;
+  padding: var(--spacing-4) var(--spacing-8);
+  border-inline-start: 2px solid transparent;
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: color var(--motion-duration-fast) var(--motion-ease-standard), border-color var(--motion-duration-fast) var(--motion-ease-standard);
+}
+.owned-anchor a:hover { color: var(--brand-hover); text-decoration: underline; }
+.owned-anchor a[aria-current] { color: var(--brand-primary); border-color: currentColor; font-weight: 600; }
+.owned-anchor a:focus-visible { outline: 2px solid var(--brand-primary); outline-offset: 1px; }
+.owned-range-input { border: 0; margin: 0; padding: 0; min-inline-size: 0; }
+.owned-range-input > div { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--spacing-12); }
+.owned-range-input legend { margin-block-end: var(--spacing-8); color: var(--text-primary); font-weight: 600; }
+

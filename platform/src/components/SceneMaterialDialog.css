@@ -1,0 +1,5 @@
+.scene-material-content { display:grid; gap:var(--spacing-24,24px); min-width:0; }
+.scene-material-content > :is(p,dl,details) { margin:0; }
+.scene-material-content > .scene-material-actions { padding-block:var(--spacing-16,16px); border-block:1px solid var(--app-border-default,var(--border-default,#e5e6eb)); align-items:center; gap:var(--spacing-12,12px) var(--spacing-16,16px); }
+.scene-material-content > details > summary { cursor:pointer; padding:8px 4px; }
+.scene-material-content > details[open] > summary { margin-bottom:var(--spacing-16,16px); }

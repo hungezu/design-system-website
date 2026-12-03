@@ -1,0 +1,10 @@
+.public-icon-usage { margin-block:24px; padding:20px; border:1px solid var(--app-border-default); border-radius:var(--radius-container); background:var(--app-surface-primary); min-width:0; }
+.public-icon-usage h2 { margin:0 0 12px; font-size:18px; }
+.public-icon-usage p { max-width:86ch; line-height:1.7; }
+.public-icon-usage dl { margin-block:16px; }
+.public-icon-usage dt { color:var(--app-text-secondary); font-size:12px; }
+.public-icon-usage dd { margin:4px 0 0; }
+.public-icon-usage pre { max-width:100%; overflow:auto; padding:16px; background:var(--app-surface-secondary); white-space:pre-wrap; overflow-wrap:anywhere; }
+.public-icon-usage__actions { display:flex; flex-wrap:wrap; gap:8px; }
+.public-icon-usage textarea { display:block; width:100%; margin-block:12px; padding:12px; resize:vertical; font:inherit; color:var(--app-text-primary); background:var(--app-surface-primary); border:1px solid var(--app-border-strong); border-radius:var(--radius-control); }
+.public-icon-usage :is(button,textarea):focus-visible { outline:2px solid var(--app-accent); outline-offset:3px; }

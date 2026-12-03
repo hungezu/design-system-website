@@ -1,0 +1,11 @@
+.resource-task-references { margin-block: 24px; padding: 20px; border: 1px solid var(--app-border-default, var(--border-default)); border-radius: 12px; background: var(--app-surface-primary, var(--surface-primary)); }
+.resource-task-references h2 { margin-top: 0; font-size: 18px; }
+.resource-task-references p { line-height: 1.7; }
+.resource-task-references li { margin-block: 12px; }
+.resource-task-references details { margin-block: 16px; }
+.resource-task-references summary { cursor: pointer; font-weight: 600; }
+.resource-task-references pre { max-height: 480px; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; }
+.resource-rule-table { max-width: 100%; overflow-x: auto; }
+.resource-rule-table table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.resource-rule-table th, .resource-rule-table td { padding: 12px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--app-border-default, var(--border-default)); min-width: 140px; }
+.resource-rule-table code { overflow-wrap: anywhere; }

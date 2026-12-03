@@ -1,0 +1,14 @@
+/* Host layout only: preserve shared DS dimensions and interaction rules. */
+.workspace-ui-v2 .global-header__context .project-switcher__value .app-select__trigger {
+  min-height:var(--control-height-md); align-items:center; text-align:left;
+}
+.app-shell--project.workspace-ui-v2 .density-overview-page > .density-overview-workspace { align-items:stretch; }
+.density-overview-workspace :is(.workspace-overview-config,.workspace-overview-release) { display:flex; flex-direction:column; }
+.density-overview-workspace .density-resource-links { margin-top:auto; padding-top:16px; }
+.density-overview-workspace .workspace-overview-release > a:last-child { margin-top:auto; align-self:flex-start; }
+.app-shell--project.workspace-ui-v2 .density-overview-workspace :is(.density-resource-main > a,.workspace-overview-release > a:last-child) {
+  height:32px; min-height:32px; box-sizing:border-box; padding:0 16px; line-height:22px;
+}
+.app-shell--project.workspace-ui-v2 .audit-page > .audit-form-actions { display:flex; align-items:center; gap:8px; margin-top:16px; }
+.app-shell--project.workspace-ui-v2 .audit-page > .audit-form-actions + p,
+.app-shell--project.workspace-ui-v2 .audit-page > p:last-child { margin-top:16px; }

@@ -6,3 +6,10 @@ dist-project-runtime/
 *.log
 .env
 .env.*
+.workspace/
+artifacts/
+.npm-cache/
+.scene-build-*/
+*.sqlite
+*.sqlite-*
+setup-token.txt

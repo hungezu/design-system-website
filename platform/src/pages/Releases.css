@@ -1,0 +1,16 @@
+.releases-page .release-task-nav { display:flex; flex-wrap:wrap; gap:8px 24px; padding-block:12px; border-bottom:1px solid var(--app-border-default); margin-bottom:20px; }
+.releases-page .release-task-nav a { color:var(--app-text-secondary); padding-block:8px; }
+.releases-page :is(.release-task-overview,.release-draft-tools,.release-compare-task,.release-workspace-tools) { margin-block:20px; min-width:0; }
+.releases-page :is(#release-overview,#release-delivery,#release-compare-title,#delivery-acceptance-title,#workspace-transfer) { scroll-margin-top:calc(var(--project-sticky-height,110px) + 20px); }
+.releases-page .release-task-overview { padding:20px; border:1px solid var(--app-border-default); border-radius:var(--radius-container); background:var(--app-surface-primary); }
+.releases-page .release-task-overview h2 { margin:0 0 8px; }
+.releases-page .release-list { display:block; max-height:480px; overflow:auto; border-block:1px solid var(--app-border-default); }
+.releases-page .release-list > h2 { margin:16px 0; font-size:16px; }
+.releases-page .release-list > .release-item { min-height:72px; padding:12px 0; margin:0; border-radius:0; border-width:0 0 1px; grid-template-columns:120px minmax(0,1fr) auto auto; align-items:center; gap:8px 16px; }
+@media (max-width:760px) { .releases-page .release-list > .release-item { grid-template-columns:minmax(0,1fr); align-items:start; } }
+.releases-page .release-list .release-item > p { margin:0; overflow-wrap:anywhere; }
+.releases-page .release-compare > header { align-items:center; flex-wrap:wrap; }
+.releases-page .release-compare > header > div { flex:1; }
+.releases-page .release-workspace-tools > summary { cursor:pointer; padding:12px 0; font-weight:600; }
+.releases-page .release-preflight--loading { min-height:72px; }
+.releases-page :is(.release-diff-table,pre) { max-width:100%; overflow:auto; }

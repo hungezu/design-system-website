@@ -1,0 +1,612 @@
+{
+  "button": {
+    "sourcePath": "src/design-system/primitives/Button/Button.stories.tsx",
+    "storyId": "design-system-primitives-button--primary",
+    "url": "?path=/story/design-system-primitives-button--primary"
+  },
+  "table": {
+    "sourcePath": "src/design-system/stories/table.stories.tsx",
+    "storyId": "core-table--default",
+    "url": "?path=/story/core-table--default"
+  },
+  "select": {
+    "sourcePath": "src/design-system/stories/select.stories.tsx",
+    "storyId": "core-select--default",
+    "url": "?path=/story/core-select--default"
+  },
+  "input": {
+    "sourcePath": "src/design-system/stories/input.stories.tsx",
+    "storyId": "core-input--default",
+    "url": "?path=/story/core-input--default"
+  },
+  "search-field": {
+    "sourcePath": "src/design-system/stories/search-field.stories.tsx",
+    "storyId": "core-search-field--default",
+    "url": "?path=/story/core-search-field--default"
+  },
+  "number-field": {
+    "sourcePath": "src/design-system/stories/number-field.stories.tsx",
+    "storyId": "core-number-field--default",
+    "url": "?path=/story/core-number-field--default"
+  },
+  "checkbox-group": {
+    "sourcePath": "src/design-system/stories/checkbox-group.stories.tsx",
+    "storyId": "core-checkbox-group--default",
+    "url": "?path=/story/core-checkbox-group--default"
+  },
+  "combo-box": {
+    "sourcePath": "src/design-system/stories/combo-box.stories.tsx",
+    "storyId": "core-combo-box--default",
+    "url": "?path=/story/core-combo-box--default"
+  },
+  "list-box": {
+    "sourcePath": "src/design-system/stories/list-box.stories.tsx",
+    "storyId": "core-list-box--single",
+    "url": "?path=/story/core-list-box--single"
+  },
+  "tree": {
+    "sourcePath": "src/design-system/stories/tree.stories.tsx",
+    "storyId": "core-tree--single",
+    "url": "?path=/story/core-tree--single"
+  },
+  "progress-bar": {
+    "sourcePath": "src/design-system/stories/progress-bar.stories.tsx",
+    "storyId": "core-progress-bar--partial",
+    "url": "?path=/story/core-progress-bar--partial"
+  },
+  "popover": {
+    "sourcePath": "src/design-system/stories/popover.stories.tsx",
+    "storyId": "core-popover--short",
+    "url": "?path=/story/core-popover--short"
+  },
+  "tooltip": {
+    "sourcePath": "src/design-system/stories/tooltip.stories.tsx",
+    "storyId": "core-tooltip--top",
+    "url": "?path=/story/core-tooltip--top"
+  },
+  "drop-zone": {
+    "sourcePath": "src/design-system/stories/drop-zone.stories.tsx",
+    "storyId": "core-drop-zone--default",
+    "url": "?path=/story/core-drop-zone--default"
+  },
+  "dialog": {
+    "sourcePath": "src/design-system/stories/dialog.stories.tsx",
+    "storyId": "core-dialog--info",
+    "url": "?path=/story/core-dialog--info"
+  },
+  "drawer": {
+    "sourcePath": "src/design-system/stories/drawer.stories.tsx",
+    "storyId": "core-drawer--info",
+    "url": "?path=/story/core-drawer--info"
+  },
+  "menu": {
+    "sourcePath": "src/design-system/stories/menu.stories.tsx",
+    "storyId": "core-menu--default",
+    "url": "?path=/story/core-menu--default"
+  },
+  "tabs": {
+    "sourcePath": "src/design-system/stories/tabs.stories.tsx",
+    "storyId": "core-tabs--horizontal",
+    "url": "?path=/story/core-tabs--horizontal"
+  },
+  "tag": {
+    "sourcePath": "src/design-system/stories/tag.stories.tsx",
+    "storyId": "core-tag--default",
+    "url": "?path=/story/core-tag--default"
+  },
+  "pagination": {
+    "sourcePath": "src/design-system/stories/pagination.stories.tsx",
+    "storyId": "core-pagination--default",
+    "url": "?path=/story/core-pagination--default"
+  },
+  "date-picker": {
+    "sourcePath": "src/design-system/stories/date-picker.stories.tsx",
+    "storyId": "core-date-picker--default",
+    "url": "?path=/story/core-date-picker--default"
+  },
+  "card": {
+    "sourcePath": "src/design-system/stories/card.stories.tsx",
+    "storyId": "core-card--simple",
+    "url": "?path=/story/core-card--simple"
+  },
+  "toast": {
+    "sourcePath": "src/design-system/stories/toast.stories.tsx",
+    "storyId": "core-toast--info",
+    "url": "?path=/story/core-toast--info"
+  },
+  "badge": {
+    "sourcePath": "src/design-system/stories/badge.stories.tsx",
+    "storyId": "core-badge--info",
+    "url": "?path=/story/core-badge--info"
+  },
+  "form": {
+    "sourcePath": "src/design-system/stories/form.stories.tsx",
+    "storyId": "core-form--default",
+    "url": "?path=/story/core-form--default"
+  },
+  "field": {
+    "sourcePath": "src/design-system/stories/field.stories.tsx",
+    "storyId": "core-field--default",
+    "url": "?path=/story/core-field--default"
+  },
+  "upload": {
+    "sourcePath": "src/design-system/stories/upload.stories.tsx",
+    "storyId": "core-upload--single",
+    "url": "?path=/story/core-upload--single"
+  },
+  "empty": {
+    "sourcePath": "src/design-system/stories/empty.stories.tsx",
+    "storyId": "core-empty--default",
+    "url": "?path=/story/core-empty--default"
+  },
+  "loading": {
+    "sourcePath": "src/design-system/stories/loading.stories.tsx",
+    "storyId": "core-loading--sm",
+    "url": "?path=/story/core-loading--sm"
+  },
+  "alert": {
+    "sourcePath": "src/design-system/stories/alert.stories.tsx",
+    "storyId": "core-alert--info",
+    "url": "?path=/story/core-alert--info"
+  },
+  "checkbox": {
+    "sourcePath": "src/design-system/stories/checkbox.stories.tsx",
+    "storyId": "core-checkbox--default",
+    "url": "?path=/story/core-checkbox--default"
+  },
+  "radio": {
+    "sourcePath": "src/design-system/stories/radio.stories.tsx",
+    "storyId": "core-radio--default",
+    "url": "?path=/story/core-radio--default"
+  },
+  "switch": {
+    "sourcePath": "src/design-system/stories/switch.stories.tsx",
+    "storyId": "core-switch--default",
+    "url": "?path=/story/core-switch--default"
+  },
+  "toggle-button": {
+    "sourcePath": "src/design-system/stories/toggle-button.stories.tsx",
+    "storyId": "core-toggle-button--default",
+    "url": "?path=/story/core-toggle-button--default"
+  },
+  "toggle-button-group": {
+    "sourcePath": "src/design-system/stories/toggle-button-group.stories.tsx",
+    "storyId": "core-toggle-button-group--single",
+    "url": "?path=/story/core-toggle-button-group--single"
+  },
+  "autocomplete": {
+    "sourcePath": "src/design-system/stories/autocomplete.stories.tsx",
+    "storyId": "core-autocomplete--default",
+    "url": "?path=/story/core-autocomplete--default"
+  },
+  "slider": {
+    "sourcePath": "src/design-system/stories/slider.stories.tsx",
+    "storyId": "core-slider--default",
+    "url": "?path=/story/core-slider--default"
+  },
+  "tag-group": {
+    "sourcePath": "src/design-system/stories/tag-group.stories.tsx",
+    "storyId": "core-tag-group--default",
+    "url": "?path=/story/core-tag-group--default"
+  },
+  "meter": {
+    "sourcePath": "src/design-system/stories/meter.stories.tsx",
+    "storyId": "core-meter--normal",
+    "url": "?path=/story/core-meter--normal"
+  },
+  "calendar": {
+    "sourcePath": "src/design-system/stories/calendar.stories.tsx",
+    "storyId": "core-calendar--default",
+    "url": "?path=/story/core-calendar--default"
+  },
+  "date-field": {
+    "sourcePath": "src/design-system/stories/date-field.stories.tsx",
+    "storyId": "core-date-field--default",
+    "url": "?path=/story/core-date-field--default"
+  },
+  "date-range-picker": {
+    "sourcePath": "src/design-system/stories/date-range-picker.stories.tsx",
+    "storyId": "core-date-range-picker--default",
+    "url": "?path=/story/core-date-range-picker--default"
+  },
+  "range-calendar": {
+    "sourcePath": "src/design-system/stories/range-calendar.stories.tsx",
+    "storyId": "core-range-calendar--default",
+    "url": "?path=/story/core-range-calendar--default"
+  },
+  "time-field": {
+    "sourcePath": "src/design-system/stories/time-field.stories.tsx",
+    "storyId": "core-time-field--default",
+    "url": "?path=/story/core-time-field--default"
+  },
+  "color-area": {
+    "sourcePath": "src/design-system/stories/color-area.stories.tsx",
+    "storyId": "core-color-area--blue",
+    "url": "?path=/story/core-color-area--blue"
+  },
+  "color-field": {
+    "sourcePath": "src/design-system/stories/color-field.stories.tsx",
+    "storyId": "core-color-field--blue",
+    "url": "?path=/story/core-color-field--blue"
+  },
+  "color-picker": {
+    "sourcePath": "src/design-system/stories/color-picker.stories.tsx",
+    "storyId": "core-color-picker--blue",
+    "url": "?path=/story/core-color-picker--blue"
+  },
+  "color-slider": {
+    "sourcePath": "src/design-system/stories/color-slider.stories.tsx",
+    "storyId": "core-color-slider--blue",
+    "url": "?path=/story/core-color-slider--blue"
+  },
+  "color-swatch": {
+    "sourcePath": "src/design-system/stories/color-swatch.stories.tsx",
+    "storyId": "core-color-swatch--blue",
+    "url": "?path=/story/core-color-swatch--blue"
+  },
+  "color-swatch-picker": {
+    "sourcePath": "src/design-system/stories/color-swatch-picker.stories.tsx",
+    "storyId": "core-color-swatch-picker--brand",
+    "url": "?path=/story/core-color-swatch-picker--brand"
+  },
+  "breadcrumb": {
+    "sourcePath": "src/design-system/stories/breadcrumb.stories.tsx",
+    "storyId": "core-breadcrumb--short",
+    "url": "?path=/story/core-breadcrumb--short"
+  },
+  "disclosure": {
+    "sourcePath": "src/design-system/stories/disclosure.stories.tsx",
+    "storyId": "core-disclosure--default",
+    "url": "?path=/story/core-disclosure--default"
+  },
+  "disclosure-group": {
+    "sourcePath": "src/design-system/stories/disclosure-group.stories.tsx",
+    "storyId": "core-disclosure-group--single",
+    "url": "?path=/story/core-disclosure-group--single"
+  },
+  "link": {
+    "sourcePath": "src/design-system/stories/link.stories.tsx",
+    "storyId": "core-link--internal",
+    "url": "?path=/story/core-link--internal"
+  },
+  "toolbar": {
+    "sourcePath": "src/design-system/stories/toolbar.stories.tsx",
+    "storyId": "core-toolbar--format",
+    "url": "?path=/story/core-toolbar--format"
+  },
+  "separator": {
+    "sourcePath": "src/design-system/stories/separator.stories.tsx",
+    "storyId": "core-separator--horizontal",
+    "url": "?path=/story/core-separator--horizontal"
+  },
+  "token-field": {
+    "sourcePath": "src/design-system/stories/token-field.stories.tsx",
+    "storyId": "core-token-field--default",
+    "url": "?path=/story/core-token-field--default"
+  },
+  "grid-list": {
+    "sourcePath": "src/design-system/stories/grid-list.stories.tsx",
+    "storyId": "core-grid-list--default",
+    "url": "?path=/story/core-grid-list--default"
+  },
+  "color-wheel": {
+    "sourcePath": "src/design-system/stories/color-wheel.stories.tsx",
+    "storyId": "core-color-wheel--default",
+    "url": "?path=/story/core-color-wheel--default"
+  },
+  "navigation-tree": {
+    "sourcePath": "src/design-system/stories/navigation-tree.stories.tsx",
+    "storyId": "core-navigation-tree--default",
+    "url": "?path=/story/core-navigation-tree--default"
+  },
+  "preview-trigger": {
+    "sourcePath": "src/design-system/stories/preview-trigger.stories.tsx",
+    "storyId": "core-preview-trigger--default",
+    "url": "?path=/story/core-preview-trigger--default"
+  },
+  "group": {
+    "sourcePath": "src/design-system/stories/group.stories.tsx",
+    "storyId": "core-group--default",
+    "url": "?path=/story/core-group--default"
+  },
+  "virtualizer": {
+    "sourcePath": "src/design-system/stories/virtualizer.stories.tsx",
+    "storyId": "core-virtualizer--default",
+    "url": "?path=/story/core-virtualizer--default"
+  },
+  "icon": {
+    "sourcePath": "src/design-system/stories/icon.stories.tsx",
+    "storyId": "core-icon--sm",
+    "url": "?path=/story/core-icon--sm"
+  },
+  "time-picker": {
+    "sourcePath": "src/design-system/stories/time-picker.stories.tsx",
+    "storyId": "core-time-picker--default",
+    "url": "?path=/story/core-time-picker--default"
+  },
+  "chain-of-thought": {
+    "sourcePath": "src/design-system/stories/ai-chain-of-thought.stories.tsx",
+    "storyId": "ai-chain-of-thought--default",
+    "url": "?path=/story/ai-chain-of-thought--default"
+  },
+  "chat-attachment": {
+    "sourcePath": "src/design-system/stories/ai-chat-attachment.stories.tsx",
+    "storyId": "ai-chat-attachment--default",
+    "url": "?path=/story/ai-chat-attachment--default"
+  },
+  "chat-conversation": {
+    "sourcePath": "src/design-system/stories/ai-chat-conversation.stories.tsx",
+    "storyId": "ai-chat-conversation--default",
+    "url": "?path=/story/ai-chat-conversation--default"
+  },
+  "chat-list-view": {
+    "sourcePath": "src/design-system/stories/ai-chat-list-view.stories.tsx",
+    "storyId": "ai-chat-list-view--default",
+    "url": "?path=/story/ai-chat-list-view--default"
+  },
+  "chat-loader": {
+    "sourcePath": "src/design-system/stories/ai-chat-loader.stories.tsx",
+    "storyId": "ai-chat-loader--default",
+    "url": "?path=/story/ai-chat-loader--default"
+  },
+  "chat-message": {
+    "sourcePath": "src/design-system/stories/ai-chat-message.stories.tsx",
+    "storyId": "ai-chat-message--default",
+    "url": "?path=/story/ai-chat-message--default"
+  },
+  "chat-message-actions": {
+    "sourcePath": "src/design-system/stories/ai-chat-message-actions.stories.tsx",
+    "storyId": "ai-chat-message-actions--default",
+    "url": "?path=/story/ai-chat-message-actions--default"
+  },
+  "chat-source": {
+    "sourcePath": "src/design-system/stories/ai-chat-source.stories.tsx",
+    "storyId": "ai-chat-source--default",
+    "url": "?path=/story/ai-chat-source--default"
+  },
+  "chat-tool": {
+    "sourcePath": "src/design-system/stories/ai-chat-tool.stories.tsx",
+    "storyId": "ai-chat-tool--default",
+    "url": "?path=/story/ai-chat-tool--default"
+  },
+  "code-block": {
+    "sourcePath": "src/design-system/stories/ai-code-block.stories.tsx",
+    "storyId": "ai-code-block--default",
+    "url": "?path=/story/ai-code-block--default"
+  },
+  "markdown": {
+    "sourcePath": "src/design-system/stories/ai-markdown.stories.tsx",
+    "storyId": "ai-markdown--default",
+    "url": "?path=/story/ai-markdown--default"
+  },
+  "prompt-input": {
+    "sourcePath": "src/design-system/stories/ai-prompt-input.stories.tsx",
+    "storyId": "ai-prompt-input--default",
+    "url": "?path=/story/ai-prompt-input--default"
+  },
+  "prompt-suggestion": {
+    "sourcePath": "src/design-system/stories/ai-prompt-suggestion.stories.tsx",
+    "storyId": "ai-prompt-suggestion--default",
+    "url": "?path=/story/ai-prompt-suggestion--default"
+  },
+  "text-shimmer": {
+    "sourcePath": "src/design-system/stories/ai-text-shimmer.stories.tsx",
+    "storyId": "ai-text-shimmer--default",
+    "url": "?path=/story/ai-text-shimmer--default"
+  },
+  "tree-select": {
+    "sourcePath": "src/design-system/stories/tree-select.stories.tsx",
+    "storyId": "core-tree-select--default",
+    "url": "?path=/story/core-tree-select--default"
+  },
+  "transfer": {
+    "sourcePath": "src/design-system/stories/transfer.stories.tsx",
+    "storyId": "core-transfer--default",
+    "url": "?path=/story/core-transfer--default"
+  },
+  "notification": {
+    "sourcePath": "src/design-system/stories/notification.stories.tsx",
+    "storyId": "core-notification--default",
+    "url": "?path=/story/core-notification--default"
+  },
+  "timeline": {
+    "sourcePath": "src/design-system/stories/timeline.stories.tsx",
+    "storyId": "core-timeline--default",
+    "url": "?path=/story/core-timeline--default"
+  },
+  "statistic": {
+    "sourcePath": "src/design-system/stories/statistic.stories.tsx",
+    "storyId": "core-statistic--default",
+    "url": "?path=/story/core-statistic--default"
+  },
+  "avatar-group": {
+    "sourcePath": "src/design-system/stories/avatar-group.stories.tsx",
+    "storyId": "core-avatar-group--default",
+    "url": "?path=/story/core-avatar-group--default"
+  },
+  "typography": {
+    "sourcePath": "src/design-system/stories/typography.stories.tsx",
+    "storyId": "core-typography--default",
+    "url": "?path=/story/core-typography--default"
+  },
+  "qr-code": {
+    "sourcePath": "src/design-system/stories/qr-code.stories.tsx",
+    "storyId": "core-qr-code--default",
+    "url": "?path=/story/core-qr-code--default"
+  },
+  "watermark": {
+    "sourcePath": "src/design-system/stories/watermark.stories.tsx",
+    "storyId": "core-watermark--default",
+    "url": "?path=/story/core-watermark--default"
+  },
+  "image": {
+    "sourcePath": "src/design-system/stories/image.stories.tsx",
+    "storyId": "core-image--default",
+    "url": "?path=/story/core-image--default"
+  },
+  "affix": {
+    "sourcePath": "src/design-system/stories/affix.stories.tsx",
+    "storyId": "core-affix--default",
+    "url": "?path=/story/core-affix--default"
+  },
+  "anchor": {
+    "sourcePath": "src/design-system/stories/anchor.stories.tsx",
+    "storyId": "core-anchor--default",
+    "url": "?path=/story/core-anchor--default"
+  },
+  "back-top": {
+    "sourcePath": "src/design-system/stories/back-top.stories.tsx",
+    "storyId": "core-back-top--default",
+    "url": "?path=/story/core-back-top--default"
+  },
+  "range-input": {
+    "sourcePath": "src/design-system/stories/range-input.stories.tsx",
+    "storyId": "core-range-input--default",
+    "url": "?path=/story/core-range-input--default"
+  },
+  "comment": {
+    "sourcePath": "src/design-system/stories/comment.stories.tsx",
+    "storyId": "core-comment--default",
+    "url": "?path=/story/core-comment--default"
+  },
+  "rate": {
+    "sourcePath": "src/design-system/stories/rate.stories.tsx",
+    "storyId": "core-rate--default",
+    "url": "?path=/story/core-rate--default"
+  },
+  "swiper": {
+    "sourcePath": "src/design-system/stories/swiper.stories.tsx",
+    "storyId": "core-swiper--default",
+    "url": "?path=/story/core-swiper--default"
+  },
+  "guide": {
+    "sourcePath": "src/design-system/stories/guide.stories.tsx",
+    "storyId": "core-guide--default",
+    "url": "?path=/story/core-guide--default"
+  },
+  "sticky-tool": {
+    "sourcePath": "src/design-system/stories/sticky-tool.stories.tsx",
+    "storyId": "core-sticky-tool--default",
+    "url": "?path=/story/core-sticky-tool--default"
+  },
+  "token-inspector": {
+    "sourcePath": "src/design-system/stories/token-inspector.stories.tsx",
+    "storyId": "core-token-inspector--default",
+    "url": "?path=/story/core-token-inspector--default"
+  },
+  "inheritance-field": {
+    "sourcePath": "src/design-system/stories/inheritance-field.stories.tsx",
+    "storyId": "core-inheritance-field--default",
+    "url": "?path=/story/core-inheritance-field--default"
+  },
+  "scatter-chart": {
+    "sourcePath": "src/design-system/stories/scatter-chart.stories.tsx",
+    "storyId": "core-scatter-chart--default",
+    "url": "?path=/story/core-scatter-chart--default"
+  },
+  "heatmap-chart": {
+    "sourcePath": "src/design-system/stories/heatmap-chart.stories.tsx",
+    "storyId": "core-heatmap-chart--default",
+    "url": "?path=/story/core-heatmap-chart--default"
+  },
+  "funnel-chart": {
+    "sourcePath": "src/design-system/stories/funnel-chart.stories.tsx",
+    "storyId": "core-funnel-chart--default",
+    "url": "?path=/story/core-funnel-chart--default"
+  },
+  "waterfall-chart": {
+    "sourcePath": "src/design-system/stories/waterfall-chart.stories.tsx",
+    "storyId": "core-waterfall-chart--default",
+    "url": "?path=/story/core-waterfall-chart--default"
+  },
+  "box-plot-chart": {
+    "sourcePath": "src/design-system/stories/box-plot-chart.stories.tsx",
+    "storyId": "core-box-plot-chart--default",
+    "url": "?path=/story/core-box-plot-chart--default"
+  },
+  "treemap-chart": {
+    "sourcePath": "src/design-system/stories/treemap-chart.stories.tsx",
+    "storyId": "core-treemap-chart--default",
+    "url": "?path=/story/core-treemap-chart--default"
+  },
+  "bullet-chart": {
+    "sourcePath": "src/design-system/stories/bullet-chart.stories.tsx",
+    "storyId": "core-bullet-chart--default",
+    "url": "?path=/story/core-bullet-chart--default"
+  },
+  "sparkline-chart": {
+    "sourcePath": "src/design-system/stories/sparkline-chart.stories.tsx",
+    "storyId": "core-sparkline-chart--default",
+    "url": "?path=/story/core-sparkline-chart--default"
+  },
+  "mention": {
+    "sourcePath": "src/design-system/stories/mention.stories.tsx",
+    "storyId": "core-mention--default",
+    "url": "?path=/story/core-mention--default"
+  },
+  "result": {
+    "sourcePath": "src/design-system/stories/result.stories.tsx",
+    "storyId": "core-result--default",
+    "url": "?path=/story/core-result--default"
+  },
+  "page-header": {
+    "sourcePath": "src/design-system/stories/page-header.stories.tsx",
+    "storyId": "core-page-header--default",
+    "url": "?path=/story/core-page-header--default"
+  },
+  "command-palette": {
+    "sourcePath": "src/design-system/stories/command-palette.stories.tsx",
+    "storyId": "core-command-palette--default",
+    "url": "?path=/story/core-command-palette--default"
+  },
+  "segmented": {
+    "sourcePath": "src/design-system/stories/segmented.stories.tsx",
+    "storyId": "core-segmented--default",
+    "url": "?path=/story/core-segmented--default"
+  },
+  "rich-text-editor": {
+    "sourcePath": "src/design-system/stories/rich-text-editor.stories.tsx",
+    "storyId": "core-rich-text-editor--default",
+    "url": "?path=/story/core-rich-text-editor--default"
+  },
+  "menubar": {
+    "sourcePath": "src/design-system/stories/menubar.stories.tsx",
+    "storyId": "core-menubar--default",
+    "url": "?path=/story/core-menubar--default"
+  },
+  "aspect-ratio": {
+    "sourcePath": "src/design-system/stories/aspect-ratio.stories.tsx",
+    "storyId": "core-aspect-ratio--default",
+    "url": "?path=/story/core-aspect-ratio--default"
+  },
+  "multi-select": {
+    "sourcePath": "src/design-system/stories/multi-select.stories.tsx",
+    "storyId": "core-multi-select--default",
+    "url": "?path=/story/core-multi-select--default"
+  },
+  "split-button": {
+    "sourcePath": "src/design-system/stories/split-button.stories.tsx",
+    "storyId": "core-split-button--default",
+    "url": "?path=/story/core-split-button--default"
+  },
+  "context-menu": {
+    "sourcePath": "src/design-system/stories/context-menu.stories.tsx",
+    "storyId": "core-context-menu--default",
+    "url": "?path=/story/core-context-menu--default"
+  },
+  "copy-button": {
+    "sourcePath": "src/design-system/stories/copy-button.stories.tsx",
+    "storyId": "core-copy-button--default",
+    "url": "?path=/story/core-copy-button--default"
+  },
+  "fieldset": {
+    "sourcePath": "src/design-system/stories/fieldset.stories.tsx",
+    "storyId": "core-fieldset--default",
+    "url": "?path=/story/core-fieldset--default"
+  },
+  "visually-hidden": {
+    "sourcePath": "src/design-system/stories/visually-hidden.stories.tsx",
+    "storyId": "core-visually-hidden--default",
+    "url": "?path=/story/core-visually-hidden--default"
+  }
+}

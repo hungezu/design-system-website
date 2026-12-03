@@ -1,0 +1,19 @@
+/* Page-role proposal for this isolated upgrade; shared DS type recipes stay unchanged. */
+.app-shell.site-upgrade-candidate[data-page-role='work'] .content :is(.page-header,.a1-page-head,.a3-page-header,.project-detail-header,.component-doc-heading) h1,
+.app-shell.site-upgrade-candidate[data-page-role='work'] .component-index-layout .component-doc-main > header h1 {
+ font-size:24px; line-height:32px; font-weight:650; letter-spacing:0;
+}
+.app-shell.site-upgrade-candidate[data-page-role='landing'] .a1-page-head h1 { font-size:32px; line-height:42px; }
+.site-upgrade-candidate .content :is(.page-header,.a1-page-head,.a3-page-header,.project-detail-header) { gap:var(--spacing-16) var(--spacing-24); margin-block-end:var(--spacing-24); flex-wrap:wrap; }
+.site-upgrade-candidate .content :is(.page-header,.a1-page-head,.a3-page-header,.project-detail-header) > div:first-child { min-inline-size:0; flex:1 1 360px; }
+.site-upgrade-candidate .content :is(.page-header,.a1-page-head,.a3-page-header,.project-detail-header) p { margin-block-start:var(--spacing-8); line-height:22px; }
+.site-upgrade-candidate .component-index-group__heading h2 { font-size:16px; line-height:24px; }
+.site-upgrade-candidate .foundations-page .resource-section-title h2 { font-size:16px; line-height:24px; }
+.site-upgrade-candidate .template-detail-page .a3-scene-toolbar .a3-live-state { font-size:12px; line-height:20px; }
+/* Embedded workflow identity is subordinate to the page task; standalone stays unchanged. */
+.site-upgrade-candidate .template-detail-page .tree-workflow > header h2 { font-size:16px; line-height:24px; }
+.site-upgrade-candidate .template-detail-page .tree-workflow > header { margin-block-end:var(--spacing-16); }
+.site-upgrade-candidate .template-detail-page .a3-list-preview-heading p { margin-block:0; }
+.site-upgrade-candidate .template-detail-page .resource-workflow :is(.example-form-section,.example-detail-summary,.example-detail-related,.example-detail-information) > h3 { font-size:16px; line-height:24px; }
+.site-upgrade-candidate .component-index-heading p { font-size:14px; line-height:22px; }
+.site-upgrade-candidate .foundation-application-key dd { white-space:nowrap; }

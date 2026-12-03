@@ -1,0 +1,6 @@
+body { margin: 0; }
+.preview-header { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; padding: 12px 20px; font: 14px/1.5 system-ui, sans-serif; }
+.preview-header h1 { margin: 0; font-size: 18px; }
+.preview-header nav { display: flex; flex-wrap: wrap; gap: 8px 14px; }
+.preview-header a { color: inherit; text-underline-offset: 0.2em; }
+.preview-header [aria-current="page"] { font-weight: 700; }

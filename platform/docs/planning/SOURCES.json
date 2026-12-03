@@ -1,0 +1,77 @@
+{
+  "adaptation": "Platform-authored five-step adaptation; source references fixed; no upstream code/Skill execution.",
+  "designSource": {
+    "path": "PLANNING.md",
+    "sha256": "5635ebb74ba678b3dac7ed53556a8ff803d819a553aa1aa32d2fdca0d782e462"
+  },
+  "upstream": {
+    "apiRetryAt": "2026-11-11T15:11:10.536Z",
+    "checkedAt": "2026-11-11T15:08:34.781Z",
+    "commit": "c1e0e5492fbb524f5df84d635ecfae7dc438ec45",
+    "files": [
+      {
+        "apiUrl": "https://api.github.com/repos/pbakaus/impeccable/contents/.agents/skills/impeccable/SKILL.md?ref=c1e0e5492fbb524f5df84d635ecfae7dc438ec45",
+        "blobSha": "6999f22462360b6bb49a61f8fd7c8aa89fb20b46",
+        "bytes": 11762,
+        "file": ".agents__skills__impeccable__SKILL.md",
+        "path": ".agents/skills/impeccable/SKILL.md",
+        "sha256": "c6921e830b7a565ebbe9aabe11516d34092062cd7fa2b442f030134857bf86a8",
+        "url": "https://github.com/pbakaus/impeccable/blob/c1e0e5492fbb524f5df84d635ecfae7dc438ec45/.agents/skills/impeccable/SKILL.md"
+      },
+      {
+        "apiUrl": "https://api.github.com/repos/pbakaus/impeccable/contents/.agents/skills/impeccable/reference/shape.md?ref=c1e0e5492fbb524f5df84d635ecfae7dc438ec45",
+        "blobSha": "90a74ae813331cbce8fff6beb498ced77970fadf",
+        "bytes": 3547,
+        "file": ".agents__skills__impeccable__reference__shape.md",
+        "path": ".agents/skills/impeccable/reference/shape.md",
+        "sha256": "a55f016c046cb6a27c55bd7f346375aeb506a755c4fbca19a5f92dbd42309c23",
+        "url": "https://github.com/pbakaus/impeccable/blob/c1e0e5492fbb524f5df84d635ecfae7dc438ec45/.agents/skills/impeccable/reference/shape.md"
+      },
+      {
+        "apiUrl": "https://api.github.com/repos/pbakaus/impeccable/contents/.agents/skills/impeccable/reference/operate.md?ref=c1e0e5492fbb524f5df84d635ecfae7dc438ec45",
+        "blobSha": "524f2c3ae9fa497284e9699f3ca5320cce5d05cf",
+        "bytes": 4145,
+        "file": ".agents__skills__impeccable__reference__operate.md",
+        "path": ".agents/skills/impeccable/reference/operate.md",
+        "sha256": "a9d2203acd45ca33a13d5c68b02b23ed512425ac15f0e8438318ed124b43729d",
+        "url": "https://github.com/pbakaus/impeccable/blob/c1e0e5492fbb524f5df84d635ecfae7dc438ec45/.agents/skills/impeccable/reference/operate.md"
+      },
+      {
+        "apiUrl": "https://api.github.com/repos/pbakaus/impeccable/contents/.agents/skills/impeccable/reference/layout.md?ref=c1e0e5492fbb524f5df84d635ecfae7dc438ec45",
+        "blobSha": "aa547c742fc373bc459bdbb7977683441aa48ec0",
+        "bytes": 5161,
+        "file": ".agents__skills__impeccable__reference__layout.md",
+        "path": ".agents/skills/impeccable/reference/layout.md",
+        "sha256": "0bc7d7971b3edf2acd0580e847458dc6d84129d90715b452799ace3bed815c7c",
+        "url": "https://github.com/pbakaus/impeccable/blob/c1e0e5492fbb524f5df84d635ecfae7dc438ec45/.agents/skills/impeccable/reference/layout.md"
+      },
+      {
+        "apiUrl": "https://api.github.com/repos/pbakaus/impeccable/contents/LICENSE?ref=c1e0e5492fbb524f5df84d635ecfae7dc438ec45",
+        "blobSha": "bb3f6d23b1f8025514a62a12b51b47d73e3c9aa9",
+        "bytes": 10766,
+        "file": "LICENSE",
+        "path": "LICENSE",
+        "sha256": "02bb8c3b4e70190e3986c0404ad2fd8d639b4f534252d82379cc1b502b6d1812",
+        "url": "https://github.com/pbakaus/impeccable/blob/c1e0e5492fbb524f5df84d635ecfae7dc438ec45/LICENSE"
+      },
+      {
+        "apiUrl": "https://api.github.com/repos/pbakaus/impeccable/contents/NOTICE.md?ref=c1e0e5492fbb524f5df84d635ecfae7dc438ec45",
+        "blobSha": "0468271c904ae334cfaf27da6f8df3d5f419a1f0",
+        "bytes": 503,
+        "file": "NOTICE.md",
+        "path": "NOTICE.md",
+        "sha256": "c60a093c2845fd9fb82f9c6f742ece31f379f8190b535309d32d66c45ccffdcb",
+        "url": "https://github.com/pbakaus/impeccable/blob/c1e0e5492fbb524f5df84d635ecfae7dc438ec45/NOTICE.md"
+      }
+    ],
+    "mode": "read-only text verification; never installed or executed",
+    "noticeCheck": {
+      "paths": [
+        "NOTICE.md"
+      ],
+      "status": "tree-checked",
+      "treeSha": "c1e0e5492fbb524f5df84d635ecfae7dc438ec45"
+    },
+    "repository": "https://github.com/pbakaus/impeccable"
+  }
+}

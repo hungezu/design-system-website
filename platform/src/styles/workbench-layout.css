@@ -1,0 +1,125 @@
+/* UI-V2: platform layout owners only. DS/Chart/Portal recipes stay in their scopes. */
+.workspace-ui-v2 { --ui-gutter:40px; --ui-page-top:40px; --ui-section-gap:32px; --ui-field-gap:24px; --ui-label-control-gap:8px; --ui-help-gap:4px; --ui-action-gap:24px; }
+.workspace-ui-v2 .page,
+.workspace-ui-v2 .component-doc-layout:not(.component-index-layout) { width:min(1280px,calc(100% - 2 * var(--ui-gutter))); max-width:none; margin-inline:auto; padding:var(--ui-page-top) 0 48px; }
+/* Only these non-interactive route headings receive programmatic task focus. */
+.workspace-ui-v2 .content h1[data-a1-title][tabindex="-1"]:not([role]):focus { outline:none; }
+.workspace-ui-v2 :is(.page-header,.a1-page-head,.a3-page-header) { margin:0 0 24px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px 24px; }
+.workspace-ui-v2 :is(.page-header,.a1-page-head,.a3-page-header) > div:first-child { min-width:0; }
+.workspace-ui-v2 :is(.page-header,.a1-page-head,.a3-page-header,.project-detail-header) h1 { margin:0; font-size:32px; line-height:42px; font-weight:650; letter-spacing:0; }
+.workspace-ui-v2 .a1-home .a1-page-head h1 { font-size:40px; line-height:52px; font-weight:700; }
+.workspace-ui-v2 :is(.page-header,.a1-page-head,.a3-page-header) p { margin:8px 0 0; max-width:72ch; font-size:14px; line-height:22px; }
+.workspace-ui-v2 .page-header__actions { padding:0; display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
+.workspace-ui-v2 .page > :is(section,details,.a1-notice,.a1-range,.resource-type-navigation,.a3-context,.a3-project-compare,.a3-workbench,.project-detail-grid,.release-list,.foundation-controls) { margin-block:0 24px; }
+.workspace-ui-v2 .page > .back-link { margin:0 0 16px; }
+.workspace-ui-v2 .page > :is(p.task-source-note,p.resource-layer-note) { margin:0 0 16px; }
+.workspace-ui-v2 :is(.a1-task-grid,.sync02-task-grid) { gap:24px; margin:0; }
+.workspace-ui-v2 :is(.a1-task-card,.sync02-task-card) { padding:24px; min-height:0; box-shadow:none; border-radius:12px; }
+.workspace-ui-v2 :is(.a1-task-card,.sync02-task-card) :is(h2,h3) { margin:0 0 8px; line-height:28px; }
+.workspace-ui-v2 .a1-home .a1-task-thumbnail { aspect-ratio:2.5; margin-bottom:16px; }
+.workspace-ui-v2 .a1-home .a1-task-card h3 { margin:0 0 8px; font-size:20px; line-height:28px; font-weight:650; }
+.workspace-ui-v2 .a1-home .a1-task-card > p { font-size:14px; line-height:22px; }
+.workspace-ui-v2 .a1-home .a1-task-card > p.a1-muted { font-size:13px; line-height:22px; }
+.workspace-ui-v2 .a1-home .a1-task-card .a1-actions { padding-top:16px; }
+.workspace-ui-v2 .a1-home .a1-card-extra a { display:inline-flex; align-items:center; min-height:28px; text-decoration:underline; text-underline-offset:3px; }
+.workspace-ui-v2 .a1-home .a1-range { padding:16px 20px; border:1px solid var(--app-border-default); border-radius:var(--radius-container); background:var(--app-surface-secondary); }
+.workspace-ui-v2 .a1-first-help { margin-block:0 32px; }
+.workspace-ui-v2 .sync02-scope { margin-block:0 24px; }
+.workspace-ui-v2 :is(.a1-section-title,.resource-section-title h2) { margin:0 0 16px; font-size:20px; line-height:28px; }
+.workspace-ui-v2 :is(.a1-task-card,.sync02-task-card) :is(.a1-actions,.sync02-task-main) { margin-top:auto; }
+.workspace-ui-v2 :is(.search-form,.foundation-controls,.access-section-head,.resource-toolbar) { gap:16px; align-items:end; margin-bottom:24px; }
+.workspace-ui-v2 :is(.resource-section-title,.access-section-head) { display:flex; justify-content:space-between; flex-wrap:wrap; gap:16px; }
+.workspace-ui-v2 :is(.project-list,.search-results,.release-list,.access-table-scroll,.foundation-sections,.icon-explorer) { min-width:0; max-width:100%; }
+.workspace-ui-v2 :is(.access-form,.access-create-project) { gap:var(--ui-field-gap); }
+.workspace-ui-v2 .access-create-project { max-width:800px; column-gap:24px; }
+.workspace-ui-v2 .access-invite { max-width:800px; column-gap:24px; }
+.example-form-column { box-sizing:border-box; width:100%; max-width:560px; min-width:0; }
+.example-form-column--complex { max-width:800px; }
+.example-form-column .owned-textfield > .ds-input__label { margin-bottom:4px; }
+.example-form-column > .example-actions { justify-content:flex-end; gap:12px; margin:0; }
+.workspace-ui-v2 :is(.access-share,.member-invite-uncertain,.member-read-recovery) { padding:24px; box-shadow:none; }
+.workspace-ui-v2 :is(.route-state,.component-read-state,.a1-recovery) { min-height:0; text-align:left; }
+.workspace-ui-v2 :is(.route-state,.component-read-state,.a1-recovery) > :is(p,.a1-notice) { max-width:720px; }
+.workspace-ui-v2 .route-state { justify-items:start; align-content:start; gap:0; }
+.workspace-ui-v2 .route-state > h1 { margin:0; font-size:32px; line-height:42px; font-weight:650; }
+.workspace-ui-v2 .route-state > p { margin:0; }
+.workspace-ui-v2 .route-state > h1 + p { margin-top:8px; }
+.workspace-ui-v2 .route-state > :is(a,button) { margin-top:16px; }
+.workspace-ui-v2 .a1-recovery .a1-actions { margin-top:16px; }
+.workspace-ui-v2 :is(.releases-page .release-task-overview,.project-detail-aside > section) { box-shadow:none; padding:24px; }
+.workspace-ui-v2 .project-detail-grid { gap:24px; }
+.workspace-ui-v2 :is(.project-detail-main,.project-detail-aside) { gap:24px; }
+.workspace-ui-v2 .developer-details { box-shadow:none; }
+.workspace-ui-v2 :is(.pattern-detail-header,.asset-detail-header) { margin:0 0 24px; gap:24px; align-items:center; }
+.workspace-ui-v2 :is(.pattern-detail-header,.asset-detail-header) h1 { margin:0 0 8px; font-size:32px; line-height:42px; font-weight:650; }
+.workspace-ui-v2 :is(.pattern-detail-header,.asset-detail-header) p { max-width:72ch; margin:0; line-height:22px; }
+.workspace-ui-v2 .pattern-composition { font-size:12px; line-height:20px; }
+.workspace-ui-v2 .pattern-example-block { padding:32px; background:var(--app-surface-primary); border:1px solid var(--app-border-default); border-radius:var(--radius-container); }
+.workspace-ui-v2 .pattern-example-block > h2 { margin:0 0 8px; font-size:16px; line-height:24px; }
+.workspace-ui-v2 .pattern-detail-grid { gap:24px; }
+.workspace-ui-v2 .resource-task-references { padding:24px 0 0; border-width:1px 0 0; border-radius:0; background:transparent; }
+.workspace-ui-v2 .resource-task-references h2 { font-size:20px; line-height:28px; }
+/* A task owns one main example; layout/state controls are compact rows. */
+.workspace-ui-v2 .a3-workbench { display:block; }
+.workspace-ui-v2 .a3-controls { display:flex; flex-wrap:wrap; align-items:start; gap:16px 24px; padding:0 0 24px; margin:0; border:0; background:transparent; box-shadow:none; }
+.workspace-ui-v2 .a3-controls > h2 { flex-basis:100%; margin:0; font-size:16px; line-height:24px; }
+.workspace-ui-v2 .a3-controls > section { min-width:0; margin:0; }
+.workspace-ui-v2 .a3-controls h3 { margin:0 0 8px; }
+.workspace-ui-v2 .a3-option-grid { display:flex; flex-wrap:wrap; align-items:start; gap:8px; }
+.workspace-ui-v2 .a3-option { max-width:240px; }
+.workspace-ui-v2 .a3-preview-column { border:1px solid var(--app-border-default); border-radius:var(--radius-container); box-shadow:none; overflow:hidden; }
+.workspace-ui-v2 .a3-preview-column > header { padding:24px 24px 0; border:0; }
+.workspace-ui-v2 .a3-preview-column > header h2 { font-size:16px; line-height:24px; }
+.workspace-ui-v2 .a3-preview-column > header p { margin:8px 0 0; }
+.workspace-ui-v2 .a3-preview.template-preview-shell { padding:24px; margin:0; border:0; box-shadow:none; }
+.workspace-ui-v2 .a3-project-compare { padding:16px 0; border-width:1px 0; border-radius:0; }
+.workspace-ui-v2 .theme-editor-layout { grid-template-columns:minmax(0,1fr) 320px; gap:24px; }
+.workspace-ui-v2 .theme-config-panel,.workspace-ui-v2 .theme-live-panel { padding:24px; min-width:0; box-shadow:none; }
+.workspace-ui-v2 .theme-live-panel { top:calc(var(--project-sticky-height,64px) + 24px); }
+.workspace-ui-v2 .theme-a4-savebar { margin-bottom:24px; }
+.workspace-ui-v2 .theme-saved-next { margin:0 0 24px; padding:24px; box-shadow:none; }
+/* Documentation gets one left navigation; the old TOC is an in-content disclosure. */
+.workspace-ui-v2 .component-doc-layout:not(.component-index-layout) { grid-template-columns:222px minmax(0,1fr); grid-template-areas:"nav main"; gap:24px; }
+.workspace-ui-v2 .component-doc-layout--detail:not(.component-index-layout) { grid-template-areas:"nav heading" "nav main"; }
+.workspace-ui-v2 .component-doc-layout--state:not(.component-index-layout) { grid-template-columns:minmax(0,1fr); grid-template-areas:"main"; }
+.workspace-ui-v2 .component-doc-layout:not(.component-index-layout) > .component-doc-heading { grid-area:heading; margin:0; padding:0; }
+.workspace-ui-v2 .component-doc-layout:not(.component-index-layout) > .component-doc-nav { position:sticky; inset:auto; top:calc(var(--project-sticky-height,64px) + var(--ui-page-top)); width:auto; max-height:calc(100vh - var(--project-sticky-height,64px) - var(--ui-page-top) - 24px); align-self:start; padding:0 16px 0 0; border-right:1px solid var(--app-border-default); }
+.workspace-ui-v2 .component-doc-layout:not(.component-index-layout) .component-doc-main { padding:0; gap:24px; }
+.workspace-ui-v2 .component-doc-layout:not(.component-index-layout) .component-doc-main > section { margin-block:0 24px; scroll-margin-top:calc(var(--project-sticky-height,64px) + 24px); }
+.workspace-ui-v2 .component-doc-layout--detail:not(.component-index-layout) .component-doc-main > section { margin:0; padding:0; box-shadow:none; border:0; border-radius:0; background:transparent; }
+.workspace-ui-v2 .component-doc-layout--detail:not(.component-index-layout) .component-doc-main > .component-example { border:1px solid var(--app-border-default); border-radius:var(--radius-container); background:var(--app-surface-primary); }
+.workspace-ui-v2 .component-doc-heading { padding:0 0 24px; }
+.workspace-ui-v2 .component-doc-heading h1 { margin:0; font-size:32px; line-height:42px; font-weight:650; }
+.workspace-ui-v2 .component-doc-heading p { margin:8px 0 0; max-width:72ch; }
+.workspace-ui-v2 .component-doc-toc { display:block; position:static; inset:auto; width:fit-content; max-width:100%; max-height:none; margin:16px 0 0; padding:6px 12px; background:var(--app-surface-secondary); border:1px solid var(--app-border-default); border-radius:var(--radius-control); }
+.workspace-ui-v2 .component-doc-toc[open] { width:100%; padding:10px 14px 12px; }
+.workspace-ui-v2 .component-doc-toc summary { display:inline-flex; align-items:center; gap:8px; margin:0; cursor:pointer; font-size:12px; line-height:20px; }
+.workspace-ui-v2 .component-doc-toc nav { display:flex; flex-wrap:wrap; gap:8px 16px; padding:10px 0 0; margin-top:8px; border:0; border-top:1px solid var(--app-border-default); }
+.workspace-ui-v2 .component-doc-toc a { padding:0; }
+.workspace-ui-v2 .component-doc-group > div { gap:24px; }
+.workspace-ui-v2 .component-doc-layout:not(.component-index-layout) .component-doc-main :is(.component-purpose > p,.component-text,.component-usage-copy) { max-width:72ch; }
+/* Auth is a distinct task column, including read/error/expiry states. */
+.auth-page { align-items:start; padding:64px 24px 48px; }
+.auth-page .auth-panel { width:min(100%,480px); padding:24px; box-shadow:none; }
+@media (min-width:901px) and (max-width:1279px) {
+  .workspace-ui-v2 { --ui-gutter:24px; --ui-page-top:32px; }
+  .workspace-ui-v2 .component-doc-layout:not(.component-index-layout) { grid-template-columns:168px minmax(0,1fr); gap:16px; }
+  .workspace-ui-v2 .component-doc-layout--state:not(.component-index-layout) { grid-template-columns:minmax(0,1fr); }
+  .workspace-ui-v2 .theme-editor-layout { grid-template-columns:288px minmax(0,1fr); gap:16px; }
+  .workspace-ui-v2 :is(.a1-task-grid,.sync02-task-grid) { gap:16px; }
+  .auth-page { padding-top:48px; }
+}
+.task-content-navigation { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:0 0 24px; padding:16px 0; border-block:1px solid var(--app-border-default); font-size:13px; line-height:22px; }
+.task-content-navigation strong { margin-right:8px; }
+
+.workspace-ui-v2 .app-select__trigger { height:32px; }
+@media(max-width:1000px) {
+  .workspace-ui-v2 .component-doc-layout:not(.component-index-layout) { grid-template-columns:minmax(0,1fr); grid-template-areas:"main"; }
+  .workspace-ui-v2 .component-doc-layout--detail:not(.component-index-layout) { grid-template-areas:"heading" "main"; }
+  .workspace-ui-v2 .component-doc-layout:not(.component-index-layout) > .component-doc-nav { display:none; }
+}
+@media(max-width:900px) {
+  .workspace-ui-v2 { --ui-gutter:24px; --ui-page-top:24px; }
+  .workspace-ui-v2 .theme-editor-layout { grid-template-columns:minmax(0,1fr); }
+  .task-directory-grid { grid-template-columns:minmax(0,1fr); }
+}

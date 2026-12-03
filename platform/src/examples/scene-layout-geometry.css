@@ -1,0 +1,41 @@
+.scene-layout-geometry{box-sizing:border-box;min-width:0;width:100%;margin-inline:auto;padding:var(--scene-content-inset,var(--spacing-16,16px))}
+.scene-layout-geometry>:is(.resource-workflow,.dashboard-workflow,.ai-chat-workflow){max-inline-size:100%;padding:0}
+.scene-workspace:has(>.scene-layout-geometry),.workspace-ui-v2 .a3-page .a3-preview.template-preview-shell.scene-workspace:has(>.scene-layout-geometry){padding:0}
+.project-scene-frame__content:has(.scene-layout-geometry){padding:0}
+.scene-workspace[data-scene='template-form']>.scene-layout-geometry{max-inline-size:560px}.scene-workspace[data-scene='template-form']>.scene-layout-geometry:has(.example-resource-editor--grouped){max-inline-size:680px}.scene-workspace[data-scene='template-detail']>.scene-layout-geometry{max-inline-size:none;margin-inline:0}
+.scene-workspace>.scene-layout-geometry>:is(.resource-workflow,.dashboard-workflow,.ai-chat-workflow,.tree-resource-workflow){padding:0}
+.scene-workspace[data-scene='template-ai-chat']>.scene-layout-geometry{height:100%;min-height:0}.scene-workspace[data-scene='template-ai-chat']>.scene-layout-geometry>.ai-chat-workflow{height:100%;min-height:0;display:grid;grid-template-rows:minmax(0,1fr)}
+.resource-workflow[data-view='list'][data-structure='left']{display:grid;grid-template-columns:var(--scene-side-width,224px) minmax(0,1fr);column-gap:var(--scene-column-gap,24px);align-items:start}
+.resource-workflow[data-view='list'][data-structure='left']>*{grid-column:2;min-width:0}
+.resource-workflow[data-view='list'][data-structure='left']>header,.resource-workflow[data-view='list'][data-structure='left']>[role='status']{grid-column:1/-1}
+.resource-workflow[data-view='list'][data-structure='left']>.example-filters{grid-column:1;grid-row:2;display:flex;flex-direction:column;align-items:stretch;align-self:start;gap:16px;margin:0;min-width:0;height:auto}
+.resource-workflow[data-view='list'][data-structure='left']>.example-filters>:is(.owned-textfield,.owned-select,.example-filter-actions){flex:none;width:100%;min-width:0}
+.a3-layout-choice{display:flex;align-items:center;gap:8px;margin-block:12px}
+.a3-demo-group{display:grid;gap:12px;min-width:0;border:0;margin:0;padding:0}.a3-demo-group legend{padding:0;margin:0 0 12px;font-size:14px;line-height:22px;font-weight:600}.a3-demo-group+.a3-demo-group{border-top:1px solid var(--border-default);padding-top:16px;margin-top:16px}.a3-demo-group--business:not(:has(input,button,[role='combobox'])){display:none}.a3-demo-group .owned-checkbox{display:flex;width:100%;margin:0;align-items:center}
+.resource-workflow[data-structure='split']>.example-detail-body{display:grid;grid-template-columns:minmax(0,var(--scene-main-ratio,66fr)) minmax(0,var(--scene-aside-ratio,34fr));gap:var(--scene-column-gap,24px);align-items:start}
+.example-detail-body>*{min-width:0}.example-form-section[hidden]{display:none}
+.scene-layout-geometry .tree-master-grid{grid-template-columns:var(--scene-side-width,240px) minmax(0,1fr);gap:var(--scene-column-gap,24px)}
+.ai-chat-workflow[data-structure='inline']{display:grid;grid-template-columns:minmax(0,1fr) var(--scene-side-width,320px);gap:var(--scene-column-gap,24px);min-width:0}
+.ai-chat-workflow__business{min-width:0;min-height:0;overflow:auto}.ai-chat-workflow__business[hidden],.ai-chat-workflow__layout[hidden]{display:none}
+.ai-chat-workflow__business-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}.ai-chat-workflow__business-heading h3{margin:0}
+.ai-chat-workflow[data-structure='inline'] .ai-chat-workflow__layout{grid-template-columns:minmax(0,1fr);min-width:0}.scene-layout-geometry .ai-chat-workflow[data-structure='inline'] .ai-chat-workflow__history{display:none}
+.ai-chat-workflow[data-structure='inline'][data-assistant-open='false']{grid-template-columns:minmax(0,1fr)}
+.ai-chat-workflow__header p{font-size:12px;color:var(--text-secondary);margin:4px 0 0}
+.scene-layout-geometry[data-structure='left'] .project-layout-preview__panel{display:grid;grid-template-columns:var(--scene-side-width,224px) minmax(0,1fr);gap:var(--scene-column-gap,16px);align-content:start}
+.scene-layout-geometry[data-structure='left'] .project-layout-preview__panel>*{grid-column:2;min-width:0}
+.scene-layout-geometry[data-structure='left'] .project-layout-preview__panel>h3{grid-column:1/-1}
+.scene-layout-geometry[data-structure='left'] .project-layout-preview__filters{grid-column:1;grid-row:2/span 4;display:flex;flex-direction:column;align-items:stretch;align-self:start;position:sticky;top:0}
+.scene-layout-geometry[data-structure='left'] .project-layout-preview__filters>:is(.owned-textfield,.owned-select){flex:none;width:100%}
+@media(max-width:760px){.resource-workflow[data-view='list'][data-structure='left'],.resource-workflow[data-structure='split']>.example-detail-body,.scene-layout-geometry .tree-master-grid{grid-template-columns:minmax(0,1fr)}.resource-workflow[data-view='list'][data-structure='left']>*{grid-column:1}.resource-workflow[data-view='list'][data-structure='left']>.example-filters{grid-row:auto;grid-column:1}}
+
+/* A default detail has one bounded business surface. Explicit saved page widths remain inline. */
+.scene-workspace[data-scene='template-detail'] > .scene-layout-geometry { max-inline-size:960px; margin-inline:auto; padding:var(--scene-content-inset,32px); background:var(--surface-primary); border:1px solid var(--border-default); border-radius:var(--radius-container); }
+.scene-workspace[data-scene='template-detail'] > .scene-layout-geometry:has(.resource-workflow[data-structure='split']) { max-inline-size:1120px; }
+@media(max-width:1100px) { .scene-workspace[data-scene='template-detail'] > .scene-layout-geometry { padding:var(--scene-content-inset,24px); } }
+
+/* Resource-list page padding belongs to the business section; frame gutter stays outside. */
+.scene-layout-geometry[data-padding-target='business'] > .resource-workflow[data-view='list'] { padding:var(--scene-business-padding,var(--spacing-16,16px)); }
+.scene-layout-geometry[data-padding-target='business'] > .resource-workflow[data-view='list'] > .example-list-results > .example-table { margin-block-end:0; }
+.scene-layout-geometry[data-padding-target='business'] > .resource-workflow[data-view='list'] > [role='status']:empty { position:absolute; inline-size:1px; block-size:1px; margin:0; padding:0; overflow:hidden; clip-path:inset(50%); }
+
+.example-list-results { min-inline-size:0; }

@@ -1,0 +1,12 @@
+.scene-compose { margin-block: var(--spacing-16); background:var(--surface-primary); color:var(--text-primary); border:1px solid var(--border-default); border-radius:var(--radius-container); }
+.scene-compose > summary { padding:var(--spacing-16); font-weight:600; scroll-margin-block-start:calc(var(--platform-header-height, 80px) + var(--spacing-16)); }
+.scene-compose summary { cursor:pointer; overflow-wrap:anywhere; }
+.scene-compose__body { display:grid; gap:var(--spacing-16); padding:0 var(--spacing-16) var(--spacing-16); min-width:0; }
+.scene-compose__example { width:100%; max-width:58rem; min-width:0; overflow-wrap:anywhere; }
+.scene-compose__docs { display:grid; gap:var(--spacing-12); border-top:1px solid var(--border-default); padding-top:var(--spacing-12); min-inline-size:0; }
+.scene-compose__docs nav { display:flex; flex-wrap:wrap; gap:var(--spacing-8) var(--spacing-16); }
+.scene-compose__docs a { color:var(--text-primary); text-decoration:underline; text-underline-offset:.16em; }
+.scene-compose__docs pre { max-inline-size:100%; overflow:auto; }
+.component-scene-links { display:flex; flex-wrap:wrap; align-items:baseline; gap:var(--spacing-8) var(--spacing-16); margin-block-start:var(--spacing-16); }
+.component-scene-links a { color:var(--text-primary); text-decoration:underline; text-underline-offset:.16em; }
+

@@ -1,0 +1,164 @@
+{
+  "nodes": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "id": "policy",
+              "label": "政策资料"
+            },
+            {
+              "id": "research",
+              "label": "研究资料"
+            },
+            {
+              "id": "empty",
+              "label": "待整理资料"
+            }
+          ],
+          "id": "data",
+          "label": "资料"
+        },
+        {
+          "id": "apps",
+          "label": "业务应用"
+        },
+        {
+          "id": "config",
+          "label": "配置项"
+        }
+      ],
+      "id": "root",
+      "label": "全部资源"
+    }
+  ],
+  "resources": [
+    {
+      "id": "res-001",
+      "name": "政策数据库",
+      "type": "数据资源",
+      "owner": "内容运营",
+      "description": "政策资料索引",
+      "createdAt": "2026-10-14T09:00:00Z",
+      "categoryId": "policy"
+    },
+    {
+      "id": "res-002",
+      "name": "专家信息库",
+      "type": "业务应用",
+      "owner": "研究中心",
+      "description": "专家信息维护",
+      "createdAt": "2026-10-13T09:00:00Z",
+      "categoryId": "apps"
+    },
+    {
+      "id": "res-003",
+      "name": "专题配置",
+      "type": "配置项",
+      "owner": "内容运营",
+      "description": "专题展示配置",
+      "createdAt": "2026-10-12T09:00:00Z",
+      "categoryId": "config"
+    },
+    {
+      "id": "res-004",
+      "name": "历史映射",
+      "type": "配置项",
+      "owner": "",
+      "description": "保留历史关联",
+      "createdAt": "2026-10-11T09:00:00Z",
+      "categoryId": "config"
+    },
+    {
+      "id": "res-005",
+      "name": "产业报告索引",
+      "type": "数据资源",
+      "owner": "研究中心",
+      "description": "报告检索入口",
+      "createdAt": "2026-10-10T09:00:00Z",
+      "categoryId": "research"
+    },
+    {
+      "id": "res-006",
+      "name": "资源审核台",
+      "type": "业务应用",
+      "owner": "内容运营",
+      "description": "资源质量核对",
+      "createdAt": "2026-10-09T09:00:00Z",
+      "categoryId": "apps"
+    },
+    {
+      "id": "res-007",
+      "name": "区域目录",
+      "type": "数据资源",
+      "owner": "数据管理",
+      "description": "区域资料目录",
+      "createdAt": "2026-10-08T09:00:00Z",
+      "categoryId": "research"
+    },
+    {
+      "id": "res-008",
+      "name": "展示字段配置",
+      "type": "配置项",
+      "owner": "数据管理",
+      "description": "列表展示字段",
+      "createdAt": "2026-10-07T09:00:00Z",
+      "categoryId": "config"
+    },
+    {
+      "id": "res-009",
+      "name": "研究工作台",
+      "type": "业务应用",
+      "owner": "研究中心",
+      "description": "研究资料整理",
+      "createdAt": "2026-10-06T09:00:00Z",
+      "categoryId": "apps"
+    },
+    {
+      "id": "res-010",
+      "name": "公开资料库",
+      "type": "数据资源",
+      "owner": "",
+      "description": "",
+      "createdAt": "2026-10-05T09:00:00Z",
+      "categoryId": "policy"
+    },
+    {
+      "id": "res-011",
+      "name": "目录排序配置",
+      "type": "配置项",
+      "owner": "内容运营",
+      "description": "目录显示顺序",
+      "createdAt": "2026-10-04T09:00:00Z",
+      "categoryId": "config"
+    },
+    {
+      "id": "res-012",
+      "name": "资料维护台",
+      "type": "业务应用",
+      "owner": "数据管理",
+      "description": "资料维护入口",
+      "createdAt": "2026-10-03T09:00:00Z",
+      "categoryId": "apps"
+    },
+    {
+      "id": "res-013",
+      "name": "行业指标集",
+      "type": "数据资源",
+      "owner": "研究中心",
+      "description": "行业指标样本",
+      "createdAt": "2026-10-02T09:00:00Z",
+      "categoryId": "research"
+    },
+    {
+      "id": "res-014",
+      "name": "阅读权限配置",
+      "type": "配置项",
+      "owner": "数据管理",
+      "description": "仅为模拟配置记录，不执行真实授权",
+      "createdAt": "2026-10-01T09:00:00Z",
+      "categoryId": "config"
+    }
+  ]
+}

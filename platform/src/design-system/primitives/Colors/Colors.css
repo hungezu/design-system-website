@@ -1,0 +1,56 @@
+.owned-color-picker-panel { box-sizing:border-box; width:100%; display:grid; gap:var(--spacing-16,16px); }
+.owned-color-picker__summary { display:flex; align-items:center; justify-content:space-between; gap:var(--spacing-12,12px); color:var(--bds-text-secondary,var(--text-secondary)); font-size:12px; line-height:20px; }
+.owned-color-picker__summary .owned-color-swatch { width:36px; height:36px; }
+.owned-color-picker__channels{display:grid;gap:var(--spacing-12,12px);min-inline-size:0}
+.owned-color-picker__exact{padding-block-start:var(--spacing-12,12px);border-block-start:1px solid var(--bds-border,var(--border-default))}
+/* Preserve the 22px painted thumb and its 2px + 3px focus halo at every endpoint.
+   18px includes the track/area's existing 2px content-box border overhang. */
+.owned-color-area-boundary { box-sizing:border-box; inline-size:100%; min-inline-size:0; padding:18px; }
+.owned-color-slider__boundary { box-sizing:border-box; grid-column:1/-1; inline-size:100%; min-inline-size:0; padding:8px 18px; }
+.owned-color-slider[data-orientation="vertical"] > .owned-color-slider__boundary { padding:18px 8px; }
+.owned-color-area { width:100%; height:200px; border:1px solid var(--bds-border,var(--border-default)); border-radius:var(--bds-radius-md,var(--radius-container)); touch-action:none; }
+.owned-color-area .react-aria-ColorThumb,.owned-color-slider .react-aria-ColorThumb { width:18px; height:18px; border:2px solid var(--bds-on-brand,var(--text-on-brand)); border-radius:50%; box-shadow:var(--bds-shadow-1,var(--shadow-base)); }
+.owned-color-area .react-aria-ColorThumb[data-focus-visible],.owned-color-slider .react-aria-ColorThumb[data-focus-visible] { outline:2px solid var(--bds-focus-ring,var(--brand-primary)); outline-offset:3px; }
+.owned-color-field { width:100%; display:grid; gap:var(--spacing-4,4px); }
+.owned-color-field label,.owned-color-slider label { color:var(--bds-text-primary,var(--text-primary)); font-size:14px; line-height:22px; }
+.owned-color-input { box-sizing:border-box; width:100%; min-height:var(--bds-ctrl-md,32px); padding:0 10px; color:var(--bds-field-text,var(--text-primary)); background:var(--bds-field-bg,var(--surface-primary)); border:1px solid var(--bds-field-border,var(--border-default)); border-radius:var(--bds-radius-sm,var(--radius-control)); outline:2px solid transparent; outline-offset:1px; }
+.owned-color-field:not([data-disabled]):not([data-readonly]):not([data-invalid]) .owned-color-input:hover:not(:disabled):not([readonly]):not(:focus) { border-color:var(--bds-field-border-hover,var(--border-strong)); }
+.owned-color-input:focus-visible { border-color:var(--bds-field-border-focus,var(--brand-primary)); outline-color:var(--bds-focus-ring,var(--brand-primary)); }
+.owned-color-slider { width:100%; display:grid; grid-template-columns:1fr auto; gap:var(--spacing-8,8px); }
+.owned-color-slider output { color:var(--bds-text-secondary,var(--text-secondary)); font-size:12px; line-height:22px; }
+.owned-color-slider .react-aria-SliderTrack { position:relative; grid-column:1/-1; width:100%; height:18px; border:1px solid var(--bds-border,var(--border-default)); border-radius:var(--bds-radius-sm,var(--radius-control)); }
+.owned-color-slider[data-orientation="horizontal"] .react-aria-ColorThumb { top:50%; }
+.owned-color-swatch { box-sizing:border-box; width:32px; height:32px; border:1px solid var(--bds-border,var(--border-default)); border-radius:var(--bds-radius-sm,var(--radius-control)); }
+.owned-color-picker { display:flex; flex-wrap:wrap; gap:var(--spacing-8,8px); }
+.owned-color-option { position:relative; border-radius:var(--bds-radius-sm,var(--radius-control)); cursor:pointer; }
+.owned-color-option[data-disabled] { cursor:not-allowed; }
+.owned-color-option[data-hovered]:not([data-disabled]) > .owned-color-swatch { border-color:var(--bds-field-border-hover,var(--border-strong)); }
+.owned-color-option[data-focus-visible] { outline:2px solid var(--bds-focus-ring,var(--brand-primary)); outline-offset:3px; }
+.owned-color-option__check {
+  position:absolute; inset-inline-end:0; inset-block-end:0; display:grid; place-items:center;
+  inline-size:16px; block-size:16px; border:1px solid var(--bds-border,var(--border-default));
+  border-radius:50%; color:var(--bds-text-primary,var(--text-primary)); background:var(--bds-bg-surface,var(--surface-primary));
+  pointer-events:none;
+}
+.owned-color-field[data-invalid] .owned-color-input { border-color:var(--bds-field-border-invalid,var(--status-error)); }
+.owned-color-field[data-invalid] .owned-color-input:focus-visible { outline-color:var(--bds-field-border-invalid,var(--status-error)); }
+.owned-color-field[data-disabled] .owned-color-input { background:var(--bds-field-bg-disabled,var(--surface-secondary)); color:var(--bds-text-disabled,var(--text-tertiary)); border-color:var(--bds-control-border-disabled,var(--border-default)); }
+.owned-color-area[data-disabled],.owned-color-slider[data-disabled],.owned-color-picker[data-disabled],.owned-color-picker-panel[data-disabled] { color:var(--bds-text-disabled,var(--text-tertiary)); cursor:not-allowed; opacity:.64; }
+.owned-color-area[data-disabled] .react-aria-ColorThumb,.owned-color-slider[data-disabled] .react-aria-ColorThumb { box-shadow:none; }
+.owned-color-wheel { width:max-content; max-width:100%; }
+.owned-color-wheel__track { border-radius:50%; }
+.owned-color-wheel__thumb { box-sizing:border-box; width:20px; height:20px; border:2px solid var(--bds-on-brand,var(--text-on-brand)); border-radius:50%; box-shadow:0 0 0 1px color-mix(in srgb,var(--bds-text-primary,var(--text-primary)) 72%,transparent),var(--bds-shadow-1,var(--shadow-base)); }
+.owned-color-wheel__thumb[data-hovered]:not([data-disabled]) { width:22px; height:22px; }
+.owned-color-wheel__thumb[data-focus-visible] { outline:2px solid var(--bds-focus-ring,var(--brand-primary)); outline-offset:3px; }
+.owned-color-wheel__thumb[data-dragging] { width:24px; height:24px; }
+.owned-color-wheel[data-disabled] { color:var(--bds-text-disabled,var(--text-tertiary)); cursor:not-allowed; opacity:.64; }
+.owned-color-wheel[data-disabled] .owned-color-wheel__thumb { box-shadow:none; }
+@media (prefers-reduced-motion:no-preference) {
+  .owned-color-input,.owned-color-option > .owned-color-swatch {
+    transition:border-color var(--motion-duration-fast,120ms) var(--motion-ease-standard,ease-out);
+  }
+}
+@media (forced-colors:active) {
+  .owned-color-swatch,.owned-color-area,.owned-color-slider .react-aria-SliderTrack,.owned-color-wheel__track { forced-color-adjust:none; }
+  .owned-color-option__check { color:CanvasText; background:Canvas; border-color:CanvasText; }
+}

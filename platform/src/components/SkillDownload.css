@@ -1,0 +1,8 @@
+.skill-download { display:grid; gap:8px; margin-bottom:4px; }
+.skill-download__resource { display:flex; align-items:baseline; gap:8px; font-size:14px; line-height:22px; }
+.skill-download__resource a { color:var(--app-text-primary); text-decoration:underline; text-underline-offset:3px; }
+.skill-download p,.skill-download small,.skill-download details { margin:0; color:var(--app-text-secondary); font-size:12px; line-height:20px; }
+.skill-download code { overflow-wrap:anywhere; }
+.skill-download--compact { margin:0; flex-shrink:0; }
+.skill-download--compact .skill-download__resource { align-items:center; }
+.skill-download--compact a { text-decoration:none; }
